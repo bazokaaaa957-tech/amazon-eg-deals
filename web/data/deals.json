@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-11-28T21:48:18Z",
+    "updated_at": "2026-11-28T22:45:11Z",
     "status": "blocked",
-    "block_reason": "robot check",
+    "block_reason": "unexpected search page layout",
     "last_success_at": "2026-11-28T20:53:19Z",
     "filters": {
       "max_price": 1000,
