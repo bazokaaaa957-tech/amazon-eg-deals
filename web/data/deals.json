@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-11-29T04:41:45Z",
+    "updated_at": "2026-11-29T06:03:35Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-11-29T04:41:45Z",
+    "last_success_at": "2026-11-29T06:03:35Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -12,18 +12,18 @@
     },
     "run": {
       "pages": 20,
-      "products": 861,
-      "candidates": 5,
-      "verified": 5,
-      "new_deals": 1,
-      "expired": 2,
+      "products": 829,
+      "candidates": 30,
+      "verified": 30,
+      "new_deals": 0,
+      "expired": 1,
       "alerts": 0
     },
     "sweep": {
-      "band": 14,
+      "band": 3,
       "bands": 15,
-      "completed": 18,
-      "last_completed_at": "2026-11-28T14:52:45Z"
+      "completed": 19,
+      "last_completed_at": "2026-11-29T06:00:18Z"
     }
   },
   "deals": [
@@ -57,7 +57,7 @@
       "reference_price": 581.0,
       "discount": 91.5,
       "first_seen": "2026-11-17T00:26:47Z",
-      "last_checked": "2026-11-29T02:35:02Z"
+      "last_checked": "2026-11-29T06:00:57Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-11-28T20:52:11Z"
+      "last_checked": "2026-11-29T06:01:01Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -89,7 +89,7 @@
       "reference_price": 713.0,
       "discount": 90.5,
       "first_seen": "2026-11-17T04:34:03Z",
-      "last_checked": "2026-11-29T02:35:06Z"
+      "last_checked": "2026-11-29T06:03:25Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -105,7 +105,7 @@
       "reference_price": 534.0,
       "discount": 89.4,
       "first_seen": "2026-11-21T22:43:32Z",
-      "last_checked": "2026-11-29T02:35:09Z"
+      "last_checked": "2026-11-29T06:03:28Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -137,7 +137,7 @@
       "reference_price": 2107.0,
       "discount": 87.4,
       "first_seen": "2026-11-17T14:24:39Z",
-      "last_checked": "2026-11-29T02:34:25Z"
+      "last_checked": "2026-11-29T06:02:49Z"
     },
     {
       "asin": "B00BHHIPU2",
@@ -169,7 +169,7 @@
       "reference_price": 195.0,
       "discount": 84.9,
       "first_seen": "2026-11-17T00:27:05Z",
-      "last_checked": "2026-11-28T20:52:15Z"
+      "last_checked": "2026-11-29T06:01:03Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -185,7 +185,7 @@
       "reference_price": 259.0,
       "discount": 84.8,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-11-29T02:35:11Z"
+      "last_checked": "2026-11-29T06:01:06Z"
     },
     {
       "asin": "B0CWFKL6Q2",
@@ -217,7 +217,7 @@
       "reference_price": 506.25,
       "discount": 84.5,
       "first_seen": "2026-11-28T07:14:42Z",
-      "last_checked": "2026-11-29T02:35:15Z"
+      "last_checked": "2026-11-29T06:03:31Z"
     },
     {
       "asin": "0241583160",
@@ -233,7 +233,7 @@
       "reference_price": 1382.0,
       "discount": 83.1,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-11-29T02:34:29Z"
+      "last_checked": "2026-11-29T06:02:52Z"
     },
     {
       "asin": "B079T4XCFG",
@@ -265,7 +265,7 @@
       "reference_price": 148.88,
       "discount": 81.6,
       "first_seen": "2026-11-28T05:03:06Z",
-      "last_checked": "2026-11-28T20:52:18Z"
+      "last_checked": "2026-11-29T06:01:08Z"
     },
     {
       "asin": "B08W9K5CMK",
@@ -297,7 +297,7 @@
       "reference_price": 99.0,
       "discount": 81.1,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-11-28T20:52:21Z"
+      "last_checked": "2026-11-29T06:01:12Z"
     },
     {
       "asin": "B0D56NMF1M",
@@ -313,7 +313,7 @@
       "reference_price": 1435.0,
       "discount": 80.7,
       "first_seen": "2026-11-18T15:30:38Z",
-      "last_checked": "2026-11-29T02:34:32Z"
+      "last_checked": "2026-11-29T06:02:54Z"
     },
     {
       "asin": "B0DFH6VTXM",
@@ -329,7 +329,7 @@
       "reference_price": 263.0,
       "discount": 80.6,
       "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-11-29T02:35:17Z"
+      "last_checked": "2026-11-29T06:03:35Z"
     },
     {
       "asin": "B0C4M3D5ZN",
@@ -345,7 +345,7 @@
       "reference_price": 1250.0,
       "discount": 80.4,
       "first_seen": "2026-11-18T02:37:03Z",
-      "last_checked": "2026-11-28T20:53:12Z"
+      "last_checked": "2026-11-29T06:02:47Z"
     },
     {
       "asin": "B09232FTX8",
@@ -361,7 +361,7 @@
       "reference_price": 119.0,
       "discount": 80.2,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-11-28T20:52:24Z"
+      "last_checked": "2026-11-29T06:01:14Z"
     },
     {
       "asin": "B0001AU7SO",
@@ -441,7 +441,7 @@
       "reference_price": 226.8,
       "discount": 78.7,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-11-29T02:35:21Z"
+      "last_checked": "2026-11-29T06:01:17Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -505,7 +505,7 @@
       "reference_price": 211.27,
       "discount": 77.9,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-11-29T02:35:29Z"
+      "last_checked": "2026-11-29T06:01:21Z"
     },
     {
       "asin": "B0972NJM6W",
@@ -553,7 +553,7 @@
       "reference_price": 522.03,
       "discount": 77.3,
       "first_seen": "2026-11-21T22:43:57Z",
-      "last_checked": "2026-11-28T20:53:00Z"
+      "last_checked": "2026-11-29T06:02:39Z"
     },
     {
       "asin": "B0DJFVH12D",
@@ -585,7 +585,7 @@
       "reference_price": 89.0,
       "discount": 76.8,
       "first_seen": "2026-11-28T14:53:16Z",
-      "last_checked": "2026-11-28T20:52:27Z"
+      "last_checked": "2026-11-29T06:01:24Z"
     },
     {
       "asin": "B0D11N23QH",
@@ -601,7 +601,7 @@
       "reference_price": 184.63,
       "discount": 76.7,
       "first_seen": "2026-11-17T00:27:20Z",
-      "last_checked": "2026-11-29T02:35:35Z"
+      "last_checked": "2026-11-29T06:01:26Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -649,7 +649,7 @@
       "reference_price": 149.0,
       "discount": 75.9,
       "first_seen": "2026-11-17T04:35:26Z",
-      "last_checked": "2026-11-29T02:35:41Z"
+      "last_checked": "2026-11-29T06:01:31Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -665,7 +665,7 @@
       "reference_price": 93.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-11-28T20:52:30Z"
+      "last_checked": "2026-11-29T06:01:34Z"
     },
     {
       "asin": "B091CM9VJK",
@@ -697,7 +697,7 @@
       "reference_price": 1272.0,
       "discount": 74.7,
       "first_seen": "2026-11-25T17:07:17Z",
-      "last_checked": "2026-11-29T02:34:34Z"
+      "last_checked": "2026-11-29T06:02:57Z"
     },
     {
       "asin": "B0F2K1SFWM",
@@ -713,7 +713,23 @@
       "reference_price": 119.0,
       "discount": 74.6,
       "first_seen": "2026-11-17T00:27:31Z",
-      "last_checked": "2026-11-29T02:35:44Z"
+      "last_checked": "2026-11-29T06:01:37Z"
+    },
+    {
+      "asin": "B0CQ6ZGNBK",
+      "title": "car Cover 2 Layers for Suzuki Swift GL plus Hatchback 2017five years warranty 35561",
+      "image": "https://m.media-amazon.com/images/I/51vYbeZAqhL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CQ6ZGNBK?aod=1",
+      "price": 911.66,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 3589.0,
+      "list_price": null,
+      "reference_price": 3589.0,
+      "discount": 74.6,
+      "first_seen": "2026-11-17T22:57:59Z",
+      "last_checked": "2026-11-29T06:01:29Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -729,7 +745,7 @@
       "reference_price": 1029.0,
       "discount": 74.4,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-11-29T02:34:37Z"
+      "last_checked": "2026-11-29T06:03:00Z"
     },
     {
       "asin": "B0F9YVBB73",
@@ -745,23 +761,7 @@
       "reference_price": 1129.0,
       "discount": 74.2,
       "first_seen": "2026-11-26T11:30:55Z",
-      "last_checked": "2026-11-29T02:34:40Z"
-    },
-    {
-      "asin": "B0CQ6ZGNBK",
-      "title": "car Cover 2 Layers for Suzuki Swift GL plus Hatchback 2017five years warranty 35561",
-      "image": "https://m.media-amazon.com/images/I/51vYbeZAqhL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CQ6ZGNBK?aod=1",
-      "price": 929.29,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 3589.0,
-      "list_price": null,
-      "reference_price": 3589.0,
-      "discount": 74.1,
-      "first_seen": "2026-11-17T22:57:59Z",
-      "last_checked": "2026-11-28T20:52:36Z"
+      "last_checked": "2026-11-29T06:03:02Z"
     },
     {
       "asin": "B0D5MHJND8",
@@ -777,7 +777,7 @@
       "reference_price": 187.31,
       "discount": 74.0,
       "first_seen": "2026-11-20T04:36:58Z",
-      "last_checked": "2026-11-29T02:35:50Z"
+      "last_checked": "2026-11-29T06:01:41Z"
     },
     {
       "asin": "B0CPVNLZGW",
@@ -793,7 +793,7 @@
       "reference_price": 498.18,
       "discount": 74.0,
       "first_seen": "2026-11-24T21:32:09Z",
-      "last_checked": "2026-11-28T20:52:02Z"
+      "last_checked": "2026-11-29T06:02:24Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -809,7 +809,7 @@
       "reference_price": 437.0,
       "discount": 73.9,
       "first_seen": "2026-11-17T05:34:44Z",
-      "last_checked": "2026-11-28T20:53:02Z"
+      "last_checked": "2026-11-29T06:02:41Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -841,7 +841,7 @@
       "reference_price": 157.01,
       "discount": 73.7,
       "first_seen": "2026-11-17T00:27:10Z",
-      "last_checked": "2026-11-29T02:35:52Z"
+      "last_checked": "2026-11-29T06:01:43Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -857,7 +857,7 @@
       "reference_price": 911.46,
       "discount": 73.6,
       "first_seen": "2026-11-27T16:03:20Z",
-      "last_checked": "2026-11-29T02:34:47Z"
+      "last_checked": "2026-11-29T06:03:09Z"
     },
     {
       "asin": "B0DKD7LK7S",
@@ -873,7 +873,7 @@
       "reference_price": 121.42,
       "discount": 73.6,
       "first_seen": "2026-11-28T18:53:18Z",
-      "last_checked": "2026-11-29T02:35:56Z"
+      "last_checked": "2026-11-29T06:01:47Z"
     },
     {
       "asin": "B0F7J2VFLP",
@@ -889,7 +889,7 @@
       "reference_price": 909.0,
       "discount": 73.5,
       "first_seen": "2026-11-23T01:10:27Z",
-      "last_checked": "2026-11-29T02:34:50Z"
+      "last_checked": "2026-11-29T06:03:12Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -905,7 +905,7 @@
       "reference_price": 599.0,
       "discount": 73.4,
       "first_seen": "2026-11-17T14:24:56Z",
-      "last_checked": "2026-11-28T20:52:55Z"
+      "last_checked": "2026-11-29T06:02:36Z"
     },
     {
       "asin": "B0084DMYB8",
@@ -953,7 +953,7 @@
       "reference_price": 179.0,
       "discount": 73.3,
       "first_seen": "2026-11-20T04:36:41Z",
-      "last_checked": "2026-11-29T02:35:58Z"
+      "last_checked": "2026-11-29T06:01:50Z"
     },
     {
       "asin": "B0CZXZKFL3",
@@ -985,7 +985,7 @@
       "reference_price": 120.0,
       "discount": 73.0,
       "first_seen": "2026-11-17T00:27:45Z",
-      "last_checked": "2026-11-29T02:36:04Z"
+      "last_checked": "2026-11-29T06:01:53Z"
     },
     {
       "asin": "B0CP87RW7M",
@@ -1001,7 +1001,7 @@
       "reference_price": 1269.0,
       "discount": 73.0,
       "first_seen": "2026-11-18T05:41:19Z",
-      "last_checked": "2026-11-29T02:34:53Z"
+      "last_checked": "2026-11-29T06:03:15Z"
     },
     {
       "asin": "B0D4BWDG51",
@@ -1017,7 +1017,7 @@
       "reference_price": 779.0,
       "discount": 73.0,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-11-29T02:34:43Z"
+      "last_checked": "2026-11-29T06:03:06Z"
     },
     {
       "asin": "B0DGDT46N6",
@@ -1049,7 +1049,7 @@
       "reference_price": 89.09,
       "discount": 72.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-11-28T20:52:40Z"
+      "last_checked": "2026-11-29T06:02:30Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -1081,7 +1081,7 @@
       "reference_price": 41.0,
       "discount": 72.6,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-11-28T20:52:42Z"
+      "last_checked": "2026-11-29T06:01:56Z"
     },
     {
       "asin": "B096L7LJBZ",
@@ -1097,7 +1097,7 @@
       "reference_price": 48.23,
       "discount": 72.5,
       "first_seen": "2026-11-28T05:04:11Z",
-      "last_checked": "2026-11-28T20:52:44Z"
+      "last_checked": "2026-11-29T06:01:58Z"
     },
     {
       "asin": "B08YNPJKX3",
@@ -1113,7 +1113,7 @@
       "reference_price": 300.0,
       "discount": 72.3,
       "first_seen": "2026-11-18T12:04:43Z",
-      "last_checked": "2026-11-28T20:52:53Z"
+      "last_checked": "2026-11-29T06:02:33Z"
     },
     {
       "asin": "B0BXF9Y8XR",
@@ -1145,7 +1145,7 @@
       "reference_price": 124.25,
       "discount": 72.2,
       "first_seen": "2026-11-23T13:20:43Z",
-      "last_checked": "2026-11-29T02:36:12Z"
+      "last_checked": "2026-11-29T06:02:02Z"
     },
     {
       "asin": "B091BSGSRJ",
@@ -1193,7 +1193,7 @@
       "reference_price": 95.0,
       "discount": 71.9,
       "first_seen": "2026-11-17T00:27:34Z",
-      "last_checked": "2026-11-28T20:52:50Z"
+      "last_checked": "2026-11-29T06:02:05Z"
     },
     {
       "asin": "B0DJFVKRGC",
@@ -1209,7 +1209,7 @@
       "reference_price": 170.17,
       "discount": 71.9,
       "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-11-29T04:40:31Z"
+      "last_checked": "2026-11-29T06:02:08Z"
     },
     {
       "asin": "B0DLTQ7B7F",
@@ -1225,7 +1225,7 @@
       "reference_price": 145.0,
       "discount": 71.7,
       "first_seen": "2026-11-17T00:29:30Z",
-      "last_checked": "2026-11-29T04:40:35Z"
+      "last_checked": "2026-11-29T06:02:13Z"
     },
     {
       "asin": "B0DYDTK1FY",
@@ -1241,7 +1241,7 @@
       "reference_price": 432.15,
       "discount": 71.7,
       "first_seen": "2026-11-20T05:39:27Z",
-      "last_checked": "2026-11-28T20:53:06Z"
+      "last_checked": "2026-11-29T06:02:43Z"
     },
     {
       "asin": "B0968ZVF49",
@@ -1273,7 +1273,7 @@
       "reference_price": 151.2,
       "discount": 71.4,
       "first_seen": "2026-11-22T17:44:51Z",
-      "last_checked": "2026-11-29T04:40:37Z"
+      "last_checked": "2026-11-29T06:02:15Z"
     },
     {
       "asin": "B0D8199FKW",
@@ -1289,23 +1289,7 @@
       "reference_price": 285.0,
       "discount": 70.9,
       "first_seen": "2026-11-18T01:14:55Z",
-      "last_checked": "2026-11-28T20:52:05Z"
-    },
-    {
-      "asin": "B0D4VRFN99",
-      "title": "HIKSEMI 128GB USB2.0 Flash Drive HS-USB-M200",
-      "image": "https://m.media-amazon.com/images/I/41ufJVmZKjL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D4VRFN99?aod=1",
-      "price": 217.69,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 525.0,
-      "list_price": 746.78,
-      "reference_price": 746.78,
-      "discount": 70.8,
-      "first_seen": "2026-11-29T02:34:56Z",
-      "last_checked": "2026-11-29T02:34:56Z"
+      "last_checked": "2026-11-29T06:02:28Z"
     },
     {
       "asin": "B0BDLXDKBQ",
@@ -1337,7 +1321,7 @@
       "reference_price": 139.0,
       "discount": 70.5,
       "first_seen": "2026-11-23T13:21:15Z",
-      "last_checked": "2026-11-29T04:40:43Z"
+      "last_checked": "2026-11-29T06:02:18Z"
     },
     {
       "asin": "B0DJN4BN12",
@@ -1353,7 +1337,7 @@
       "reference_price": 151.88,
       "discount": 70.3,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-11-29T04:40:47Z"
+      "last_checked": "2026-11-29T06:02:21Z"
     },
     {
       "asin": "B09Q1QZLX9",
@@ -1385,7 +1369,7 @@
       "reference_price": 949.99,
       "discount": 70.3,
       "first_seen": "2026-11-27T16:03:34Z",
-      "last_checked": "2026-11-29T02:34:59Z"
+      "last_checked": "2026-11-29T06:03:22Z"
     }
   ]
 }
