@@ -1,84 +1,11 @@
 {
   "cursor": {
-    "band": 5,
+    "band": 8,
     "page": 5
   },
-  "queue": [
-    {
-      "asin": "B0D49G7BNR",
-      "title": "WiWU LG-003 Sapphire Lens Protector iPhone 15 Pro Max - Titanium",
-      "image": "https://m.media-amazon.com/images/I/51qaBLq7cFL._AC_UL320_.jpg",
-      "main_price": 649.0,
-      "list_price": null,
-      "secondary_price": 76.0,
-      "prelim_discount": 88.3
-    },
-    {
-      "asin": "B0D5J4DZHT",
-      "title": "Next Store Fashion Strong Hard Protective Folding Case Compatible For SamsungGalaxy Z Flip 4 With Finger Ring Holder (Light Blue)",
-      "image": "https://m.media-amazon.com/images/I/51iznUIzvSL._AC_UL320_.jpg",
-      "main_price": 506.25,
-      "list_price": null,
-      "secondary_price": 78.36,
-      "prelim_discount": 84.5
-    },
-    {
-      "asin": "B09VSTZTHP",
-      "title": "Portal Broom and Dustpan Set for Home, Set, Upright Stand Up Comb Office Home Kitchen Lobby Indoor Floor Cleaning Use Blue, 12.99 * 10.23 * 5.51 inch, 12MN",
-      "image": "https://m.media-amazon.com/images/I/61kUXtQiGNL._AC_UL320_.jpg",
-      "main_price": 562.5,
-      "list_price": null,
-      "secondary_price": 116.03,
-      "prelim_discount": 79.4
-    },
-    {
-      "asin": "B0972NJM6W",
-      "title": "Stefanplast Tosca peçete tutucu, plastik, mavi",
-      "image": "https://m.media-amazon.com/images/I/41FRUtV83wL._AC_UL320_.jpg",
-      "main_price": 210.0,
-      "list_price": 460.0,
-      "secondary_price": 101.51,
-      "prelim_discount": 77.9
-    },
-    {
-      "asin": "B0G262S77Z",
-      "title": "M-Store Super J Hula Hoop Fitting",
-      "image": "https://m.media-amazon.com/images/I/41P4NtMln-L._AC_UL320_.jpg",
-      "main_price": 437.0,
-      "list_price": null,
-      "secondary_price": 110.89,
-      "prelim_discount": 74.6
-    },
-    {
-      "asin": "B0CPVNLZGW",
-      "title": "Whiteboard 35x50cm+Pack of G201 Black whiteboard",
-      "image": "https://m.media-amazon.com/images/I/61lBJoqaXaL._AC_UL320_.jpg",
-      "main_price": 498.18,
-      "list_price": null,
-      "secondary_price": 129.7,
-      "prelim_discount": 74.0
-    },
-    {
-      "asin": "B091BSGSRJ",
-      "title": "Simulation Stone Wallpaper Living Room Bedroom Restaurant Bar Wall Sticker",
-      "image": "https://m.media-amazon.com/images/I/61XMc-l78vL._AC_UL320_.jpg",
-      "main_price": 352.0,
-      "list_price": null,
-      "secondary_price": 95.37,
-      "prelim_discount": 72.9
-    },
-    {
-      "asin": "B0D8199FKW",
-      "title": "Fresh Lemon Cup With Straw 0,7L",
-      "image": "https://m.media-amazon.com/images/I/41SRhPCMhZL._AC_UL320_.jpg",
-      "main_price": 285.0,
-      "list_price": null,
-      "secondary_price": 82.9,
-      "prelim_discount": 70.9
-    }
-  ],
+  "queue": [],
   "notified": {},
   "sweeps_completed": 20,
-  "blocked_streak": 12,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-11-30T01:15:04Z"
 }
