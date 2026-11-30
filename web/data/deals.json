@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-11-30T07:37:05Z",
+    "updated_at": "2026-11-30T09:12:00Z",
     "status": "blocked",
     "block_reason": "robot check",
     "last_success_at": "2026-11-30T01:19:05Z",
@@ -11,8 +11,8 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
+      "pages": 13,
+      "products": 564,
       "candidates": 0,
       "verified": 0,
       "new_deals": 0,
@@ -20,7 +20,7 @@
       "alerts": 0
     },
     "sweep": {
-      "band": 4,
+      "band": 6,
       "bands": 15,
       "completed": 20,
       "last_completed_at": "2026-11-30T01:15:04Z"
