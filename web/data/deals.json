@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-01T21:37:24Z",
-    "status": "ok",
-    "block_reason": null,
+    "updated_at": "2026-12-01T23:20:03Z",
+    "status": "blocked",
+    "block_reason": "robot check",
     "last_success_at": "2026-12-01T21:37:24Z",
     "filters": {
       "max_price": 1000,
@@ -11,11 +11,11 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 20,
-      "products": 857,
-      "candidates": 6,
-      "verified": 6,
-      "new_deals": 2,
+      "pages": 1,
+      "products": 48,
+      "candidates": 0,
+      "verified": 0,
+      "new_deals": 0,
       "expired": 0,
       "alerts": 0
     },
