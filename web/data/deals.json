@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-01T19:26:18Z",
+    "updated_at": "2026-12-01T21:37:24Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-12-01T19:26:18Z",
+    "last_success_at": "2026-12-01T21:37:24Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -12,15 +12,15 @@
     },
     "run": {
       "pages": 20,
-      "products": 900,
-      "candidates": 11,
-      "verified": 11,
-      "new_deals": 0,
+      "products": 857,
+      "candidates": 6,
+      "verified": 6,
+      "new_deals": 2,
       "expired": 0,
       "alerts": 0
     },
     "sweep": {
-      "band": 10,
+      "band": 14,
       "bands": 15,
       "completed": 21,
       "last_completed_at": "2026-12-01T00:31:21Z"
@@ -57,7 +57,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-01T07:26:15Z"
+      "last_checked": "2026-12-01T21:37:06Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -105,7 +105,7 @@
       "reference_price": 534.0,
       "discount": 89.4,
       "first_seen": "2026-11-21T22:43:32Z",
-      "last_checked": "2026-12-01T07:25:36Z"
+      "last_checked": "2026-12-01T21:36:59Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -169,7 +169,7 @@
       "reference_price": 195.0,
       "discount": 86.2,
       "first_seen": "2026-11-17T00:27:05Z",
-      "last_checked": "2026-12-01T07:26:18Z"
+      "last_checked": "2026-12-01T21:37:08Z"
     },
     {
       "asin": "B0CWFKL6Q2",
@@ -185,7 +185,7 @@
       "reference_price": 361.0,
       "discount": 85.1,
       "first_seen": "2026-11-17T04:34:21Z",
-      "last_checked": "2026-12-01T07:25:29Z"
+      "last_checked": "2026-12-01T21:36:50Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -249,7 +249,7 @@
       "reference_price": 120.04,
       "discount": 84.4,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-01T07:26:21Z"
+      "last_checked": "2026-12-01T21:37:11Z"
     },
     {
       "asin": "0241583160",
@@ -345,7 +345,7 @@
       "reference_price": 635.0,
       "discount": 81.5,
       "first_seen": "2026-11-17T05:34:36Z",
-      "last_checked": "2026-12-01T07:25:33Z"
+      "last_checked": "2026-12-01T21:36:56Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -377,7 +377,7 @@
       "reference_price": 119.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-01T07:26:23Z"
+      "last_checked": "2026-12-01T21:37:14Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -569,7 +569,7 @@
       "reference_price": 255.52,
       "discount": 78.5,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-01T07:25:39Z"
+      "last_checked": "2026-12-01T21:37:01Z"
     },
     {
       "asin": "B0D11N23QH",
@@ -665,7 +665,7 @@
       "reference_price": 1829.0,
       "discount": 77.4,
       "first_seen": "2026-11-30T23:14:41Z",
-      "last_checked": "2026-12-01T07:25:47Z"
+      "last_checked": "2026-12-01T21:35:59Z"
     },
     {
       "asin": "B0DBSR9Z6J",
@@ -697,7 +697,7 @@
       "reference_price": 93.0,
       "discount": 76.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-01T07:26:27Z"
+      "last_checked": "2026-12-01T21:37:17Z"
     },
     {
       "asin": "B0CLRP4QZ7",
@@ -761,7 +761,7 @@
       "reference_price": 228.0,
       "discount": 75.9,
       "first_seen": "2026-11-20T04:36:04Z",
-      "last_checked": "2026-12-01T07:25:31Z"
+      "last_checked": "2026-12-01T21:36:53Z"
     },
     {
       "asin": "B0BN44LG9S",
@@ -793,7 +793,7 @@
       "reference_price": 106.08,
       "discount": 75.6,
       "first_seen": "2026-11-30T01:17:01Z",
-      "last_checked": "2026-12-01T07:26:30Z"
+      "last_checked": "2026-12-01T21:37:20Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -841,7 +841,7 @@
       "reference_price": 119.0,
       "discount": 75.0,
       "first_seen": "2026-11-17T00:27:31Z",
-      "last_checked": "2026-12-01T07:26:32Z"
+      "last_checked": "2026-12-01T21:37:24Z"
     },
     {
       "asin": "B091CM9VJK",
@@ -857,7 +857,7 @@
       "reference_price": 2591.0,
       "discount": 74.9,
       "first_seen": "2026-11-17T20:07:38Z",
-      "last_checked": "2026-12-01T07:26:34Z"
+      "last_checked": "2026-12-01T21:36:02Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -1020,6 +1020,22 @@
       "last_checked": "2026-12-01T19:26:18Z"
     },
     {
+      "asin": "B0DJFVKRGC",
+      "title": "V VOLT Stainless Steel Metal Band Compatible with Huawei Band 8 Strap Metal Mesh Magnetic Closure",
+      "image": "https://m.media-amazon.com/images/I/81wHQRl7iOL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJFVKRGC?aod=1",
+      "price": 44.41,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 170.17,
+      "list_price": null,
+      "reference_price": 170.17,
+      "discount": 73.9,
+      "first_seen": "2026-11-27T04:07:31Z",
+      "last_checked": "2026-12-01T21:36:36Z"
+    },
+    {
       "asin": "B091CGHJ6W",
       "title": "Outer Space Planet 3D Wall Sticker Room Decor Removable Decals Home Living Room Decoration",
       "image": "https://m.media-amazon.com/images/I/51b4-2T6cpL._AC_UL320_.jpg",
@@ -1033,7 +1049,7 @@
       "reference_price": 276.0,
       "discount": 73.7,
       "first_seen": "2026-11-17T04:35:14Z",
-      "last_checked": "2026-12-01T07:26:07Z"
+      "last_checked": "2026-12-01T21:37:03Z"
     },
     {
       "asin": "B0DLTQ7B7F",
@@ -1049,7 +1065,7 @@
       "reference_price": 145.0,
       "discount": 73.7,
       "first_seen": "2026-11-17T00:29:30Z",
-      "last_checked": "2026-12-01T07:24:51Z"
+      "last_checked": "2026-12-01T21:36:16Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1081,7 +1097,7 @@
       "reference_price": 179.0,
       "discount": 73.6,
       "first_seen": "2026-11-20T04:36:41Z",
-      "last_checked": "2026-12-01T07:24:54Z"
+      "last_checked": "2026-12-01T21:36:19Z"
     },
     {
       "asin": "B091BSGSRJ",
@@ -1145,7 +1161,7 @@
       "reference_price": 1567.36,
       "discount": 73.0,
       "first_seen": "2026-11-22T14:52:55Z",
-      "last_checked": "2026-12-01T07:25:58Z"
+      "last_checked": "2026-12-01T21:36:08Z"
     },
     {
       "asin": "B0D4BWDG51",
@@ -1193,7 +1209,7 @@
       "reference_price": 1492.86,
       "discount": 73.0,
       "first_seen": "2026-11-26T11:30:52Z",
-      "last_checked": "2026-12-01T07:26:04Z"
+      "last_checked": "2026-12-01T21:36:06Z"
     },
     {
       "asin": "B07W554911",
@@ -1257,7 +1273,7 @@
       "reference_price": 149.9,
       "discount": 72.6,
       "first_seen": "2026-11-23T13:21:15Z",
-      "last_checked": "2026-12-01T07:24:58Z"
+      "last_checked": "2026-12-01T21:36:22Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1289,7 +1305,7 @@
       "reference_price": 322.0,
       "discount": 72.6,
       "first_seen": "2026-12-01T07:25:01Z",
-      "last_checked": "2026-12-01T07:25:01Z"
+      "last_checked": "2026-12-01T21:36:25Z"
     },
     {
       "asin": "B08YNPJKX3",
@@ -1337,7 +1353,7 @@
       "reference_price": 187.5,
       "discount": 72.2,
       "first_seen": "2026-12-01T07:25:04Z",
-      "last_checked": "2026-12-01T07:25:04Z"
+      "last_checked": "2026-12-01T21:36:28Z"
     },
     {
       "asin": "B0CBXKCP38",
@@ -1369,7 +1385,7 @@
       "reference_price": 176.02,
       "discount": 72.1,
       "first_seen": "2026-12-01T07:25:06Z",
-      "last_checked": "2026-12-01T07:25:06Z"
+      "last_checked": "2026-12-01T21:36:31Z"
     },
     {
       "asin": "B0FJGXWS2T",
@@ -1388,22 +1404,6 @@
       "last_checked": "2026-12-01T10:16:32Z"
     },
     {
-      "asin": "B0DJFVKRGC",
-      "title": "V VOLT Stainless Steel Metal Band Compatible with Huawei Band 8 Strap Metal Mesh Magnetic Closure",
-      "image": "https://m.media-amazon.com/images/I/81wHQRl7iOL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DJFVKRGC?aod=1",
-      "price": 47.74,
-      "condition": "Open Box - Very Good",
-      "condition_ar": "علبة مفتوحة - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 170.17,
-      "list_price": null,
-      "reference_price": 170.17,
-      "discount": 71.9,
-      "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-01T07:25:12Z"
-    },
-    {
       "asin": "B09Q8119WS",
       "title": "Home Window Glass Cleaner Tool Double Side Magnetic Window Glass Cleaning Brush Wiper Useful Surface Brush Cleaning Toolsamazon9988798",
       "image": "https://m.media-amazon.com/images/I/61X-YqwiyAL._AC_UL320_.jpg",
@@ -1417,7 +1417,23 @@
       "reference_price": 166.44,
       "discount": 71.9,
       "first_seen": "2026-12-01T07:25:10Z",
-      "last_checked": "2026-12-01T07:25:10Z"
+      "last_checked": "2026-12-01T21:36:34Z"
+    },
+    {
+      "asin": "B00EZ5XD8W",
+      "title": "Casio Analog Display Quartz Watch For Women",
+      "image": "https://m.media-amazon.com/images/I/51ERqrwXZAL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B00EZ5XD8W?aod=1",
+      "price": 559.7,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 1424.0,
+      "list_price": 1990.74,
+      "reference_price": 1990.74,
+      "discount": 71.9,
+      "first_seen": "2026-12-01T21:36:10Z",
+      "last_checked": "2026-12-01T21:36:10Z"
     },
     {
       "asin": "B0968YQ2T2",
@@ -1484,6 +1500,22 @@
       "last_checked": "2026-12-01T10:16:08Z"
     },
     {
+      "asin": "B0GGCGRJ1Y",
+      "title": "Spin Mop - Eco‑friendly self‑wringing floor mop with microfiber head, 360° spin, hand‑free operation, lightweight green design, durable for home and office, easy storage and mess‑free cleaning.",
+      "image": "https://m.media-amazon.com/images/I/71fIktkHEtL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0GGCGRJ1Y?aod=1",
+      "price": 54.18,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 187.5,
+      "list_price": null,
+      "reference_price": 187.5,
+      "discount": 71.1,
+      "first_seen": "2026-12-01T07:25:19Z",
+      "last_checked": "2026-12-01T21:36:45Z"
+    },
+    {
       "asin": "B0D8199FKW",
       "title": "Fresh Lemon Cup With Straw 0,7L",
       "image": "https://m.media-amazon.com/images/I/41SRhPCMhZL._AC_UL320_.jpg",
@@ -1497,7 +1529,7 @@
       "reference_price": 285.0,
       "discount": 70.9,
       "first_seen": "2026-11-18T01:14:55Z",
-      "last_checked": "2026-12-01T07:25:14Z"
+      "last_checked": "2026-12-01T21:36:39Z"
     },
     {
       "asin": "B0BDLXDKBQ",
@@ -1513,23 +1545,7 @@
       "reference_price": 245.0,
       "discount": 70.7,
       "first_seen": "2026-11-17T05:35:25Z",
-      "last_checked": "2026-12-01T07:25:17Z"
-    },
-    {
-      "asin": "B0GGCGRJ1Y",
-      "title": "Spin Mop - Eco‑friendly self‑wringing floor mop with microfiber head, 360° spin, hand‑free operation, lightweight green design, durable for home and office, easy storage and mess‑free cleaning.",
-      "image": "https://m.media-amazon.com/images/I/71fIktkHEtL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0GGCGRJ1Y?aod=1",
-      "price": 55.25,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 187.5,
-      "list_price": null,
-      "reference_price": 187.5,
-      "discount": 70.5,
-      "first_seen": "2026-12-01T07:25:19Z",
-      "last_checked": "2026-12-01T07:25:19Z"
+      "last_checked": "2026-12-01T21:36:42Z"
     },
     {
       "asin": "B0BNTQ3KWQ",
@@ -1561,7 +1577,7 @@
       "reference_price": 151.88,
       "discount": 70.3,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-01T07:25:23Z"
+      "last_checked": "2026-12-01T21:36:47Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -1578,6 +1594,22 @@
       "discount": 70.2,
       "first_seen": "2026-12-01T10:16:13Z",
       "last_checked": "2026-12-01T10:16:13Z"
+    },
+    {
+      "asin": "B0DCZD6NDD",
+      "title": "Silver Crest 2 in 1 Electric Food Blender 4500 Watt",
+      "image": "https://m.media-amazon.com/images/I/31vYMMp775L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DCZD6NDD?aod=1",
+      "price": 579.45,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 1935.18,
+      "list_price": null,
+      "reference_price": 1935.18,
+      "discount": 70.1,
+      "first_seen": "2026-12-01T21:36:13Z",
+      "last_checked": "2026-12-01T21:36:13Z"
     }
   ]
 }
