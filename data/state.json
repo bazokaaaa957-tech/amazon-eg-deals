@@ -1,11 +1,66 @@
 {
   "cursor": {
-    "band": 13,
-    "page": 6
+    "band": 2,
+    "page": 5
   },
-  "queue": [],
+  "queue": [
+    {
+      "asin": "B0968YQ2T2",
+      "title": "small rectangle plastic spit with handle , 4x8x6\", Assorted colors",
+      "image": "https://m.media-amazon.com/images/I/61YjKRrGKXL._AC_UL320_.jpg",
+      "main_price": 42.23,
+      "list_price": null,
+      "secondary_price": 11.96,
+      "prelim_discount": 71.7
+    },
+    {
+      "asin": "B0BW66CXKT",
+      "title": "Collapsible Water Container Bag, Portable Outdoor Folding Storage Jug Water Carrier, Reusable Grain Moisture Proof Sealed Bag Grain Storage Tank, Grain Rice Food Storage Bag (5, bag, 1, 1)",
+      "image": "https://m.media-amazon.com/images/I/41-zPLy2JjL._AC_UL320_.jpg",
+      "main_price": 84.06,
+      "list_price": 92.43,
+      "secondary_price": 26.45,
+      "prelim_discount": 71.4
+    },
+    {
+      "asin": "B077XSFHSN",
+      "title": "Keyroad metal compass set/plastic kr971130-kr971121(1 piece) multicolor",
+      "image": "https://m.media-amazon.com/images/I/71x3OEGAP9L._AC_UL320_.jpg",
+      "main_price": 90.64,
+      "list_price": null,
+      "secondary_price": 26.07,
+      "prelim_discount": 71.2
+    },
+    {
+      "asin": "B0BDLXDKBQ",
+      "title": "Yrzper Compatible with Apple Watch Ultra 49mm Hard PC Case Cover Resistant Impact Shockproof Protective All-Around Edge Protective PC Hard Bumper Cover Face for Apple Watch Ultra 49mm (Star Color)",
+      "image": "https://m.media-amazon.com/images/I/71WfJQcwSuL._AC_UL320_.jpg",
+      "main_price": 245.0,
+      "list_price": null,
+      "secondary_price": 71.28,
+      "prelim_discount": 70.9
+    },
+    {
+      "asin": "B0DJN4BN12",
+      "title": "Next Store Compatible with Samsung Galaxy Watch 7 40mm Case Hard PC Edge with Tempered Glass Cover Shockproof Anti-Scratch - Men and Women (Clear)",
+      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
+      "main_price": 151.88,
+      "list_price": null,
+      "secondary_price": 45.08,
+      "prelim_discount": 70.3
+    },
+    {
+      "asin": "B09Q1QZLX9",
+      "title": "Generic Naughty flying plate ball",
+      "image": "https://m.media-amazon.com/images/I/41V5HzW9WYL._AC_UL320_.jpg",
+      "main_price": 170.4,
+      "list_price": null,
+      "secondary_price": 50.58,
+      "prelim_discount": 70.3
+    }
+  ],
   "notified": {},
-  "sweeps_completed": 21,
-  "blocked_streak": 1,
-  "last_sweep_completed_at": "2026-12-01T00:31:21Z"
+  "sweeps_completed": 22,
+  "blocked_streak": 0,
+  "last_sweep_completed_at": "2026-12-02T01:14:41Z"
 }
