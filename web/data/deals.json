@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-03T17:36:52Z",
-    "status": "blocked",
-    "block_reason": "unexpected search page layout",
-    "last_success_at": "2026-12-03T07:30:44Z",
+    "updated_at": "2026-12-03T19:29:32Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-03T19:29:32Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,19 +11,19 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
-      "expired": 0,
+      "pages": 20,
+      "products": 851,
+      "candidates": 17,
+      "verified": 17,
+      "new_deals": 3,
+      "expired": 1,
       "alerts": 0
     },
     "sweep": {
-      "band": 12,
+      "band": 2,
       "bands": 15,
-      "completed": 22,
-      "last_completed_at": "2026-12-02T01:14:41Z"
+      "completed": 23,
+      "last_completed_at": "2026-12-03T19:27:20Z"
     }
   },
   "deals": [
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-02T17:57:10Z"
+      "last_checked": "2026-12-03T19:27:33Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -89,7 +89,7 @@
       "reference_price": 713.0,
       "discount": 90.5,
       "first_seen": "2026-11-17T04:34:03Z",
-      "last_checked": "2026-12-02T15:50:19Z"
+      "last_checked": "2026-12-03T19:28:25Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -105,7 +105,7 @@
       "reference_price": 538.0,
       "discount": 89.9,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-02T15:50:22Z"
+      "last_checked": "2026-12-03T19:28:27Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -124,6 +124,22 @@
       "last_checked": "2026-12-02T17:57:04Z"
     },
     {
+      "asin": "B0D49G7BNR",
+      "title": "WiWU LG-003 Sapphire Lens Protector iPhone 15 Pro Max - Titanium",
+      "image": "https://m.media-amazon.com/images/I/51qaBLq7cFL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0D49G7BNR?aod=1",
+      "price": 69.44,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 649.0,
+      "list_price": null,
+      "reference_price": 649.0,
+      "discount": 89.3,
+      "first_seen": "2026-11-17T04:34:07Z",
+      "last_checked": "2026-12-03T19:28:30Z"
+    },
+    {
       "asin": "B00BHHIPU2",
       "title": "Bosch Fuel Filter F026402017",
       "image": "https://m.media-amazon.com/images/I/41kOzuc8orL._AC_UL320_.jpg",
@@ -138,22 +154,6 @@
       "discount": 88.7,
       "first_seen": "2026-11-27T13:55:27Z",
       "last_checked": "2026-12-02T17:56:27Z"
-    },
-    {
-      "asin": "B0D49G7BNR",
-      "title": "WiWU LG-003 Sapphire Lens Protector iPhone 15 Pro Max - Titanium",
-      "image": "https://m.media-amazon.com/images/I/51qaBLq7cFL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D49G7BNR?aod=1",
-      "price": 76.0,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 649.0,
-      "list_price": null,
-      "reference_price": 649.0,
-      "discount": 88.3,
-      "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-02T15:50:25Z"
     },
     {
       "asin": "B08T7P3J1S",
@@ -185,7 +185,7 @@
       "reference_price": 195.0,
       "discount": 86.2,
       "first_seen": "2026-11-17T00:27:05Z",
-      "last_checked": "2026-12-02T17:57:12Z"
+      "last_checked": "2026-12-03T19:27:36Z"
     },
     {
       "asin": "B0CWFKL6Q2",
@@ -220,22 +220,6 @@
       "last_checked": "2026-12-02T17:57:16Z"
     },
     {
-      "asin": "B0D5J4DZHT",
-      "title": "Next Store Fashion Strong Hard Protective Folding Case Compatible For SamsungGalaxy Z Flip 4 With Finger Ring Holder (Light Blue)",
-      "image": "https://m.media-amazon.com/images/I/51iznUIzvSL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D5J4DZHT?aod=1",
-      "price": 78.36,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 506.25,
-      "list_price": null,
-      "reference_price": 506.25,
-      "discount": 84.5,
-      "first_seen": "2026-11-28T07:14:42Z",
-      "last_checked": "2026-12-02T15:50:28Z"
-    },
-    {
       "asin": "B0FJ2KFK88",
       "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
       "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
@@ -249,7 +233,7 @@
       "reference_price": 120.04,
       "discount": 84.4,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-02T17:57:19Z"
+      "last_checked": "2026-12-03T19:27:39Z"
     },
     {
       "asin": "0241583160",
@@ -282,6 +266,22 @@
       "discount": 84.2,
       "first_seen": "2026-11-25T12:42:29Z",
       "last_checked": "2026-12-02T17:56:32Z"
+    },
+    {
+      "asin": "B092MCKH6F",
+      "title": "Baby Finger Toothbrushes Teething Brush Toddler Clean Teeth Soft Bristles Dental Oral Hygiene Case (Clear)",
+      "image": "https://m.media-amazon.com/images/I/413tLi1zIAS._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B092MCKH6F?aod=1",
+      "price": 17.6,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 102.13,
+      "list_price": null,
+      "reference_price": 102.13,
+      "discount": 82.8,
+      "first_seen": "2026-12-03T19:27:45Z",
+      "last_checked": "2026-12-03T19:27:45Z"
     },
     {
       "asin": "B0D818XL29",
@@ -377,7 +377,7 @@
       "reference_price": 119.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-02T17:57:33Z"
+      "last_checked": "2026-12-03T19:27:48Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -425,7 +425,7 @@
       "reference_price": 263.0,
       "discount": 80.4,
       "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-12-02T15:50:33Z"
+      "last_checked": "2026-12-03T19:28:38Z"
     },
     {
       "asin": "B0C4M3D5ZN",
@@ -460,6 +460,22 @@
       "last_checked": "2026-12-02T17:57:24Z"
     },
     {
+      "asin": "B0FVWKL973",
+      "title": "Desk Ornament - Delightful 3D Printed Turtle Coaster and Cup Holder Symbolizing Patience, Humor, and Comfort While Adding a Playful Vibe to Office Desks, Study Rooms, and Living Spaces (beige)",
+      "image": "https://m.media-amazon.com/images/I/51jgLju+giL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FVWKL973?aod=1",
+      "price": 78.78,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 401.28,
+      "list_price": null,
+      "reference_price": 401.28,
+      "discount": 80.4,
+      "first_seen": "2026-11-17T05:34:38Z",
+      "last_checked": "2026-12-03T19:29:30Z"
+    },
+    {
       "asin": "B08YN9RG1C",
       "title": "PC (VGA) to TV (AV) converter adapter",
       "image": "https://m.media-amazon.com/images/I/415VcxpeD8L._AC_UL320_.jpg",
@@ -473,7 +489,7 @@
       "reference_price": 350.0,
       "discount": 80.3,
       "first_seen": "2026-12-01T07:24:02Z",
-      "last_checked": "2026-12-02T15:50:30Z"
+      "last_checked": "2026-12-03T19:28:36Z"
     },
     {
       "asin": "B09J2TSHS7",
@@ -489,7 +505,7 @@
       "reference_price": 350.0,
       "discount": 79.9,
       "first_seen": "2026-11-17T04:35:04Z",
-      "last_checked": "2026-12-02T15:52:03Z"
+      "last_checked": "2026-12-03T19:29:27Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -505,7 +521,7 @@
       "reference_price": 286.2,
       "discount": 79.9,
       "first_seen": "2026-11-25T19:59:42Z",
-      "last_checked": "2026-12-02T15:52:00Z"
+      "last_checked": "2026-12-03T19:29:24Z"
     },
     {
       "asin": "B09VSTZTHP",
@@ -524,22 +540,6 @@
       "last_checked": "2026-12-03T07:30:33Z"
     },
     {
-      "asin": "B0FVWKL973",
-      "title": "Desk Ornament - Delightful 3D Printed Turtle Coaster and Cup Holder Symbolizing Patience, Humor, and Comfort While Adding a Playful Vibe to Office Desks, Study Rooms, and Living Spaces (beige)",
-      "image": "https://m.media-amazon.com/images/I/51jgLju+giL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FVWKL973?aod=1",
-      "price": 80.88,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 401.28,
-      "list_price": null,
-      "reference_price": 401.28,
-      "discount": 79.8,
-      "first_seen": "2026-11-17T05:34:38Z",
-      "last_checked": "2026-12-02T15:52:05Z"
-    },
-    {
       "asin": "B0972NJM6W",
       "title": "Stefanplast Tosca peçete tutucu, plastik, mavi",
       "image": "https://m.media-amazon.com/images/I/41FRUtV83wL._AC_UL320_.jpg",
@@ -548,12 +548,12 @@
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 210.0,
+      "new_price": 147.57,
       "list_price": 460.0,
       "reference_price": 460.0,
       "discount": 79.6,
       "first_seen": "2026-11-17T05:34:52Z",
-      "last_checked": "2026-12-02T15:50:35Z"
+      "last_checked": "2026-12-03T19:28:42Z"
     },
     {
       "asin": "B0CM4XDW4Q",
@@ -601,7 +601,7 @@
       "reference_price": 250.0,
       "discount": 78.9,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-02T15:52:08Z"
+      "last_checked": "2026-12-03T19:29:32Z"
     },
     {
       "asin": "B09JL9VX3V",
@@ -617,7 +617,7 @@
       "reference_price": 255.52,
       "discount": 78.5,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-02T15:50:38Z"
+      "last_checked": "2026-12-03T19:28:45Z"
     },
     {
       "asin": "B0D11N23QH",
@@ -665,7 +665,7 @@
       "reference_price": 506.76,
       "discount": 78.1,
       "first_seen": "2026-11-17T05:34:44Z",
-      "last_checked": "2026-12-02T15:50:41Z"
+      "last_checked": "2026-12-03T19:28:47Z"
     },
     {
       "asin": "B0FN7HTV3R",
@@ -713,7 +713,7 @@
       "reference_price": 295.89,
       "discount": 77.5,
       "first_seen": "2026-12-02T15:50:44Z",
-      "last_checked": "2026-12-02T15:50:44Z"
+      "last_checked": "2026-12-03T19:28:50Z"
     },
     {
       "asin": "B0DBSR9Z6J",
@@ -745,7 +745,7 @@
       "reference_price": 93.0,
       "discount": 76.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-02T17:57:51Z"
+      "last_checked": "2026-12-03T19:27:51Z"
     },
     {
       "asin": "B0084DMYB8",
@@ -812,6 +812,22 @@
       "last_checked": "2026-12-02T17:58:01Z"
     },
     {
+      "asin": "B091CM9VJK",
+      "title": "Anti-Stress Fitness Boxing Stand Set With Adjustable Height, Punching Ball, Gloves, Inflation Pump - Gift for Boxing Lovers",
+      "image": "https://m.media-amazon.com/images/I/61jpw8Vw3HL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091CM9VJK?aod=1",
+      "price": 630.23,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 2591.0,
+      "list_price": null,
+      "reference_price": 2591.0,
+      "discount": 75.7,
+      "first_seen": "2026-11-17T20:07:38Z",
+      "last_checked": "2026-12-03T19:27:57Z"
+    },
+    {
       "asin": "B0DPVX9FMC",
       "title": "Stainless Steel Vacuum Insulated Carafe, 24-Hour Heat Retention, 2 Litres (Silver)",
       "image": "https://m.media-amazon.com/images/I/51hcJ0BSISL._AC_UL320_.jpg",
@@ -860,6 +876,22 @@
       "last_checked": "2026-12-03T07:29:39Z"
     },
     {
+      "asin": "B091CX7C8K",
+      "title": "Disposable Underarm Shields Pads - 6 Pairs for Short Sleeve and 6 Pairs for Long Sleeve",
+      "image": "https://m.media-amazon.com/images/I/61NiFVdrwDL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091CX7C8K?aod=1",
+      "price": 24.45,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 98.69,
+      "list_price": null,
+      "reference_price": 98.69,
+      "discount": 75.2,
+      "first_seen": "2026-12-03T19:27:59Z",
+      "last_checked": "2026-12-03T19:27:59Z"
+    },
+    {
       "asin": "B0F2K1SFWM",
       "title": "C.F.S Silicone Back Phone Protection Cover For Apple iPhone 13 Pro Max - 6.7 inch - Clear - CFSBAT4-687 | Durable Phone Case | Shockproof & Stylish Cover",
       "image": "https://m.media-amazon.com/images/I/317kylB-3SL._AC_UL320_.jpg",
@@ -873,7 +905,7 @@
       "reference_price": 119.0,
       "discount": 75.0,
       "first_seen": "2026-11-17T00:27:31Z",
-      "last_checked": "2026-12-03T07:29:42Z"
+      "last_checked": "2026-12-03T19:28:03Z"
     },
     {
       "asin": "B0D5MHJND8",
@@ -890,22 +922,6 @@
       "discount": 75.0,
       "first_seen": "2026-11-20T04:36:58Z",
       "last_checked": "2026-12-03T07:29:45Z"
-    },
-    {
-      "asin": "B091CM9VJK",
-      "title": "Anti-Stress Fitness Boxing Stand Set With Adjustable Height, Punching Ball, Gloves, Inflation Pump - Gift for Boxing Lovers",
-      "image": "https://m.media-amazon.com/images/I/61jpw8Vw3HL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B091CM9VJK?aod=1",
-      "price": 650.54,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 2591.0,
-      "list_price": null,
-      "reference_price": 2591.0,
-      "discount": 74.9,
-      "first_seen": "2026-11-17T20:07:38Z",
-      "last_checked": "2026-12-02T15:52:14Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -953,7 +969,7 @@
       "reference_price": 3589.0,
       "discount": 74.6,
       "first_seen": "2026-11-17T22:57:59Z",
-      "last_checked": "2026-12-03T07:29:47Z"
+      "last_checked": "2026-12-03T19:27:54Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -970,6 +986,22 @@
       "discount": 74.5,
       "first_seen": "2026-11-19T05:39:54Z",
       "last_checked": "2026-12-03T07:30:42Z"
+    },
+    {
+      "asin": "B0D4BWDG51",
+      "title": "BasketBall Size 5, Multi Color",
+      "image": "https://m.media-amazon.com/images/I/819TffIOacL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0D4BWDG51?aod=1",
+      "price": 198.99,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 779.0,
+      "list_price": null,
+      "reference_price": 779.0,
+      "discount": 74.5,
+      "first_seen": "2026-11-17T14:24:53Z",
+      "last_checked": "2026-12-03T19:29:19Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -1097,7 +1129,7 @@
       "reference_price": 276.0,
       "discount": 73.7,
       "first_seen": "2026-11-17T04:35:14Z",
-      "last_checked": "2026-12-02T15:50:46Z"
+      "last_checked": "2026-12-03T19:28:52Z"
     },
     {
       "asin": "B0DLTQ7B7F",
@@ -1161,7 +1193,7 @@
       "reference_price": 342.0,
       "discount": 73.6,
       "first_seen": "2026-11-17T04:35:47Z",
-      "last_checked": "2026-12-02T15:50:49Z"
+      "last_checked": "2026-12-03T19:28:56Z"
     },
     {
       "asin": "B0DYDTK1FY",
@@ -1196,22 +1228,6 @@
       "last_checked": "2026-12-03T07:29:25Z"
     },
     {
-      "asin": "B0D4BWDG51",
-      "title": "BasketBall Size 5, Multi Color",
-      "image": "https://m.media-amazon.com/images/I/819TffIOacL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D4BWDG51?aod=1",
-      "price": 210.2,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 779.0,
-      "list_price": null,
-      "reference_price": 779.0,
-      "discount": 73.0,
-      "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-02T15:51:50Z"
-    },
-    {
       "asin": "B0DGDT46N6",
       "title": "Premium Kitchen Towels Resistant Cloth, Washable Reusable Large Wipes, Magic Cleaning Wipes High Efficiency Oil-Proof Waterproof (Box of 10)",
       "image": "https://m.media-amazon.com/images/I/81bXjPpsjML._AC_UL320_.jpg",
@@ -1225,7 +1241,7 @@
       "reference_price": 258.72,
       "discount": 73.0,
       "first_seen": "2026-11-19T05:39:57Z",
-      "last_checked": "2026-12-02T15:51:58Z"
+      "last_checked": "2026-12-03T19:29:21Z"
     },
     {
       "asin": "B0968ZVF49",
@@ -1257,7 +1273,7 @@
       "reference_price": 385.99,
       "discount": 72.9,
       "first_seen": "2026-12-01T10:16:08Z",
-      "last_checked": "2026-12-02T15:50:55Z"
+      "last_checked": "2026-12-03T19:28:59Z"
     },
     {
       "asin": "B0922ZNXHD",
@@ -1289,7 +1305,7 @@
       "reference_price": 89.09,
       "discount": 72.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-03T07:30:03Z"
+      "last_checked": "2026-12-03T19:28:06Z"
     },
     {
       "asin": "B0DPKXFS4S",
@@ -1305,7 +1321,7 @@
       "reference_price": 41.0,
       "discount": 72.6,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-03T07:30:05Z"
+      "last_checked": "2026-12-03T19:28:09Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1353,7 +1369,7 @@
       "reference_price": 300.0,
       "discount": 72.5,
       "first_seen": "2026-11-18T12:04:43Z",
-      "last_checked": "2026-12-02T15:50:57Z"
+      "last_checked": "2026-12-03T19:29:03Z"
     },
     {
       "asin": "B0CLRP4QZ7",
@@ -1404,6 +1420,22 @@
       "last_checked": "2026-12-02T15:52:29Z"
     },
     {
+      "asin": "B0968YQ2T2",
+      "title": "small rectangle plastic spit with handle , 4x8x6\", Assorted colors",
+      "image": "https://m.media-amazon.com/images/I/61YjKRrGKXL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0968YQ2T2?aod=1",
+      "price": 11.72,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 42.23,
+      "list_price": null,
+      "reference_price": 42.23,
+      "discount": 72.2,
+      "first_seen": "2026-12-01T00:32:20Z",
+      "last_checked": "2026-12-03T19:28:12Z"
+    },
+    {
       "asin": "B0CVH9S847",
       "title": "Portable Blender, Personal Size Blender, Battery Operated USB Juicer Blender for Juices and Smoothies for Travel and Sports",
       "image": "https://m.media-amazon.com/images/I/6121jZhAgeL._AC_UL320_.jpg",
@@ -1433,7 +1465,7 @@
       "reference_price": 95.0,
       "discount": 71.9,
       "first_seen": "2026-11-17T00:27:34Z",
-      "last_checked": "2026-12-03T07:30:15Z"
+      "last_checked": "2026-12-03T19:28:15Z"
     },
     {
       "asin": "B09Q8119WS",
@@ -1468,20 +1500,36 @@
       "last_checked": "2026-12-03T07:29:31Z"
     },
     {
-      "asin": "B0968YQ2T2",
-      "title": "small rectangle plastic spit with handle , 4x8x6\", Assorted colors",
-      "image": "https://m.media-amazon.com/images/I/61YjKRrGKXL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0968YQ2T2?aod=1",
-      "price": 11.96,
+      "asin": "B091CRQQBY",
+      "title": "MLP028 My Little Pony Children's Room Window Scenery Wall Sticker Background Wall Wall Sticker Kindergarten Decoration Sticker",
+      "image": "https://m.media-amazon.com/images/I/61ZItulf1zL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091CRQQBY?aod=1",
+      "price": 117.08,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 414.5,
+      "list_price": null,
+      "reference_price": 414.5,
+      "discount": 71.8,
+      "first_seen": "2026-12-01T10:16:13Z",
+      "last_checked": "2026-12-03T19:29:16Z"
+    },
+    {
+      "asin": "B07F71DBGG",
+      "title": "adidas unisex-adult ADILETTE AQUA Swimming slides",
+      "image": "https://m.media-amazon.com/images/I/51jqS4qfcdL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B07F71DBGG?aod=1",
+      "price": 622.85,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 42.23,
-      "list_price": null,
-      "reference_price": 42.23,
+      "new_price": 1539.0,
+      "list_price": 2199.0,
+      "reference_price": 2199.0,
       "discount": 71.7,
-      "first_seen": "2026-12-01T00:32:20Z",
-      "last_checked": "2026-12-02T15:51:00Z"
+      "first_seen": "2026-12-03T19:28:18Z",
+      "last_checked": "2026-12-03T19:28:18Z"
     },
     {
       "asin": "B0BW66CXKT",
@@ -1497,7 +1545,7 @@
       "reference_price": 92.43,
       "discount": 71.4,
       "first_seen": "2026-12-01T00:32:23Z",
-      "last_checked": "2026-12-02T15:51:02Z"
+      "last_checked": "2026-12-03T19:28:22Z"
     },
     {
       "asin": "B0D8199FKW",
@@ -1513,7 +1561,7 @@
       "reference_price": 285.0,
       "discount": 71.2,
       "first_seen": "2026-11-18T01:14:55Z",
-      "last_checked": "2026-12-02T15:51:08Z"
+      "last_checked": "2026-12-03T19:29:06Z"
     },
     {
       "asin": "B0GGCGRJ1Y",
@@ -1545,7 +1593,7 @@
       "reference_price": 245.0,
       "discount": 70.9,
       "first_seen": "2026-11-17T05:35:25Z",
-      "last_checked": "2026-12-02T15:51:11Z"
+      "last_checked": "2026-12-03T19:29:08Z"
     },
     {
       "asin": "B0BNTQ3KWQ",
@@ -1561,7 +1609,7 @@
       "reference_price": 364.0,
       "discount": 70.4,
       "first_seen": "2026-12-01T10:16:10Z",
-      "last_checked": "2026-12-02T15:51:14Z"
+      "last_checked": "2026-12-03T19:29:11Z"
     },
     {
       "asin": "B0DJN4BN12",
@@ -1577,23 +1625,7 @@
       "reference_price": 151.88,
       "discount": 70.3,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-02T15:51:18Z"
-    },
-    {
-      "asin": "B091CRQQBY",
-      "title": "MLP028 My Little Pony Children's Room Window Scenery Wall Sticker Background Wall Wall Sticker Kindergarten Decoration Sticker",
-      "image": "https://m.media-amazon.com/images/I/61ZItulf1zL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B091CRQQBY?aod=1",
-      "price": 123.6,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 414.5,
-      "list_price": null,
-      "reference_price": 414.5,
-      "discount": 70.2,
-      "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-02T15:51:23Z"
+      "last_checked": "2026-12-03T19:29:13Z"
     },
     {
       "asin": "B0DCZD6NDD",
