@@ -1,11 +1,30 @@
 {
   "cursor": {
-    "band": 1,
-    "page": 1
+    "band": 3,
+    "page": 7
   },
-  "queue": [],
+  "queue": [
+    {
+      "asin": "B08D98PKY7",
+      "title": "Crysendo APL Air-Pods Pro Ear Tips Silicone Small Replacement Ear Tips for Air-Pods Pro & Air-Pods Pro 2 | Pain Reducing, Anti-Slip Eartips | Fits in The Charging Case (2 Sets, 4Pc) (White)",
+      "image": "https://m.media-amazon.com/images/I/412Yz1kq-yL._AC_UL320_.jpg",
+      "main_price": 220.0,
+      "list_price": null,
+      "secondary_price": 65.94,
+      "prelim_discount": 70.0
+    },
+    {
+      "asin": "B0CHTBRBHV",
+      "title": "Next store Metal Band Compatible with Apple Watch Band 42/44/45/49 Ultra Series SE 6/5/4/3/2/1 Stainless Steel Strap for iWatch",
+      "image": "https://m.media-amazon.com/images/I/81gRGVKlPmL._AC_UL320_.jpg",
+      "main_price": 305.41,
+      "list_price": null,
+      "secondary_price": 91.49,
+      "prelim_discount": 70.0
+    }
+  ],
   "notified": {},
   "sweeps_completed": 23,
-  "blocked_streak": 2,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-12-03T19:27:20Z"
 }
