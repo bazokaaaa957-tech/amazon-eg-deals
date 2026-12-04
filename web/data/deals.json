@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-04T06:38:07Z",
+    "updated_at": "2026-12-04T08:07:05Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-12-04T06:38:07Z",
+    "last_success_at": "2026-12-04T08:07:05Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -12,15 +12,15 @@
     },
     "run": {
       "pages": 20,
-      "products": 858,
-      "candidates": 13,
-      "verified": 13,
-      "new_deals": 3,
-      "expired": 1,
+      "products": 870,
+      "candidates": 8,
+      "verified": 8,
+      "new_deals": 0,
+      "expired": 2,
       "alerts": 0
     },
     "sweep": {
-      "band": 7,
+      "band": 10,
       "bands": 15,
       "completed": 23,
       "last_completed_at": "2026-12-03T19:27:20Z"
@@ -89,7 +89,7 @@
       "reference_price": 713.0,
       "discount": 90.5,
       "first_seen": "2026-11-17T04:34:03Z",
-      "last_checked": "2026-12-03T19:28:25Z"
+      "last_checked": "2026-12-04T08:05:59Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -105,7 +105,7 @@
       "reference_price": 538.0,
       "discount": 89.9,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-04T01:41:45Z"
+      "last_checked": "2026-12-04T08:06:30Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -137,7 +137,7 @@
       "reference_price": 649.0,
       "discount": 89.3,
       "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-04T01:41:47Z"
+      "last_checked": "2026-12-04T08:06:32Z"
     },
     {
       "asin": "B00BHHIPU2",
@@ -169,7 +169,7 @@
       "reference_price": 2107.0,
       "discount": 87.4,
       "first_seen": "2026-11-17T14:24:39Z",
-      "last_checked": "2026-12-04T01:44:27Z"
+      "last_checked": "2026-12-04T08:05:30Z"
     },
     {
       "asin": "1405328576",
@@ -201,7 +201,7 @@
       "reference_price": 1382.0,
       "discount": 85.4,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-04T01:43:47Z"
+      "last_checked": "2026-12-04T08:05:34Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -217,7 +217,7 @@
       "reference_price": 259.0,
       "discount": 84.8,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-04T01:41:51Z"
+      "last_checked": "2026-12-04T08:06:35Z"
     },
     {
       "asin": "B0FJ2KFK88",
@@ -234,22 +234,6 @@
       "discount": 84.7,
       "first_seen": "2026-11-17T00:26:58Z",
       "last_checked": "2026-12-04T06:37:33Z"
-    },
-    {
-      "asin": "B08JD5BPH3",
-      "title": "CTR CL0261L Stabilizer Link",
-      "image": "https://m.media-amazon.com/images/I/61X0v6GIleL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B08JD5BPH3?aod=1",
-      "price": 65.22,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 416.1,
-      "list_price": null,
-      "reference_price": 416.1,
-      "discount": 84.3,
-      "first_seen": "2026-12-04T01:41:53Z",
-      "last_checked": "2026-12-04T01:41:53Z"
     },
     {
       "asin": "B079T4XCFG",
@@ -297,7 +281,7 @@
       "reference_price": 265.0,
       "discount": 82.7,
       "first_seen": "2026-12-02T01:15:48Z",
-      "last_checked": "2026-12-04T01:41:55Z"
+      "last_checked": "2026-12-04T08:06:41Z"
     },
     {
       "asin": "B0D56NMF1M",
@@ -313,7 +297,7 @@
       "reference_price": 1435.0,
       "discount": 82.2,
       "first_seen": "2026-11-18T15:30:38Z",
-      "last_checked": "2026-12-04T01:44:32Z"
+      "last_checked": "2026-12-04T08:05:37Z"
     },
     {
       "asin": "B0B5HBY451",
@@ -329,7 +313,7 @@
       "reference_price": 237.0,
       "discount": 81.7,
       "first_seen": "2026-11-30T01:16:21Z",
-      "last_checked": "2026-12-04T01:42:01Z"
+      "last_checked": "2026-12-04T08:06:47Z"
     },
     {
       "asin": "B08W9K5CMK",
@@ -361,7 +345,7 @@
       "reference_price": 235.01,
       "discount": 81.2,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-04T01:42:04Z"
+      "last_checked": "2026-12-04T08:06:49Z"
     },
     {
       "asin": "B09232FTX8",
@@ -393,7 +377,7 @@
       "reference_price": 252.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-12-04T01:42:07Z"
+      "last_checked": "2026-12-04T08:06:53Z"
     },
     {
       "asin": "B0001AU7SO",
@@ -441,7 +425,7 @@
       "reference_price": 263.0,
       "discount": 80.4,
       "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-12-04T01:42:10Z"
+      "last_checked": "2026-12-04T08:06:55Z"
     },
     {
       "asin": "B0922ZQF1D",
@@ -457,7 +441,7 @@
       "reference_price": 250.0,
       "discount": 80.4,
       "first_seen": "2026-12-02T01:15:51Z",
-      "last_checked": "2026-12-04T01:41:59Z"
+      "last_checked": "2026-12-04T08:06:44Z"
     },
     {
       "asin": "B0FVWKL973",
@@ -473,7 +457,7 @@
       "reference_price": 401.28,
       "discount": 80.4,
       "first_seen": "2026-11-17T05:34:38Z",
-      "last_checked": "2026-12-03T19:29:30Z"
+      "last_checked": "2026-12-04T08:06:23Z"
     },
     {
       "asin": "B08YN9RG1C",
@@ -489,7 +473,23 @@
       "reference_price": 350.0,
       "discount": 80.3,
       "first_seen": "2026-12-01T07:24:02Z",
-      "last_checked": "2026-12-04T01:42:13Z"
+      "last_checked": "2026-12-04T08:06:58Z"
+    },
+    {
+      "asin": "B0965LVXJ7",
+      "title": "Plastic Trash Bin - Assorted Colors - 28HX29W cm",
+      "image": "https://m.media-amazon.com/images/I/610XQNsbDpL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0965LVXJ7?aod=1",
+      "price": 57.12,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 71.55,
+      "list_price": 286.2,
+      "reference_price": 286.2,
+      "discount": 80.0,
+      "first_seen": "2026-11-25T19:59:42Z",
+      "last_checked": "2026-12-04T08:06:17Z"
     },
     {
       "asin": "B09J2TSHS7",
@@ -505,23 +505,7 @@
       "reference_price": 350.0,
       "discount": 79.9,
       "first_seen": "2026-11-17T04:35:04Z",
-      "last_checked": "2026-12-03T19:29:27Z"
-    },
-    {
-      "asin": "B0965LVXJ7",
-      "title": "Plastic Trash Bin - Assorted Colors - 28HX29W cm",
-      "image": "https://m.media-amazon.com/images/I/610XQNsbDpL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0965LVXJ7?aod=1",
-      "price": 57.55,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 71.55,
-      "list_price": 286.2,
-      "reference_price": 286.2,
-      "discount": 79.9,
-      "first_seen": "2026-11-25T19:59:42Z",
-      "last_checked": "2026-12-03T19:29:24Z"
+      "last_checked": "2026-12-04T08:06:20Z"
     },
     {
       "asin": "B09VSTZTHP",
@@ -553,7 +537,7 @@
       "reference_price": 460.0,
       "discount": 79.6,
       "first_seen": "2026-11-17T05:34:52Z",
-      "last_checked": "2026-12-04T01:42:18Z"
+      "last_checked": "2026-12-04T08:07:05Z"
     },
     {
       "asin": "B0CM4XDW4Q",
@@ -569,7 +553,7 @@
       "reference_price": 199.0,
       "discount": 79.6,
       "first_seen": "2026-11-17T00:27:10Z",
-      "last_checked": "2026-12-04T01:42:16Z"
+      "last_checked": "2026-12-04T08:07:02Z"
     },
     {
       "asin": "B08KGKQ6MB",
@@ -601,7 +585,7 @@
       "reference_price": 250.0,
       "discount": 78.9,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-03T19:29:32Z"
+      "last_checked": "2026-12-04T08:06:27Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -649,7 +633,7 @@
       "reference_price": 1129.0,
       "discount": 78.4,
       "first_seen": "2026-11-26T11:30:55Z",
-      "last_checked": "2026-12-04T01:43:57Z"
+      "last_checked": "2026-12-04T08:05:39Z"
     },
     {
       "asin": "B0D11N23QH",
@@ -809,7 +793,7 @@
       "reference_price": 1029.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-12-04T01:44:39Z"
+      "last_checked": "2026-12-04T08:05:42Z"
     },
     {
       "asin": "B0BN44LG9S",
@@ -857,7 +841,7 @@
       "reference_price": 1175.0,
       "discount": 75.6,
       "first_seen": "2026-12-02T17:56:44Z",
-      "last_checked": "2026-12-04T01:44:00Z"
+      "last_checked": "2026-12-04T08:05:45Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -969,7 +953,7 @@
       "reference_price": 1276.0,
       "discount": 74.8,
       "first_seen": "2026-11-25T17:07:17Z",
-      "last_checked": "2026-12-04T01:44:36Z"
+      "last_checked": "2026-12-04T08:05:48Z"
     },
     {
       "asin": "B0CP87RW7M",
@@ -1049,7 +1033,7 @@
       "reference_price": 779.0,
       "discount": 74.5,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-03T19:29:19Z"
+      "last_checked": "2026-12-04T08:06:12Z"
     },
     {
       "asin": "B07W554911",
@@ -1188,12 +1172,12 @@
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 355.9,
+      "new_price": 343.64,
       "list_price": 911.46,
       "reference_price": 911.46,
       "discount": 73.6,
       "first_seen": "2026-11-27T16:03:20Z",
-      "last_checked": "2026-12-04T01:44:09Z"
+      "last_checked": "2026-12-04T08:05:50Z"
     },
     {
       "asin": "B0CLYR41RL",
@@ -1257,7 +1241,7 @@
       "reference_price": 258.72,
       "discount": 73.0,
       "first_seen": "2026-11-19T05:39:57Z",
-      "last_checked": "2026-12-03T19:29:21Z"
+      "last_checked": "2026-12-04T08:06:15Z"
     },
     {
       "asin": "B0968ZVF49",
@@ -1497,23 +1481,7 @@
       "reference_price": 414.5,
       "discount": 71.8,
       "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-03T19:29:16Z"
-    },
-    {
-      "asin": "B07F71DBGG",
-      "title": "adidas unisex-adult ADILETTE AQUA Swimming slides",
-      "image": "https://m.media-amazon.com/images/I/51jqS4qfcdL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B07F71DBGG?aod=1",
-      "price": 622.85,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 1539.0,
-      "list_price": 2199.0,
-      "reference_price": 2199.0,
-      "discount": 71.7,
-      "first_seen": "2026-12-03T19:28:18Z",
-      "last_checked": "2026-12-03T19:28:18Z"
+      "last_checked": "2026-12-04T08:06:09Z"
     },
     {
       "asin": "B0BW66CXKT",
@@ -1529,7 +1497,7 @@
       "reference_price": 92.43,
       "discount": 71.4,
       "first_seen": "2026-12-01T00:32:23Z",
-      "last_checked": "2026-12-03T19:28:22Z"
+      "last_checked": "2026-12-04T08:05:56Z"
     },
     {
       "asin": "B08YNLW3Y6",
@@ -1561,7 +1529,7 @@
       "reference_price": 285.0,
       "discount": 71.2,
       "first_seen": "2026-11-18T01:14:55Z",
-      "last_checked": "2026-12-03T19:29:06Z"
+      "last_checked": "2026-12-04T08:06:02Z"
     },
     {
       "asin": "B0GGCGRJ1Y",
@@ -1625,7 +1593,7 @@
       "reference_price": 364.0,
       "discount": 70.4,
       "first_seen": "2026-12-01T10:16:10Z",
-      "last_checked": "2026-12-03T19:29:11Z"
+      "last_checked": "2026-12-04T08:06:05Z"
     },
     {
       "asin": "B0BPNY8W7C",
