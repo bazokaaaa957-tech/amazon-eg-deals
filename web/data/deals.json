@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T09:58:51Z",
+    "updated_at": "2026-12-05T10:59:40Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-12-05T09:58:51Z",
+    "last_success_at": "2026-12-05T10:59:40Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -12,15 +12,15 @@
     },
     "run": {
       "pages": 20,
-      "products": 862,
-      "candidates": 8,
-      "verified": 8,
+      "products": 870,
+      "candidates": 6,
+      "verified": 6,
       "new_deals": 1,
       "expired": 2,
       "alerts": 0
     },
     "sweep": {
-      "band": 8,
+      "band": 11,
       "bands": 15,
       "completed": 24,
       "last_completed_at": "2026-12-04T20:25:28Z"
@@ -121,7 +121,7 @@
       "reference_price": 534.0,
       "discount": 89.4,
       "first_seen": "2026-11-21T22:43:32Z",
-      "last_checked": "2026-12-04T20:28:02Z"
+      "last_checked": "2026-12-05T10:59:21Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -220,6 +220,22 @@
       "last_checked": "2026-12-05T09:57:23Z"
     },
     {
+      "asin": "B08Y96XHX8",
+      "title": "Tempered glass screen protector for huawei honor 8X-black5d",
+      "image": "https://m.media-amazon.com/images/I/61zorf1MdfL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B08Y96XHX8?aod=1",
+      "price": 24.26,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 150.0,
+      "list_price": null,
+      "reference_price": 150.0,
+      "discount": 83.8,
+      "first_seen": "2026-11-17T00:26:52Z",
+      "last_checked": "2026-12-05T10:58:50Z"
+    },
+    {
       "asin": "B092MCKH6F",
       "title": "Baby Finger Toothbrushes Teething Brush Toddler Clean Teeth Soft Bristles Dental Oral Hygiene Case (Clear)",
       "image": "https://m.media-amazon.com/images/I/413tLi1zIAS._AC_UL320_.jpg",
@@ -265,7 +281,7 @@
       "reference_price": 1435.0,
       "discount": 82.2,
       "first_seen": "2026-11-18T15:30:38Z",
-      "last_checked": "2026-12-05T03:06:28Z"
+      "last_checked": "2026-12-05T10:58:14Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -313,7 +329,7 @@
       "reference_price": 635.0,
       "discount": 81.7,
       "first_seen": "2026-11-17T05:34:36Z",
-      "last_checked": "2026-12-04T20:28:17Z"
+      "last_checked": "2026-12-05T10:59:27Z"
     },
     {
       "asin": "B09232FTX8",
@@ -601,7 +617,7 @@
       "reference_price": 178.13,
       "discount": 78.3,
       "first_seen": "2026-12-01T07:24:29Z",
-      "last_checked": "2026-12-04T20:28:05Z"
+      "last_checked": "2026-12-05T10:59:24Z"
     },
     {
       "asin": "B0D11N23QH",
@@ -650,6 +666,22 @@
       "discount": 78.0,
       "first_seen": "2026-11-21T22:43:57Z",
       "last_checked": "2026-12-05T03:05:34Z"
+    },
+    {
+      "asin": "B0FR3J4YQ5",
+      "title": "Royal Leerdam Freya 12-Piece Glassware Set, Premium Crystal for Wine, Water, or Cocktails",
+      "image": "https://m.media-amazon.com/images/I/71+o6salTiL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FR3J4YQ5?aod=1",
+      "price": 396.94,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 1773.87,
+      "list_price": null,
+      "reference_price": 1773.87,
+      "discount": 77.6,
+      "first_seen": "2026-12-05T10:58:17Z",
+      "last_checked": "2026-12-05T10:58:17Z"
     },
     {
       "asin": "B09FZYP7DV",
@@ -729,7 +761,7 @@
       "reference_price": 1445.0,
       "discount": 76.7,
       "first_seen": "2026-11-27T16:03:25Z",
-      "last_checked": "2026-12-04T20:28:47Z"
+      "last_checked": "2026-12-05T10:59:37Z"
     },
     {
       "asin": "B096L7LJBZ",
@@ -746,6 +778,22 @@
       "discount": 76.5,
       "first_seen": "2026-12-04T20:26:47Z",
       "last_checked": "2026-12-05T09:58:38Z"
+    },
+    {
+      "asin": "B0FCXQWRHW",
+      "title": "3 PCS Silicone Fishing Rod Holder Ball Straps with 5 Hole Portable,Rubber Fishing Pole Clips Fly Fishing Accessories.",
+      "image": "https://m.media-amazon.com/images/I/51n8thXOkeL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FCXQWRHW?aod=1",
+      "price": 142.59,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 599.0,
+      "list_price": null,
+      "reference_price": 599.0,
+      "discount": 76.2,
+      "first_seen": "2026-11-17T14:24:56Z",
+      "last_checked": "2026-12-05T10:59:40Z"
     },
     {
       "asin": "B0FWS4P8TK",
@@ -777,7 +825,7 @@
       "reference_price": 1029.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-12-05T03:06:33Z"
+      "last_checked": "2026-12-05T10:58:19Z"
     },
     {
       "asin": "B091CM9VJK",
@@ -809,7 +857,7 @@
       "reference_price": 1175.0,
       "discount": 75.6,
       "first_seen": "2026-12-02T17:56:44Z",
-      "last_checked": "2026-12-05T03:06:36Z"
+      "last_checked": "2026-12-05T10:58:22Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -876,22 +924,6 @@
       "last_checked": "2026-12-05T09:58:51Z"
     },
     {
-      "asin": "B0FCXQWRHW",
-      "title": "3 PCS Silicone Fishing Rod Holder Ball Straps with 5 Hole Portable,Rubber Fishing Pole Clips Fly Fishing Accessories.",
-      "image": "https://m.media-amazon.com/images/I/51n8thXOkeL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FCXQWRHW?aod=1",
-      "price": 150.99,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 599.0,
-      "list_price": null,
-      "reference_price": 599.0,
-      "discount": 74.8,
-      "first_seen": "2026-11-17T14:24:56Z",
-      "last_checked": "2026-12-04T20:28:54Z"
-    },
-    {
       "asin": "B0F79GSXW5",
       "title": "Flash Kids Roller Skates with Protective Gear Set, 1 Rows model 2025-2026",
       "image": "https://m.media-amazon.com/images/I/61MrZSVBIiL._AC_UL320_.jpg",
@@ -905,7 +937,7 @@
       "reference_price": 1276.0,
       "discount": 74.8,
       "first_seen": "2026-11-25T17:07:17Z",
-      "last_checked": "2026-12-05T03:06:39Z"
+      "last_checked": "2026-12-05T10:58:25Z"
     },
     {
       "asin": "B0CP87RW7M",
@@ -953,7 +985,7 @@
       "reference_price": 120.0,
       "discount": 74.7,
       "first_seen": "2026-12-01T07:24:49Z",
-      "last_checked": "2026-12-04T20:27:05Z"
+      "last_checked": "2026-12-05T10:58:30Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -1001,7 +1033,7 @@
       "reference_price": 1299.0,
       "discount": 74.4,
       "first_seen": "2026-11-30T23:14:56Z",
-      "last_checked": "2026-12-05T03:07:23Z"
+      "last_checked": "2026-12-05T10:58:27Z"
     },
     {
       "asin": "B0CRBCH4MB",
@@ -1033,7 +1065,7 @@
       "reference_price": 389.0,
       "discount": 74.3,
       "first_seen": "2026-12-01T10:16:06Z",
-      "last_checked": "2026-12-04T20:28:44Z"
+      "last_checked": "2026-12-05T10:59:34Z"
     },
     {
       "asin": "B0DGDT46N6",
@@ -1081,7 +1113,7 @@
       "reference_price": 41.0,
       "discount": 74.1,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-04T20:27:07Z"
+      "last_checked": "2026-12-05T10:58:33Z"
     },
     {
       "asin": "B0CLYR41RL",
@@ -1097,7 +1129,7 @@
       "reference_price": 179.0,
       "discount": 74.0,
       "first_seen": "2026-11-20T04:36:41Z",
-      "last_checked": "2026-12-04T20:27:09Z"
+      "last_checked": "2026-12-05T10:58:35Z"
     },
     {
       "asin": "B0DJFVKRGC",
@@ -1113,7 +1145,7 @@
       "reference_price": 170.17,
       "discount": 73.9,
       "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-04T20:27:13Z"
+      "last_checked": "2026-12-05T10:58:38Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -1145,7 +1177,7 @@
       "reference_price": 145.0,
       "discount": 73.7,
       "first_seen": "2026-11-17T00:29:30Z",
-      "last_checked": "2026-12-04T20:27:16Z"
+      "last_checked": "2026-12-05T10:58:41Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1178,22 +1210,6 @@
       "discount": 73.6,
       "first_seen": "2026-11-17T04:35:47Z",
       "last_checked": "2026-12-05T03:05:46Z"
-    },
-    {
-      "asin": "B08DDFT8ND",
-      "title": "burger press hamburger press patty maker non-stick aluminum burger press patty maker mold with 100 wax papers for barbecue grill stuffed cheeseburger burger stuffer beef",
-      "image": "https://m.media-amazon.com/images/I/712NAROZxwL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B08DDFT8ND?aod=1",
-      "price": 31.73,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 103.61,
-      "list_price": 120.0,
-      "reference_price": 120.0,
-      "discount": 73.6,
-      "first_seen": "2026-12-04T20:27:19Z",
-      "last_checked": "2026-12-04T20:27:19Z"
     },
     {
       "asin": "B0F924T6L2",
@@ -1273,23 +1289,7 @@
       "reference_price": 149.9,
       "discount": 72.9,
       "first_seen": "2026-11-23T13:21:15Z",
-      "last_checked": "2026-12-04T20:27:21Z"
-    },
-    {
-      "asin": "B08Y96XHX8",
-      "title": "Tempered glass screen protector for huawei honor 8X-black5d",
-      "image": "https://m.media-amazon.com/images/I/61zorf1MdfL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B08Y96XHX8?aod=1",
-      "price": 24.26,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 89.09,
-      "list_price": null,
-      "reference_price": 89.09,
-      "discount": 72.8,
-      "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-04T20:27:24Z"
+      "last_checked": "2026-12-05T10:58:47Z"
     },
     {
       "asin": "B08YNPJKX3",
@@ -1321,7 +1321,7 @@
       "reference_price": 169.0,
       "discount": 72.3,
       "first_seen": "2026-12-01T07:24:37Z",
-      "last_checked": "2026-12-04T20:27:30Z"
+      "last_checked": "2026-12-05T10:58:55Z"
     },
     {
       "asin": "B09Q8119WS",
@@ -1337,7 +1337,7 @@
       "reference_price": 166.44,
       "discount": 72.3,
       "first_seen": "2026-12-01T07:25:10Z",
-      "last_checked": "2026-12-04T20:27:27Z"
+      "last_checked": "2026-12-05T10:58:52Z"
     },
     {
       "asin": "B0968YQ2T2",
@@ -1353,7 +1353,7 @@
       "reference_price": 42.23,
       "discount": 72.2,
       "first_seen": "2026-12-01T00:32:20Z",
-      "last_checked": "2026-12-04T20:27:32Z"
+      "last_checked": "2026-12-05T10:58:57Z"
     },
     {
       "asin": "B0CVH9S847",
@@ -1369,7 +1369,7 @@
       "reference_price": 176.02,
       "discount": 72.1,
       "first_seen": "2026-12-01T07:25:06Z",
-      "last_checked": "2026-12-04T20:27:55Z"
+      "last_checked": "2026-12-05T10:59:18Z"
     },
     {
       "asin": "B0FJGXWS2T",
@@ -1385,7 +1385,7 @@
       "reference_price": 95.0,
       "discount": 71.9,
       "first_seen": "2026-11-17T00:27:34Z",
-      "last_checked": "2026-12-04T20:27:35Z"
+      "last_checked": "2026-12-05T10:59:01Z"
     },
     {
       "asin": "B00EZ5XD8W",
@@ -1417,7 +1417,7 @@
       "reference_price": 141.0,
       "discount": 71.9,
       "first_seen": "2026-12-04T01:43:11Z",
-      "last_checked": "2026-12-04T20:27:37Z"
+      "last_checked": "2026-12-05T10:59:04Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -1468,22 +1468,6 @@
       "last_checked": "2026-12-05T03:06:02Z"
     },
     {
-      "asin": "B0BW66CXKT",
-      "title": "Collapsible Water Container Bag, Portable Outdoor Folding Storage Jug Water Carrier, Reusable Grain Moisture Proof Sealed Bag Grain Storage Tank, Grain Rice Food Storage Bag (5, bag, 1, 1)",
-      "image": "https://m.media-amazon.com/images/I/41-zPLy2JjL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BW66CXKT?aod=1",
-      "price": 26.45,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 83.96,
-      "list_price": 92.43,
-      "reference_price": 92.43,
-      "discount": 71.4,
-      "first_seen": "2026-12-01T00:32:23Z",
-      "last_checked": "2026-12-04T20:27:43Z"
-    },
-    {
       "asin": "B0BCZ64NTS",
       "title": "Nish 12 Piece Clear Color Dish Holder (Large)",
       "image": "https://m.media-amazon.com/images/I/51cpE2y7S3L._AC_UL320_.jpg",
@@ -1497,7 +1481,7 @@
       "reference_price": 99.0,
       "discount": 71.4,
       "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-04T20:27:41Z"
+      "last_checked": "2026-12-05T10:59:08Z"
     },
     {
       "asin": "B0D8199FKW",
@@ -1577,7 +1561,7 @@
       "reference_price": 132.2,
       "discount": 70.6,
       "first_seen": "2026-12-04T01:43:24Z",
-      "last_checked": "2026-12-04T20:27:46Z"
+      "last_checked": "2026-12-05T10:59:13Z"
     },
     {
       "asin": "B08D98PKY7",
@@ -1593,7 +1577,7 @@
       "reference_price": 220.0,
       "discount": 70.5,
       "first_seen": "2026-12-04T06:36:50Z",
-      "last_checked": "2026-12-04T20:28:39Z"
+      "last_checked": "2026-12-05T10:59:30Z"
     },
     {
       "asin": "B0BNTQ3KWQ",
@@ -1641,7 +1625,7 @@
       "reference_price": 151.88,
       "discount": 70.3,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-04T20:27:50Z"
+      "last_checked": "2026-12-05T10:59:15Z"
     },
     {
       "asin": "B0DCZD6NDD",
