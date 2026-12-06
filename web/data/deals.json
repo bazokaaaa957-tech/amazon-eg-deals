@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T05:06:34Z",
+    "updated_at": "2026-12-06T06:02:07Z",
     "status": "blocked",
     "block_reason": "robot check",
     "last_success_at": "2026-12-06T04:00:44Z",
@@ -11,8 +11,8 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 1,
-      "products": 48,
+      "pages": 0,
+      "products": 0,
       "candidates": 0,
       "verified": 0,
       "new_deals": 0,
