@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T09:29:16Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-06T04:00:44Z",
+    "updated_at": "2026-12-06T10:34:19Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-06T10:34:19Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 1,
-      "products": 18,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
-      "expired": 0,
+      "pages": 20,
+      "products": 893,
+      "candidates": 51,
+      "verified": 40,
+      "new_deals": 3,
+      "expired": 3,
       "alerts": 0
     },
     "sweep": {
-      "band": 1,
+      "band": 4,
       "bands": 15,
       "completed": 25,
       "last_completed_at": "2026-12-06T09:28:45Z"
@@ -57,7 +57,7 @@
       "reference_price": 581.0,
       "discount": 91.5,
       "first_seen": "2026-11-17T00:26:47Z",
-      "last_checked": "2026-12-05T09:57:51Z"
+      "last_checked": "2026-12-06T10:31:11Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-05T09:57:53Z"
+      "last_checked": "2026-12-06T10:31:13Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -89,7 +89,7 @@
       "reference_price": 713.0,
       "discount": 90.5,
       "first_seen": "2026-11-17T04:34:03Z",
-      "last_checked": "2026-12-05T03:06:45Z"
+      "last_checked": "2026-12-06T10:33:12Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -105,7 +105,7 @@
       "reference_price": 538.0,
       "discount": 90.0,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-06T03:59:44Z"
+      "last_checked": "2026-12-06T10:31:16Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -153,7 +153,23 @@
       "reference_price": 1191.06,
       "discount": 88.7,
       "first_seen": "2026-11-27T13:55:27Z",
-      "last_checked": "2026-12-05T09:57:17Z"
+      "last_checked": "2026-12-06T10:33:45Z"
+    },
+    {
+      "asin": "B0DWJPJRPR",
+      "title": "Tea Storage - Ultimate Chest Chest with 8 Compartments for Perfect Organization and Easy Access",
+      "image": "https://m.media-amazon.com/images/I/81hkfGdWinL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DWJPJRPR?aod=1",
+      "price": 95.31,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 724.0,
+      "list_price": null,
+      "reference_price": 724.0,
+      "discount": 86.8,
+      "first_seen": "2026-12-06T10:31:19Z",
+      "last_checked": "2026-12-06T10:31:19Z"
     },
     {
       "asin": "0241583160",
@@ -169,7 +185,23 @@
       "reference_price": 1382.0,
       "discount": 85.4,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-05T09:57:20Z"
+      "last_checked": "2026-12-06T10:33:48Z"
+    },
+    {
+      "asin": "B079T4XCFG",
+      "title": "Golden Shell Float",
+      "image": "https://m.media-amazon.com/images/I/715jvSrJt5L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B079T4XCFG?aod=1",
+      "price": 112.52,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 767.92,
+      "list_price": null,
+      "reference_price": 767.92,
+      "discount": 85.3,
+      "first_seen": "2026-11-25T12:42:29Z",
+      "last_checked": "2026-12-06T10:33:51Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -185,39 +217,7 @@
       "reference_price": 259.0,
       "discount": 84.8,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-05T09:57:56Z"
-    },
-    {
-      "asin": "B0FJ2KFK88",
-      "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
-      "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FJ2KFK88?aod=1",
-      "price": 18.32,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 94.91,
-      "list_price": 120.04,
-      "reference_price": 120.04,
-      "discount": 84.7,
-      "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-05T09:57:59Z"
-    },
-    {
-      "asin": "B079T4XCFG",
-      "title": "Golden Shell Float",
-      "image": "https://m.media-amazon.com/images/I/715jvSrJt5L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B079T4XCFG?aod=1",
-      "price": 126.27,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 799.92,
-      "list_price": null,
-      "reference_price": 799.92,
-      "discount": 84.2,
-      "first_seen": "2026-11-25T12:42:29Z",
-      "last_checked": "2026-12-05T09:57:23Z"
+      "last_checked": "2026-12-06T10:31:23Z"
     },
     {
       "asin": "B08Y96XHX8",
@@ -233,7 +233,23 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-05T10:58:50Z"
+      "last_checked": "2026-12-06T10:31:33Z"
+    },
+    {
+      "asin": "B0D818XL29",
+      "title": "Fresh Lime Cup With Straw 0,7L",
+      "image": "https://m.media-amazon.com/images/I/41+KmO6+GbL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0D818XL29?aod=1",
+      "price": 43.32,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 265.0,
+      "list_price": null,
+      "reference_price": 265.0,
+      "discount": 83.7,
+      "first_seen": "2026-12-02T01:15:48Z",
+      "last_checked": "2026-12-06T10:31:25Z"
     },
     {
       "asin": "B092MCKH6F",
@@ -249,23 +265,7 @@
       "reference_price": 102.13,
       "discount": 82.8,
       "first_seen": "2026-12-03T19:27:45Z",
-      "last_checked": "2026-12-05T09:58:02Z"
-    },
-    {
-      "asin": "B0D818XL29",
-      "title": "Fresh Lime Cup With Straw 0,7L",
-      "image": "https://m.media-amazon.com/images/I/41+KmO6+GbL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D818XL29?aod=1",
-      "price": 45.96,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 265.0,
-      "list_price": null,
-      "reference_price": 265.0,
-      "discount": 82.7,
-      "first_seen": "2026-12-02T01:15:48Z",
-      "last_checked": "2026-12-05T09:58:05Z"
+      "last_checked": "2026-12-06T10:31:38Z"
     },
     {
       "asin": "B0D56NMF1M",
@@ -297,7 +297,7 @@
       "reference_price": 235.01,
       "discount": 82.2,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-05T09:58:12Z"
+      "last_checked": "2026-12-06T10:31:42Z"
     },
     {
       "asin": "B0B5HBY451",
@@ -313,7 +313,7 @@
       "reference_price": 237.0,
       "discount": 81.7,
       "first_seen": "2026-11-30T01:16:21Z",
-      "last_checked": "2026-12-05T09:58:15Z"
+      "last_checked": "2026-12-06T10:31:45Z"
     },
     {
       "asin": "B08W9K5CMK",
@@ -332,6 +332,22 @@
       "last_checked": "2026-12-05T10:59:27Z"
     },
     {
+      "asin": "B09J2TSHS7",
+      "title": "Ultra Slim Palm Garden Mouse Pad Protector for MacBook Air A1932/A2179/A2337 (Gray,13In)",
+      "image": "https://m.media-amazon.com/images/I/61Wx7zSnhFL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B09J2TSHS7?aod=1",
+      "price": 65.58,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 350.0,
+      "list_price": null,
+      "reference_price": 350.0,
+      "discount": 81.3,
+      "first_seen": "2026-11-17T04:35:04Z",
+      "last_checked": "2026-12-06T10:33:30Z"
+    },
+    {
       "asin": "B09232FTX8",
       "title": "Huawei Watch Fit - Soft Silicone Replacement Strap - Red",
       "image": "https://m.media-amazon.com/images/I/51JsCkA9LCL._AC_UL320_.jpg",
@@ -345,7 +361,7 @@
       "reference_price": 119.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-05T09:58:17Z"
+      "last_checked": "2026-12-06T10:31:48Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -361,7 +377,7 @@
       "reference_price": 252.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-12-05T09:58:20Z"
+      "last_checked": "2026-12-06T10:31:51Z"
     },
     {
       "asin": "B0001AU7SO",
@@ -377,7 +393,23 @@
       "reference_price": 1800.0,
       "discount": 80.8,
       "first_seen": "2026-11-17T20:07:34Z",
-      "last_checked": "2026-12-05T03:07:12Z"
+      "last_checked": "2026-12-06T10:33:36Z"
+    },
+    {
+      "asin": "B0FJ2KFK88",
+      "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
+      "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FJ2KFK88?aod=1",
+      "price": 18.32,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 94.91,
+      "list_price": null,
+      "reference_price": 94.91,
+      "discount": 80.7,
+      "first_seen": "2026-11-17T00:26:58Z",
+      "last_checked": "2026-12-06T10:31:53Z"
     },
     {
       "asin": "B08YN9RG1C",
@@ -393,7 +425,7 @@
       "reference_price": 350.0,
       "discount": 80.6,
       "first_seen": "2026-12-01T07:24:02Z",
-      "last_checked": "2026-12-06T03:59:51Z"
+      "last_checked": "2026-12-06T10:31:35Z"
     },
     {
       "asin": "B09DKG7M9J",
@@ -409,7 +441,7 @@
       "reference_price": 680.0,
       "discount": 80.5,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-05T09:57:27Z"
+      "last_checked": "2026-12-06T10:33:54Z"
     },
     {
       "asin": "B0DFH6VTXM",
@@ -425,7 +457,7 @@
       "reference_price": 263.0,
       "discount": 80.4,
       "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-12-06T03:59:55Z"
+      "last_checked": "2026-12-06T10:32:00Z"
     },
     {
       "asin": "B0FVWKL973",
@@ -441,7 +473,7 @@
       "reference_price": 401.28,
       "discount": 80.4,
       "first_seen": "2026-11-17T05:34:38Z",
-      "last_checked": "2026-12-05T03:07:07Z"
+      "last_checked": "2026-12-06T10:33:33Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -457,23 +489,7 @@
       "reference_price": 286.2,
       "discount": 80.0,
       "first_seen": "2026-11-25T19:59:42Z",
-      "last_checked": "2026-12-05T03:07:01Z"
-    },
-    {
-      "asin": "B09J2TSHS7",
-      "title": "Ultra Slim Palm Garden Mouse Pad Protector for MacBook Air A1932/A2179/A2337 (Gray,13In)",
-      "image": "https://m.media-amazon.com/images/I/61Wx7zSnhFL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B09J2TSHS7?aod=1",
-      "price": 70.23,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 350.0,
-      "list_price": null,
-      "reference_price": 350.0,
-      "discount": 79.9,
-      "first_seen": "2026-11-17T04:35:04Z",
-      "last_checked": "2026-12-05T03:07:04Z"
+      "last_checked": "2026-12-06T10:32:02Z"
     },
     {
       "asin": "B0972NJM6W",
@@ -505,7 +521,7 @@
       "reference_price": 199.0,
       "discount": 79.6,
       "first_seen": "2026-11-17T00:27:10Z",
-      "last_checked": "2026-12-05T09:58:23Z"
+      "last_checked": "2026-12-06T10:32:05Z"
     },
     {
       "asin": "B0DJFVH12D",
@@ -521,7 +537,7 @@
       "reference_price": 250.0,
       "discount": 79.1,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-05T03:07:10Z"
+      "last_checked": "2026-12-06T10:31:57Z"
     },
     {
       "asin": "B08KGKQ6MB",
@@ -537,7 +553,23 @@
       "reference_price": 888.0,
       "discount": 79.0,
       "first_seen": "2026-12-04T06:36:38Z",
-      "last_checked": "2026-12-05T09:57:30Z"
+      "last_checked": "2026-12-06T10:33:58Z"
+    },
+    {
+      "asin": "B0DBSR9Z6J",
+      "title": "Dream Catcher Mirror Hanging - Multi Color",
+      "image": "https://m.media-amazon.com/images/I/413QyF6bFwL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DBSR9Z6J?aod=1",
+      "price": 31.65,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 149.0,
+      "list_price": null,
+      "reference_price": 149.0,
+      "discount": 78.8,
+      "first_seen": "2026-11-17T04:35:26Z",
+      "last_checked": "2026-12-06T10:32:07Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -569,7 +601,7 @@
       "reference_price": 255.52,
       "discount": 78.7,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-06T04:00:00Z"
+      "last_checked": "2026-12-06T10:32:10Z"
     },
     {
       "asin": "B0F9YVBB73",
@@ -585,7 +617,7 @@
       "reference_price": 1129.0,
       "discount": 78.4,
       "first_seen": "2026-11-26T11:30:55Z",
-      "last_checked": "2026-12-05T03:06:31Z"
+      "last_checked": "2026-12-06T10:33:09Z"
     },
     {
       "asin": "B0FN7HTV3R",
@@ -617,7 +649,7 @@
       "reference_price": 184.63,
       "discount": 78.2,
       "first_seen": "2026-11-17T00:27:20Z",
-      "last_checked": "2026-12-05T09:58:29Z"
+      "last_checked": "2026-12-06T10:34:16Z"
     },
     {
       "asin": "B0DJFT654B",
@@ -633,7 +665,7 @@
       "reference_price": 168.75,
       "discount": 78.2,
       "first_seen": "2026-12-02T01:16:10Z",
-      "last_checked": "2026-12-05T09:58:26Z"
+      "last_checked": "2026-12-06T10:32:12Z"
     },
     {
       "asin": "B0CFY3WH8B",
@@ -681,23 +713,7 @@
       "reference_price": 295.89,
       "discount": 77.5,
       "first_seen": "2026-12-02T15:50:44Z",
-      "last_checked": "2026-12-05T09:57:44Z"
-    },
-    {
-      "asin": "B0DBSR9Z6J",
-      "title": "Dream Catcher Mirror Hanging - Multi Color",
-      "image": "https://m.media-amazon.com/images/I/413QyF6bFwL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DBSR9Z6J?aod=1",
-      "price": 33.75,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 149.0,
-      "list_price": null,
-      "reference_price": 149.0,
-      "discount": 77.3,
-      "first_seen": "2026-11-17T04:35:26Z",
-      "last_checked": "2026-12-05T09:58:31Z"
+      "last_checked": "2026-12-06T10:34:10Z"
     },
     {
       "asin": "B0CZJ3T8FN",
@@ -729,7 +745,7 @@
       "reference_price": 93.0,
       "discount": 76.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-05T09:58:35Z"
+      "last_checked": "2026-12-06T10:32:14Z"
     },
     {
       "asin": "B0084DMYB8",
@@ -761,7 +777,7 @@
       "reference_price": 56.61,
       "discount": 76.5,
       "first_seen": "2026-12-04T20:26:47Z",
-      "last_checked": "2026-12-05T09:58:38Z"
+      "last_checked": "2026-12-06T10:32:16Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -804,12 +820,12 @@
       "condition": "Open Box - Like New",
       "condition_ar": "علبة مفتوحة - كالجديد",
       "seller": "Amazon Resale",
-      "new_price": 239.08,
-      "list_price": 254.86,
+      "new_price": 254.86,
+      "list_price": null,
       "reference_price": 254.86,
       "discount": 76.0,
       "first_seen": "2026-11-20T04:37:12Z",
-      "last_checked": "2026-12-06T04:00:11Z"
+      "last_checked": "2026-12-06T10:32:22Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -844,6 +860,22 @@
       "last_checked": "2026-12-06T03:59:27Z"
     },
     {
+      "asin": "B0DLTQ7B7F",
+      "title": "V VOLT Compatible with iPhone 14 Pro Max Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft Microfiber Lining (Pink)",
+      "image": "https://m.media-amazon.com/images/I/61l-5G5ltkL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DLTQ7B7F?aod=1",
+      "price": 35.29,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 145.0,
+      "list_price": null,
+      "reference_price": 145.0,
+      "discount": 75.7,
+      "first_seen": "2026-11-17T00:29:30Z",
+      "last_checked": "2026-12-06T10:32:27Z"
+    },
+    {
       "asin": "B0DPVX9FMC",
       "title": "Stainless Steel Vacuum Insulated Carafe, 24-Hour Heat Retention, 2 Litres (Silver)",
       "image": "https://m.media-amazon.com/images/I/51hcJ0BSISL._AC_UL320_.jpg",
@@ -873,7 +905,7 @@
       "reference_price": 150.0,
       "discount": 75.4,
       "first_seen": "2026-11-17T00:27:15Z",
-      "last_checked": "2026-12-05T09:58:43Z"
+      "last_checked": "2026-12-06T10:32:33Z"
     },
     {
       "asin": "B0DN7SR4C9",
@@ -905,23 +937,23 @@
       "reference_price": 3589.0,
       "discount": 75.1,
       "first_seen": "2026-11-17T22:57:59Z",
-      "last_checked": "2026-12-05T09:58:48Z"
+      "last_checked": "2026-12-06T10:32:19Z"
     },
     {
-      "asin": "B091CX7C8K",
-      "title": "Disposable Underarm Shields Pads - 6 Pairs for Short Sleeve and 6 Pairs for Long Sleeve",
-      "image": "https://m.media-amazon.com/images/I/61NiFVdrwDL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B091CX7C8K?aod=1",
-      "price": 24.45,
-      "condition": "Open Box - Very Good",
-      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "asin": "B091BSGSRJ",
+      "title": "Simulation Stone Wallpaper Living Room Bedroom Restaurant Bar Wall Sticker",
+      "image": "https://m.media-amazon.com/images/I/61XMc-l78vL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091BSGSRJ?aod=1",
+      "price": 85.0,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 97.67,
+      "new_price": 342.0,
       "list_price": null,
-      "reference_price": 97.67,
-      "discount": 75.0,
-      "first_seen": "2026-12-03T19:27:59Z",
-      "last_checked": "2026-12-05T09:58:46Z"
+      "reference_price": 342.0,
+      "discount": 75.1,
+      "first_seen": "2026-11-17T04:35:47Z",
+      "last_checked": "2026-12-06T10:32:25Z"
     },
     {
       "asin": "B0D5MHJND8",
@@ -937,7 +969,7 @@
       "reference_price": 187.31,
       "discount": 75.0,
       "first_seen": "2026-11-20T04:36:58Z",
-      "last_checked": "2026-12-05T09:58:51Z"
+      "last_checked": "2026-12-06T10:32:36Z"
     },
     {
       "asin": "B0F79GSXW5",
@@ -969,7 +1001,7 @@
       "reference_price": 1278.52,
       "discount": 74.8,
       "first_seen": "2026-11-18T05:41:19Z",
-      "last_checked": "2026-12-05T03:07:17Z"
+      "last_checked": "2026-12-06T10:33:39Z"
     },
     {
       "asin": "B0BXF9Y8XR",
@@ -1001,7 +1033,7 @@
       "reference_price": 120.0,
       "discount": 74.7,
       "first_seen": "2026-12-01T07:24:49Z",
-      "last_checked": "2026-12-05T10:58:30Z"
+      "last_checked": "2026-12-06T10:32:39Z"
     },
     {
       "asin": "B00EZ5XD8W",
@@ -1033,7 +1065,7 @@
       "reference_price": 779.0,
       "discount": 74.5,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-05T03:06:56Z"
+      "last_checked": "2026-12-06T10:33:23Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1050,22 +1082,6 @@
       "discount": 74.4,
       "first_seen": "2026-11-30T23:14:56Z",
       "last_checked": "2026-12-05T10:58:27Z"
-    },
-    {
-      "asin": "B0CRBCH4MB",
-      "title": "High Quality Material Car Windshield Wiper Blade Set 475 ML 19 Inch - 525 ML 21 Inch 2 Piece GOLF 4",
-      "image": "https://m.media-amazon.com/images/I/41DsOExAbpL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CRBCH4MB?aod=1",
-      "price": 145.89,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 570.0,
-      "list_price": null,
-      "reference_price": 570.0,
-      "discount": 74.4,
-      "first_seen": "2026-12-05T09:57:32Z",
-      "last_checked": "2026-12-05T09:57:32Z"
     },
     {
       "asin": "B07W554911",
@@ -1097,7 +1113,7 @@
       "reference_price": 258.72,
       "discount": 74.3,
       "first_seen": "2026-11-19T05:39:57Z",
-      "last_checked": "2026-12-05T03:06:58Z"
+      "last_checked": "2026-12-06T10:33:26Z"
     },
     {
       "asin": "B0DJ9LM64G",
@@ -1113,7 +1129,7 @@
       "reference_price": 685.0,
       "discount": 74.2,
       "first_seen": "2026-12-02T17:56:46Z",
-      "last_checked": "2026-12-05T09:57:35Z"
+      "last_checked": "2026-12-06T10:34:04Z"
     },
     {
       "asin": "B0DPKXFS4S",
@@ -1129,7 +1145,7 @@
       "reference_price": 41.0,
       "discount": 74.1,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-05T10:58:33Z"
+      "last_checked": "2026-12-06T10:32:42Z"
     },
     {
       "asin": "B0CLYR41RL",
@@ -1145,7 +1161,7 @@
       "reference_price": 179.0,
       "discount": 74.0,
       "first_seen": "2026-11-20T04:36:41Z",
-      "last_checked": "2026-12-05T10:58:35Z"
+      "last_checked": "2026-12-06T10:32:44Z"
     },
     {
       "asin": "B0DJFVKRGC",
@@ -1161,7 +1177,7 @@
       "reference_price": 170.17,
       "discount": 73.9,
       "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-05T10:58:38Z"
+      "last_checked": "2026-12-06T10:32:47Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -1180,20 +1196,20 @@
       "last_checked": "2026-12-06T04:00:14Z"
     },
     {
-      "asin": "B0DLTQ7B7F",
-      "title": "V VOLT Compatible with iPhone 14 Pro Max Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft Microfiber Lining (Pink)",
-      "image": "https://m.media-amazon.com/images/I/61l-5G5ltkL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DLTQ7B7F?aod=1",
-      "price": 38.14,
+      "asin": "B0F8C3KKCM",
+      "title": "Glass Tumbler with Wooden Lid and Straw - Suitable for Iced Coffee, Juices, Hot and Cold Drinks (1)",
+      "image": "https://m.media-amazon.com/images/I/31sVzUyjg0L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0F8C3KKCM?aod=1",
+      "price": 60.53,
       "condition": "Used - Like New",
       "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
-      "new_price": 145.0,
+      "new_price": 230.0,
       "list_price": null,
-      "reference_price": 145.0,
+      "reference_price": 230.0,
       "discount": 73.7,
-      "first_seen": "2026-11-17T00:29:30Z",
-      "last_checked": "2026-12-05T10:58:41Z"
+      "first_seen": "2026-12-06T10:32:30Z",
+      "last_checked": "2026-12-06T10:32:30Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1209,23 +1225,7 @@
       "reference_price": 911.46,
       "discount": 73.6,
       "first_seen": "2026-11-27T16:03:20Z",
-      "last_checked": "2026-12-05T09:57:38Z"
-    },
-    {
-      "asin": "B091BSGSRJ",
-      "title": "Simulation Stone Wallpaper Living Room Bedroom Restaurant Bar Wall Sticker",
-      "image": "https://m.media-amazon.com/images/I/61XMc-l78vL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B091BSGSRJ?aod=1",
-      "price": 90.19,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 342.0,
-      "list_price": null,
-      "reference_price": 342.0,
-      "discount": 73.6,
-      "first_seen": "2026-11-17T04:35:47Z",
-      "last_checked": "2026-12-06T04:00:17Z"
+      "last_checked": "2026-12-06T10:34:07Z"
     },
     {
       "asin": "B0F924T6L2",
@@ -1260,22 +1260,6 @@
       "last_checked": "2026-12-06T04:00:23Z"
     },
     {
-      "asin": "B0968ZVF49",
-      "title": "Handheld Multi-purpose Pressurized Steam Cleaner for Stain Removal (5323, Yellow)",
-      "image": "https://m.media-amazon.com/images/I/51U05LqPGuS._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0968ZVF49?aod=1",
-      "price": 403.58,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 800.0,
-      "list_price": 1492.86,
-      "reference_price": 1492.86,
-      "discount": 73.0,
-      "first_seen": "2026-11-26T11:30:52Z",
-      "last_checked": "2026-12-05T03:07:21Z"
-    },
-    {
       "asin": "B091JFWFGN",
       "title": "5 Pcs 50x70cm STRONG VACUUM STORAGE SPACE SAVING BAGS VAC BAG SPACE SAVER VACCUM VACUM BAG,Multicolor",
       "image": "https://m.media-amazon.com/images/I/41lYl8gORYL._AC_UL320_.jpg",
@@ -1305,7 +1289,7 @@
       "reference_price": 149.9,
       "discount": 72.9,
       "first_seen": "2026-11-23T13:21:15Z",
-      "last_checked": "2026-12-05T10:58:47Z"
+      "last_checked": "2026-12-06T10:32:50Z"
     },
     {
       "asin": "B08YNPJKX3",
@@ -1324,6 +1308,22 @@
       "last_checked": "2026-12-06T04:00:29Z"
     },
     {
+      "asin": "B099ZV38TW",
+      "title": "Sport Band Compatible With Apple Watch 42MM 44MM, Soft Silicone Replacement Strap Compatible For Apple Watch Series 4/3/2/..., Unisex",
+      "image": "https://m.media-amazon.com/images/I/61+lFRqxcyL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B099ZV38TW?aod=1",
+      "price": 39.4,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 144.0,
+      "list_price": null,
+      "reference_price": 144.0,
+      "discount": 72.6,
+      "first_seen": "2026-12-06T10:32:53Z",
+      "last_checked": "2026-12-06T10:32:53Z"
+    },
+    {
       "asin": "B0CLRP4QZ7",
       "title": "Vancle VANCLE Sport Strap for Xiaomi Redmi Watch 2 / MI Watch Lite 2 / Redmi Watch 2 Lite, Soft Silicone Wristband Xiaomi Redmi Watch 2 for Men Women (Beige)",
       "image": "https://m.media-amazon.com/images/I/61B2dqpDINL._AC_UL320_.jpg",
@@ -1337,7 +1337,7 @@
       "reference_price": 169.0,
       "discount": 72.3,
       "first_seen": "2026-12-01T07:24:37Z",
-      "last_checked": "2026-12-05T10:58:55Z"
+      "last_checked": "2026-12-06T10:32:59Z"
     },
     {
       "asin": "B09Q8119WS",
@@ -1356,20 +1356,36 @@
       "last_checked": "2026-12-05T10:58:52Z"
     },
     {
+      "asin": "B0BCZ64NTS",
+      "title": "Nish 12 Piece Clear Color Dish Holder (Large)",
+      "image": "https://m.media-amazon.com/images/I/51cpE2y7S3L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0BCZ64NTS?aod=1",
+      "price": 27.46,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 99.0,
+      "list_price": null,
+      "reference_price": 99.0,
+      "discount": 72.3,
+      "first_seen": "2026-12-04T20:27:41Z",
+      "last_checked": "2026-12-06T10:32:56Z"
+    },
+    {
       "asin": "B0968YQ2T2",
       "title": "small rectangle plastic spit with handle , 4x8x6\", Assorted colors",
       "image": "https://m.media-amazon.com/images/I/61YjKRrGKXL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B0968YQ2T2?aod=1",
-      "price": 11.72,
+      "price": 11.8,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
       "new_price": 42.23,
       "list_price": null,
       "reference_price": 42.23,
-      "discount": 72.2,
+      "discount": 72.1,
       "first_seen": "2026-12-01T00:32:20Z",
-      "last_checked": "2026-12-05T10:58:57Z"
+      "last_checked": "2026-12-06T10:33:03Z"
     },
     {
       "asin": "B0CVH9S847",
@@ -1433,7 +1449,23 @@
       "reference_price": 414.5,
       "discount": 71.8,
       "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-05T03:06:53Z"
+      "last_checked": "2026-12-06T10:33:21Z"
+    },
+    {
+      "asin": "B091CX7C8K",
+      "title": "Disposable Underarm Shields Pads - 6 Pairs for Short Sleeve and 6 Pairs for Long Sleeve",
+      "image": "https://m.media-amazon.com/images/I/61NiFVdrwDL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091CX7C8K?aod=1",
+      "price": 24.45,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 85.82,
+      "list_price": null,
+      "reference_price": 85.82,
+      "discount": 71.5,
+      "first_seen": "2026-12-03T19:27:59Z",
+      "last_checked": "2026-12-06T10:34:19Z"
     },
     {
       "asin": "B0DRT8DNDZ",
@@ -1452,22 +1484,6 @@
       "last_checked": "2026-12-06T04:00:32Z"
     },
     {
-      "asin": "B0BCZ64NTS",
-      "title": "Nish 12 Piece Clear Color Dish Holder (Large)",
-      "image": "https://m.media-amazon.com/images/I/51cpE2y7S3L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BCZ64NTS?aod=1",
-      "price": 28.31,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 99.0,
-      "list_price": null,
-      "reference_price": 99.0,
-      "discount": 71.4,
-      "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-05T10:59:08Z"
-    },
-    {
       "asin": "B0D8199FKW",
       "title": "Fresh Lemon Cup With Straw 0,7L",
       "image": "https://m.media-amazon.com/images/I/41SRhPCMhZL._AC_UL320_.jpg",
@@ -1481,7 +1497,7 @@
       "reference_price": 285.0,
       "discount": 71.2,
       "first_seen": "2026-11-18T01:14:55Z",
-      "last_checked": "2026-12-05T03:06:48Z"
+      "last_checked": "2026-12-06T10:33:16Z"
     },
     {
       "asin": "B0GGCGRJ1Y",
@@ -1564,22 +1580,6 @@
       "last_checked": "2026-12-05T10:59:30Z"
     },
     {
-      "asin": "B0BNTQ3KWQ",
-      "title": "Fullmosa Metal Strap Compatible with Apple Watch Strap 42mm 41mm 40mm 38mm 44mm 45m 46mm 49mm Stainless Steel Replacement Band Compatible with iWatch Series 10 9 8 7 6 SE 5 4 3 2 1 Ultra",
-      "image": "https://m.media-amazon.com/images/I/71vIhKMYA2L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BNTQ3KWQ?aod=1",
-      "price": 107.73,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 342.31,
-      "list_price": 364.0,
-      "reference_price": 364.0,
-      "discount": 70.4,
-      "first_seen": "2026-12-01T10:16:10Z",
-      "last_checked": "2026-12-05T03:06:50Z"
-    },
-    {
       "asin": "B0BPNY8W7C",
       "title": "Door Stop Wall Protector, Cartoon Silicone Door Crash pad, Used for Wall Protection and Muffler, Door Handle, Refrigerator Door, Cabinet (Pack of 4)",
       "image": "https://m.media-amazon.com/images/I/615vihGOK6L._AC_UL320_.jpg",
@@ -1593,7 +1593,7 @@
       "reference_price": 187.0,
       "discount": 70.4,
       "first_seen": "2026-12-04T01:43:27Z",
-      "last_checked": "2026-12-05T09:57:47Z"
+      "last_checked": "2026-12-06T10:34:13Z"
     },
     {
       "asin": "B0DJN4BN12",
@@ -1641,7 +1641,7 @@
       "reference_price": 305.41,
       "discount": 70.0,
       "first_seen": "2026-12-04T06:36:53Z",
-      "last_checked": "2026-12-05T03:06:17Z"
+      "last_checked": "2026-12-06T10:33:06Z"
     }
   ]
 }
