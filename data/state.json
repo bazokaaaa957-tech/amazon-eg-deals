@@ -1,11 +1,21 @@
 {
   "cursor": {
-    "band": 14,
-    "page": 4
+    "band": 0,
+    "page": 1
   },
-  "queue": [],
+  "queue": [
+    {
+      "asin": "B0CQ6ZGNBK",
+      "title": "car Cover 2 Layers for Suzuki Swift GL plus Hatchback 2017five years warranty 35561",
+      "image": "https://m.media-amazon.com/images/I/51vYbeZAqhL._AC_UL320_.jpg",
+      "main_price": 3774.09,
+      "list_price": null,
+      "secondary_price": 894.02,
+      "prelim_discount": 76.3
+    }
+  ],
   "notified": {},
-  "sweeps_completed": 24,
-  "blocked_streak": 4,
-  "last_sweep_completed_at": "2026-12-04T20:25:28Z"
+  "sweeps_completed": 25,
+  "blocked_streak": 5,
+  "last_sweep_completed_at": "2026-12-06T09:28:45Z"
 }
