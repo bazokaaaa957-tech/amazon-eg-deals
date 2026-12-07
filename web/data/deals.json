@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-07T01:12:51Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-06T22:52:38Z",
+    "updated_at": "2026-12-07T02:43:35Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-07T02:43:35Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
+      "pages": 20,
+      "products": 870,
+      "candidates": 6,
+      "verified": 6,
       "new_deals": 0,
-      "expired": 0,
+      "expired": 1,
       "alerts": 0
     },
     "sweep": {
-      "band": 7,
+      "band": 10,
       "bands": 15,
       "completed": 25,
       "last_completed_at": "2026-12-06T09:28:45Z"
@@ -57,7 +57,7 @@
       "reference_price": 581.0,
       "discount": 91.5,
       "first_seen": "2026-11-17T00:26:47Z",
-      "last_checked": "2026-12-06T10:31:11Z"
+      "last_checked": "2026-12-07T02:42:25Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-06T10:31:13Z"
+      "last_checked": "2026-12-07T02:42:28Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -105,7 +105,7 @@
       "reference_price": 538.0,
       "discount": 90.0,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-06T10:31:16Z"
+      "last_checked": "2026-12-07T02:42:31Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -156,22 +156,6 @@
       "last_checked": "2026-12-06T10:33:45Z"
     },
     {
-      "asin": "B0DWJPJRPR",
-      "title": "Tea Storage - Ultimate Chest Chest with 8 Compartments for Perfect Organization and Easy Access",
-      "image": "https://m.media-amazon.com/images/I/81hkfGdWinL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DWJPJRPR?aod=1",
-      "price": 95.31,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 724.0,
-      "list_price": null,
-      "reference_price": 724.0,
-      "discount": 86.8,
-      "first_seen": "2026-12-06T10:31:19Z",
-      "last_checked": "2026-12-06T10:31:19Z"
-    },
-    {
       "asin": "0241583160",
       "title": "Diary of a Wimpy Kid: Hot Mess (Book 19)",
       "image": "https://m.media-amazon.com/images/I/8123aKCLCLL._AC_UL320_.jpg",
@@ -185,7 +169,7 @@
       "reference_price": 1382.0,
       "discount": 85.4,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-06T10:33:48Z"
+      "last_checked": "2026-12-07T02:42:09Z"
     },
     {
       "asin": "B079T4XCFG",
@@ -217,7 +201,7 @@
       "reference_price": 259.0,
       "discount": 84.8,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-06T10:31:23Z"
+      "last_checked": "2026-12-07T02:42:36Z"
     },
     {
       "asin": "B08Y96XHX8",
@@ -233,7 +217,7 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-06T10:31:33Z"
+      "last_checked": "2026-12-07T02:42:41Z"
     },
     {
       "asin": "B0D818XL29",
@@ -249,7 +233,7 @@
       "reference_price": 265.0,
       "discount": 83.7,
       "first_seen": "2026-12-02T01:15:48Z",
-      "last_checked": "2026-12-06T10:31:25Z"
+      "last_checked": "2026-12-07T02:42:39Z"
     },
     {
       "asin": "B092MCKH6F",
@@ -265,7 +249,7 @@
       "reference_price": 102.13,
       "discount": 82.8,
       "first_seen": "2026-12-03T19:27:45Z",
-      "last_checked": "2026-12-06T10:31:38Z"
+      "last_checked": "2026-12-07T02:42:47Z"
     },
     {
       "asin": "B0D56NMF1M",
@@ -281,7 +265,7 @@
       "reference_price": 1435.0,
       "discount": 82.2,
       "first_seen": "2026-11-18T15:30:38Z",
-      "last_checked": "2026-12-06T22:51:27Z"
+      "last_checked": "2026-12-07T02:42:12Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -297,7 +281,7 @@
       "reference_price": 235.01,
       "discount": 82.2,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-06T10:31:42Z"
+      "last_checked": "2026-12-07T02:42:50Z"
     },
     {
       "asin": "B08W9K5CMK",
@@ -329,7 +313,23 @@
       "reference_price": 237.0,
       "discount": 81.7,
       "first_seen": "2026-11-30T01:16:21Z",
-      "last_checked": "2026-12-06T10:31:45Z"
+      "last_checked": "2026-12-07T02:42:53Z"
+    },
+    {
+      "asin": "B09232FTX8",
+      "title": "Huawei Watch Fit - Soft Silicone Replacement Strap - Red",
+      "image": "https://m.media-amazon.com/images/I/51JsCkA9LCL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B09232FTX8?aod=1",
+      "price": 21.76,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 119.0,
+      "list_price": null,
+      "reference_price": 119.0,
+      "discount": 81.7,
+      "first_seen": "2026-11-17T00:27:08Z",
+      "last_checked": "2026-12-07T02:42:56Z"
     },
     {
       "asin": "B09J2TSHS7",
@@ -364,22 +364,6 @@
       "last_checked": "2026-12-06T22:50:29Z"
     },
     {
-      "asin": "B09232FTX8",
-      "title": "Huawei Watch Fit - Soft Silicone Replacement Strap - Red",
-      "image": "https://m.media-amazon.com/images/I/51JsCkA9LCL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B09232FTX8?aod=1",
-      "price": 22.67,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 119.0,
-      "list_price": null,
-      "reference_price": 119.0,
-      "discount": 80.9,
-      "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-06T10:31:48Z"
-    },
-    {
       "asin": "B0B9P24XQX",
       "title": "Acrylic Ice Bowl With Plastic Handle And Plastic Ice Tong - Clear",
       "image": "https://m.media-amazon.com/images/I/412SFjdp7YL._AC_UL320_.jpg",
@@ -393,7 +377,7 @@
       "reference_price": 252.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-12-06T10:31:51Z"
+      "last_checked": "2026-12-07T02:42:58Z"
     },
     {
       "asin": "B0001AU7SO",
@@ -425,7 +409,7 @@
       "reference_price": 94.91,
       "discount": 80.7,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-06T10:31:53Z"
+      "last_checked": "2026-12-07T02:43:01Z"
     },
     {
       "asin": "B08YN9RG1C",
@@ -441,7 +425,7 @@
       "reference_price": 350.0,
       "discount": 80.6,
       "first_seen": "2026-12-01T07:24:02Z",
-      "last_checked": "2026-12-06T10:31:35Z"
+      "last_checked": "2026-12-07T02:42:45Z"
     },
     {
       "asin": "B09DKG7M9J",
@@ -473,7 +457,7 @@
       "reference_price": 263.0,
       "discount": 80.4,
       "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-12-06T10:32:00Z"
+      "last_checked": "2026-12-07T02:43:08Z"
     },
     {
       "asin": "B0FVWKL973",
@@ -505,7 +489,7 @@
       "reference_price": 286.2,
       "discount": 80.0,
       "first_seen": "2026-11-25T19:59:42Z",
-      "last_checked": "2026-12-06T10:32:02Z"
+      "last_checked": "2026-12-07T02:43:12Z"
     },
     {
       "asin": "B0CM4XDW4Q",
@@ -521,7 +505,23 @@
       "reference_price": 199.0,
       "discount": 79.6,
       "first_seen": "2026-11-17T00:27:10Z",
-      "last_checked": "2026-12-06T10:32:05Z"
+      "last_checked": "2026-12-07T02:43:15Z"
+    },
+    {
+      "asin": "B0DJFT654B",
+      "title": "V VOLT Compatible with Huawei Honor Band 4 / Band 5 Smart Watch Band, Durable Strong Silicone Replacement Strap",
+      "image": "https://m.media-amazon.com/images/I/51X7JeU8qcL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJFT654B?aod=1",
+      "price": 34.9,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 168.75,
+      "list_price": null,
+      "reference_price": 168.75,
+      "discount": 79.3,
+      "first_seen": "2026-12-02T01:16:10Z",
+      "last_checked": "2026-12-07T02:43:24Z"
     },
     {
       "asin": "B0DJFVH12D",
@@ -537,7 +537,7 @@
       "reference_price": 250.0,
       "discount": 79.1,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-06T10:31:57Z"
+      "last_checked": "2026-12-07T02:43:05Z"
     },
     {
       "asin": "B08KGKQ6MB",
@@ -569,7 +569,7 @@
       "reference_price": 149.0,
       "discount": 78.8,
       "first_seen": "2026-11-17T04:35:26Z",
-      "last_checked": "2026-12-06T10:32:07Z"
+      "last_checked": "2026-12-07T02:43:17Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -601,7 +601,7 @@
       "reference_price": 255.52,
       "discount": 78.7,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-06T10:32:10Z"
+      "last_checked": "2026-12-07T02:43:21Z"
     },
     {
       "asin": "B0F9YVBB73",
@@ -652,22 +652,6 @@
       "last_checked": "2026-12-06T10:34:16Z"
     },
     {
-      "asin": "B0DJFT654B",
-      "title": "V VOLT Compatible with Huawei Honor Band 4 / Band 5 Smart Watch Band, Durable Strong Silicone Replacement Strap",
-      "image": "https://m.media-amazon.com/images/I/51X7JeU8qcL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DJFT654B?aod=1",
-      "price": 36.81,
-      "condition": "Open Box - Very Good",
-      "condition_ar": "علبة مفتوحة - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 168.75,
-      "list_price": null,
-      "reference_price": 168.75,
-      "discount": 78.2,
-      "first_seen": "2026-12-02T01:16:10Z",
-      "last_checked": "2026-12-06T10:32:12Z"
-    },
-    {
       "asin": "B0CFY3WH8B",
       "title": "Bama Trolley Holder for H2o Wringer Bucket – Random Colour – L 41 cm",
       "image": "https://m.media-amazon.com/images/I/41XgQD591bL._AC_UL320_.jpg",
@@ -682,6 +666,22 @@
       "discount": 78.0,
       "first_seen": "2026-11-21T22:43:57Z",
       "last_checked": "2026-12-06T22:50:35Z"
+    },
+    {
+      "asin": "B0CF9DK8L3",
+      "title": "Keendex KX 1180 Mobile Cover Back Stand IPhone 8G / 7G - Black",
+      "image": "https://m.media-amazon.com/images/I/61SSV1FI1hL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CF9DK8L3?aod=1",
+      "price": 20.72,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 93.0,
+      "list_price": null,
+      "reference_price": 93.0,
+      "discount": 77.7,
+      "first_seen": "2026-11-17T00:27:24Z",
+      "last_checked": "2026-12-07T02:43:26Z"
     },
     {
       "asin": "B09FZYP7DV",
@@ -732,22 +732,6 @@
       "last_checked": "2026-12-06T22:52:30Z"
     },
     {
-      "asin": "B0CF9DK8L3",
-      "title": "Keendex KX 1180 Mobile Cover Back Stand IPhone 8G / 7G - Black",
-      "image": "https://m.media-amazon.com/images/I/61SSV1FI1hL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CF9DK8L3?aod=1",
-      "price": 21.63,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 93.0,
-      "list_price": null,
-      "reference_price": 93.0,
-      "discount": 76.7,
-      "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-06T10:32:14Z"
-    },
-    {
       "asin": "B096L7LJBZ",
       "title": "Plastic Ventilated Refrigerator Drawer with Pull Grip - assorte color",
       "image": "https://m.media-amazon.com/images/I/61YjfN9giWL._AC_UL320_.jpg",
@@ -761,7 +745,7 @@
       "reference_price": 56.61,
       "discount": 76.5,
       "first_seen": "2026-12-04T20:26:47Z",
-      "last_checked": "2026-12-06T10:32:16Z"
+      "last_checked": "2026-12-07T02:43:30Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -825,7 +809,7 @@
       "reference_price": 254.86,
       "discount": 76.0,
       "first_seen": "2026-11-20T04:37:12Z",
-      "last_checked": "2026-12-06T10:32:22Z"
+      "last_checked": "2026-12-07T02:43:35Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -841,7 +825,7 @@
       "reference_price": 1029.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-12-06T22:51:33Z"
+      "last_checked": "2026-12-07T02:42:16Z"
     },
     {
       "asin": "B091CM9VJK",
@@ -889,7 +873,7 @@
       "reference_price": 1175.0,
       "discount": 75.6,
       "first_seen": "2026-12-02T17:56:44Z",
-      "last_checked": "2026-12-06T22:51:35Z"
+      "last_checked": "2026-12-07T02:42:18Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -921,7 +905,7 @@
       "reference_price": 3589.0,
       "discount": 75.1,
       "first_seen": "2026-11-17T22:57:59Z",
-      "last_checked": "2026-12-06T10:32:19Z"
+      "last_checked": "2026-12-07T02:43:32Z"
     },
     {
       "asin": "B091BSGSRJ",
@@ -1049,7 +1033,7 @@
       "reference_price": 779.0,
       "discount": 74.5,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-06T10:33:23Z"
+      "last_checked": "2026-12-07T02:42:21Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1241,7 +1225,7 @@
       "reference_price": 911.46,
       "discount": 73.6,
       "first_seen": "2026-11-27T16:03:20Z",
-      "last_checked": "2026-12-06T10:34:07Z"
+      "last_checked": "2026-12-07T02:42:23Z"
     },
     {
       "asin": "B0F924T6L2",
