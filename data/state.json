@@ -1,11 +1,11 @@
 {
   "cursor": {
-    "band": 9,
-    "page": 2
+    "band": 12,
+    "page": 4
   },
   "queue": [],
   "notified": {},
   "sweeps_completed": 25,
-  "blocked_streak": 3,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-12-06T09:28:45Z"
 }
