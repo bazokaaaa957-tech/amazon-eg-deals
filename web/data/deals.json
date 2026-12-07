@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-07T22:02:14Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-07T13:25:25Z",
+    "updated_at": "2026-12-07T23:09:41Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-07T23:09:41Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
+      "pages": 20,
+      "products": 870,
+      "candidates": 9,
+      "verified": 9,
       "new_deals": 0,
-      "expired": 0,
+      "expired": 1,
       "alerts": 0
     },
     "sweep": {
-      "band": 5,
+      "band": 8,
       "bands": 15,
       "completed": 26,
       "last_completed_at": "2026-12-07T12:00:52Z"
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-07T12:01:19Z"
+      "last_checked": "2026-12-07T23:08:47Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -144,16 +144,16 @@
       "title": "Diary of a Wimpy Kid: Hot Mess (Book 19)",
       "image": "https://m.media-amazon.com/images/I/8123aKCLCLL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/0241583160?aod=1",
-      "price": 202.1,
+      "price": 186.61,
       "condition": "Used - Like New",
       "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
       "new_price": 750.0,
       "list_price": 1382.0,
       "reference_price": 1382.0,
-      "discount": 85.4,
+      "discount": 86.5,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-07T13:24:39Z"
+      "last_checked": "2026-12-07T23:08:05Z"
     },
     {
       "asin": "B079T4XCFG",
@@ -169,7 +169,7 @@
       "reference_price": 767.92,
       "discount": 85.3,
       "first_seen": "2026-11-25T12:42:29Z",
-      "last_checked": "2026-12-07T12:02:30Z"
+      "last_checked": "2026-12-07T23:08:08Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -201,7 +201,7 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-07T12:01:25Z"
+      "last_checked": "2026-12-07T23:08:49Z"
     },
     {
       "asin": "B0D818XL29",
@@ -233,7 +233,7 @@
       "reference_price": 102.13,
       "discount": 82.8,
       "first_seen": "2026-12-03T19:27:45Z",
-      "last_checked": "2026-12-07T12:01:28Z"
+      "last_checked": "2026-12-07T23:08:52Z"
     },
     {
       "asin": "B0D56NMF1M",
@@ -268,22 +268,6 @@
       "last_checked": "2026-12-07T13:24:58Z"
     },
     {
-      "asin": "B08W9K5CMK",
-      "title": "L-00737 Ice Cream Plate and Spoon Set 3-Pieces",
-      "image": "https://m.media-amazon.com/images/I/51--1A0Ln6L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B08W9K5CMK?aod=1",
-      "price": 115.38,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 635.0,
-      "list_price": null,
-      "reference_price": 635.0,
-      "discount": 81.8,
-      "first_seen": "2026-11-17T05:34:36Z",
-      "last_checked": "2026-12-07T12:02:33Z"
-    },
-    {
       "asin": "B0B5HBY451",
       "title": "Bestway swimming goggles for kids and juniors | anti fog, uv protection and adjustable strap, aqua burst essential, assorted colours",
       "image": "https://m.media-amazon.com/images/I/71dB270sblL._AC_UL320_.jpg",
@@ -313,7 +297,7 @@
       "reference_price": 119.0,
       "discount": 81.7,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-07T12:01:31Z"
+      "last_checked": "2026-12-07T23:08:55Z"
     },
     {
       "asin": "B09J2TSHS7",
@@ -329,7 +313,7 @@
       "reference_price": 350.0,
       "discount": 81.3,
       "first_seen": "2026-11-17T04:35:04Z",
-      "last_checked": "2026-12-07T09:34:15Z"
+      "last_checked": "2026-12-07T23:08:34Z"
     },
     {
       "asin": "B0972NJM6W",
@@ -364,6 +348,22 @@
       "last_checked": "2026-12-07T13:22:43Z"
     },
     {
+      "asin": "B0FVWKL973",
+      "title": "Desk Ornament - Delightful 3D Printed Turtle Coaster and Cup Holder Symbolizing Patience, Humor, and Comfort While Adding a Playful Vibe to Office Desks, Study Rooms, and Living Spaces (beige)",
+      "image": "https://m.media-amazon.com/images/I/51jgLju+giL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FVWKL973?aod=1",
+      "price": 76.68,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 401.28,
+      "list_price": null,
+      "reference_price": 401.28,
+      "discount": 80.9,
+      "first_seen": "2026-11-17T05:34:38Z",
+      "last_checked": "2026-12-07T23:08:37Z"
+    },
+    {
       "asin": "B0001AU7SO",
       "title": "Dymo 18491 Rhino Industrial Nylon Labels, Self-Adhesive, 19 mm x 3.5 m - Black on Yellow",
       "image": "https://m.media-amazon.com/images/I/71R2ayIQ2ZL._AC_UL320_.jpg",
@@ -377,7 +377,7 @@
       "reference_price": 1800.0,
       "discount": 80.8,
       "first_seen": "2026-11-17T20:07:34Z",
-      "last_checked": "2026-12-07T09:34:21Z"
+      "last_checked": "2026-12-07T23:08:40Z"
     },
     {
       "asin": "B0FJ2KFK88",
@@ -393,7 +393,7 @@
       "reference_price": 94.91,
       "discount": 80.7,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-07T12:01:34Z"
+      "last_checked": "2026-12-07T23:08:58Z"
     },
     {
       "asin": "B08YN9RG1C",
@@ -425,7 +425,7 @@
       "reference_price": 680.0,
       "discount": 80.5,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-07T12:02:40Z"
+      "last_checked": "2026-12-07T23:08:11Z"
     },
     {
       "asin": "B0DFH6VTXM",
@@ -442,22 +442,6 @@
       "discount": 80.4,
       "first_seen": "2026-11-17T04:34:31Z",
       "last_checked": "2026-12-07T13:22:53Z"
-    },
-    {
-      "asin": "B0FVWKL973",
-      "title": "Desk Ornament - Delightful 3D Printed Turtle Coaster and Cup Holder Symbolizing Patience, Humor, and Comfort While Adding a Playful Vibe to Office Desks, Study Rooms, and Living Spaces (beige)",
-      "image": "https://m.media-amazon.com/images/I/51jgLju+giL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FVWKL973?aod=1",
-      "price": 78.78,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 401.28,
-      "list_price": null,
-      "reference_price": 401.28,
-      "discount": 80.4,
-      "first_seen": "2026-11-17T05:34:38Z",
-      "last_checked": "2026-12-07T09:34:17Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -480,16 +464,48 @@
       "title": "Next store Compatible with Xiaomi Redmi Watch 3 Watch Band, Silicone Replacement Sport Wristband with Buckle",
       "image": "https://m.media-amazon.com/images/I/61bb5uIw9mL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B0CM4XDW4Q?aod=1",
-      "price": 40.6,
+      "price": 39.91,
       "condition": "Open Box - Like New",
       "condition_ar": "علبة مفتوحة - كالجديد",
       "seller": "Amazon Resale",
       "new_price": 199.0,
       "list_price": null,
       "reference_price": 199.0,
-      "discount": 79.6,
+      "discount": 79.9,
       "first_seen": "2026-11-17T00:27:10Z",
-      "last_checked": "2026-12-07T12:01:36Z"
+      "last_checked": "2026-12-07T23:09:00Z"
+    },
+    {
+      "asin": "B0D11N23QH",
+      "title": "Next store Compatible with Apple Watch Band 45mm 42mm 44mm 49mm Women Men, Silicone Wavy Sport Wristbands Compatible with iWatch Ultra Series 8/7/6/5/4/3/2/1 SE,",
+      "image": "https://m.media-amazon.com/images/I/61OB54uE6AL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0D11N23QH?aod=1",
+      "price": 37.43,
+      "condition": "Open Box - Like New",
+      "condition_ar": "علبة مفتوحة - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 184.63,
+      "list_price": null,
+      "reference_price": 184.63,
+      "discount": 79.7,
+      "first_seen": "2026-11-17T00:27:20Z",
+      "last_checked": "2026-12-07T23:09:39Z"
+    },
+    {
+      "asin": "B0G262S77Z",
+      "title": "M-Store Super J Hula Hoop Fitting",
+      "image": "https://m.media-amazon.com/images/I/41P4NtMln-L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0G262S77Z?aod=1",
+      "price": 104.62,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 506.76,
+      "list_price": null,
+      "reference_price": 506.76,
+      "discount": 79.4,
+      "first_seen": "2026-11-17T05:34:44Z",
+      "last_checked": "2026-12-07T23:08:14Z"
     },
     {
       "asin": "B0DJFT654B",
@@ -556,22 +572,6 @@
       "last_checked": "2026-12-07T13:23:02Z"
     },
     {
-      "asin": "B0G262S77Z",
-      "title": "M-Store Super J Hula Hoop Fitting",
-      "image": "https://m.media-amazon.com/images/I/41P4NtMln-L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0G262S77Z?aod=1",
-      "price": 107.75,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 506.76,
-      "list_price": null,
-      "reference_price": 506.76,
-      "discount": 78.7,
-      "first_seen": "2026-11-17T05:34:44Z",
-      "last_checked": "2026-12-07T13:24:32Z"
-    },
-    {
       "asin": "B09JL9VX3V",
       "title": "Koksi Good Morning Coffee Mug, 350 ml Glass for Tea, Breakfast, Juice",
       "image": "https://m.media-amazon.com/images/I/415hxBwOOQL._AC_UL320_.jpg",
@@ -588,22 +588,6 @@
       "last_checked": "2026-12-07T13:23:05Z"
     },
     {
-      "asin": "B0D11N23QH",
-      "title": "Next store Compatible with Apple Watch Band 45mm 42mm 44mm 49mm Women Men, Silicone Wavy Sport Wristbands Compatible with iWatch Ultra Series 8/7/6/5/4/3/2/1 SE,",
-      "image": "https://m.media-amazon.com/images/I/61OB54uE6AL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D11N23QH?aod=1",
-      "price": 40.24,
-      "condition": "Open Box - Like New",
-      "condition_ar": "علبة مفتوحة - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 184.63,
-      "list_price": null,
-      "reference_price": 184.63,
-      "discount": 78.2,
-      "first_seen": "2026-11-17T00:27:20Z",
-      "last_checked": "2026-12-07T12:02:25Z"
-    },
-    {
       "asin": "B0CFY3WH8B",
       "title": "Bama Trolley Holder for H2o Wringer Bucket – Random Colour – L 41 cm",
       "image": "https://m.media-amazon.com/images/I/41XgQD591bL._AC_UL320_.jpg",
@@ -617,7 +601,7 @@
       "reference_price": 524.95,
       "discount": 78.0,
       "first_seen": "2026-11-21T22:43:57Z",
-      "last_checked": "2026-12-07T12:02:42Z"
+      "last_checked": "2026-12-07T23:08:17Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -633,7 +617,7 @@
       "reference_price": 93.0,
       "discount": 77.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-07T12:01:38Z"
+      "last_checked": "2026-12-07T23:09:03Z"
     },
     {
       "asin": "B0084DMYB8",
@@ -672,16 +656,16 @@
       "title": "Plastic Ventilated Refrigerator Drawer with Pull Grip - assorte color",
       "image": "https://m.media-amazon.com/images/I/61YjfN9giWL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B096L7LJBZ?aod=1",
-      "price": 13.29,
+      "price": 13.1,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
       "new_price": 56.61,
       "list_price": null,
       "reference_price": 56.61,
-      "discount": 76.5,
+      "discount": 76.9,
       "first_seen": "2026-12-04T20:26:47Z",
-      "last_checked": "2026-12-07T12:01:41Z"
+      "last_checked": "2026-12-07T23:09:05Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -729,7 +713,7 @@
       "reference_price": 599.0,
       "discount": 76.2,
       "first_seen": "2026-11-17T14:24:56Z",
-      "last_checked": "2026-12-07T13:24:25Z"
+      "last_checked": "2026-12-07T23:08:19Z"
     },
     {
       "asin": "B0DN7SR4C9",
@@ -844,6 +828,22 @@
       "last_checked": "2026-12-07T13:23:21Z"
     },
     {
+      "asin": "B0CP87RW7M",
+      "title": "Elmaayergy H507-4 K-155 4-Racks Document Tray Organiser Holder A5 With Premium, Long Lasting And Eco-Friendly Material",
+      "image": "https://m.media-amazon.com/images/I/61HF46REC9L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CP87RW7M?aod=1",
+      "price": 311.72,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 1278.52,
+      "list_price": null,
+      "reference_price": 1278.52,
+      "discount": 75.6,
+      "first_seen": "2026-11-18T05:41:19Z",
+      "last_checked": "2026-12-07T23:08:43Z"
+    },
+    {
       "asin": "B091JHW2MJ",
       "title": "ProPlus Glass Screen Protector 3D For Iphone 8 White",
       "image": "https://m.media-amazon.com/images/I/51YRJSuWsbL._AC_UL320_.jpg",
@@ -873,7 +873,7 @@
       "reference_price": 3589.0,
       "discount": 75.1,
       "first_seen": "2026-11-17T22:57:59Z",
-      "last_checked": "2026-12-07T12:01:44Z"
+      "last_checked": "2026-12-07T23:09:09Z"
     },
     {
       "asin": "B091BSGSRJ",
@@ -906,22 +906,6 @@
       "discount": 74.8,
       "first_seen": "2026-11-25T17:07:17Z",
       "last_checked": "2026-12-07T13:25:06Z"
-    },
-    {
-      "asin": "B0CP87RW7M",
-      "title": "Elmaayergy H507-4 K-155 4-Racks Document Tray Organiser Holder A5 With Premium, Long Lasting And Eco-Friendly Material",
-      "image": "https://m.media-amazon.com/images/I/61HF46REC9L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CP87RW7M?aod=1",
-      "price": 322.12,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 1278.52,
-      "list_price": null,
-      "reference_price": 1278.52,
-      "discount": 74.8,
-      "first_seen": "2026-11-18T05:41:19Z",
-      "last_checked": "2026-12-07T09:34:24Z"
     },
     {
       "asin": "B0BXF9Y8XR",
@@ -1001,7 +985,7 @@
       "reference_price": 685.0,
       "discount": 74.5,
       "first_seen": "2026-12-02T17:56:46Z",
-      "last_checked": "2026-12-07T12:02:15Z"
+      "last_checked": "2026-12-07T23:08:22Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1065,7 +1049,7 @@
       "reference_price": 258.72,
       "discount": 74.3,
       "first_seen": "2026-11-19T05:39:57Z",
-      "last_checked": "2026-12-07T09:34:12Z"
+      "last_checked": "2026-12-07T23:08:31Z"
     },
     {
       "asin": "B091JFWFGN",
@@ -1097,7 +1081,23 @@
       "reference_price": 41.0,
       "discount": 74.1,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-07T12:01:47Z"
+      "last_checked": "2026-12-07T23:09:11Z"
+    },
+    {
+      "asin": "B099ZV38TW",
+      "title": "Sport Band Compatible With Apple Watch 42MM 44MM, Soft Silicone Replacement Strap Compatible For Apple Watch Series 4/3/2/..., Unisex",
+      "image": "https://m.media-amazon.com/images/I/61+lFRqxcyL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B099ZV38TW?aod=1",
+      "price": 37.28,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 144.0,
+      "list_price": null,
+      "reference_price": 144.0,
+      "discount": 74.1,
+      "first_seen": "2026-12-06T10:32:53Z",
+      "last_checked": "2026-12-07T23:09:18Z"
     },
     {
       "asin": "B0CLYR41RL",
@@ -1129,7 +1129,7 @@
       "reference_price": 468.0,
       "discount": 74.0,
       "first_seen": "2026-12-07T13:23:39Z",
-      "last_checked": "2026-12-07T13:23:39Z"
+      "last_checked": "2026-12-07T23:08:25Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -1209,7 +1209,7 @@
       "reference_price": 149.9,
       "discount": 73.1,
       "first_seen": "2026-11-23T13:21:15Z",
-      "last_checked": "2026-12-07T12:01:52Z"
+      "last_checked": "2026-12-07T23:09:15Z"
     },
     {
       "asin": "B08YNPJKX3",
@@ -1226,22 +1226,6 @@
       "discount": 72.8,
       "first_seen": "2026-11-18T12:04:43Z",
       "last_checked": "2026-12-07T13:23:45Z"
-    },
-    {
-      "asin": "B099ZV38TW",
-      "title": "Sport Band Compatible With Apple Watch 42MM 44MM, Soft Silicone Replacement Strap Compatible For Apple Watch Series 4/3/2/..., Unisex",
-      "image": "https://m.media-amazon.com/images/I/61+lFRqxcyL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B099ZV38TW?aod=1",
-      "price": 39.4,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 144.0,
-      "list_price": null,
-      "reference_price": 144.0,
-      "discount": 72.6,
-      "first_seen": "2026-12-06T10:32:53Z",
-      "last_checked": "2026-12-07T12:01:54Z"
     },
     {
       "asin": "B0CLRP4QZ7",
@@ -1289,7 +1273,7 @@
       "reference_price": 99.0,
       "discount": 72.0,
       "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-07T12:01:58Z"
+      "last_checked": "2026-12-07T23:09:20Z"
     },
     {
       "asin": "B0FJGXWS2T",
@@ -1305,7 +1289,7 @@
       "reference_price": 95.0,
       "discount": 71.9,
       "first_seen": "2026-11-17T00:27:34Z",
-      "last_checked": "2026-12-07T12:02:06Z"
+      "last_checked": "2026-12-07T23:09:29Z"
     },
     {
       "asin": "B0F1LTLWDK",
@@ -1321,7 +1305,7 @@
       "reference_price": 79.0,
       "discount": 71.9,
       "first_seen": "2026-12-06T22:50:49Z",
-      "last_checked": "2026-12-07T12:02:00Z"
+      "last_checked": "2026-12-07T23:09:24Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -1337,7 +1321,7 @@
       "reference_price": 414.5,
       "discount": 71.8,
       "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-07T09:34:08Z"
+      "last_checked": "2026-12-07T23:08:29Z"
     },
     {
       "asin": "B0GGCGRJ1Y",
@@ -1385,7 +1369,7 @@
       "reference_price": 85.82,
       "discount": 71.5,
       "first_seen": "2026-12-03T19:27:59Z",
-      "last_checked": "2026-12-07T12:02:03Z"
+      "last_checked": "2026-12-07T23:09:27Z"
     },
     {
       "asin": "B0DRT8DNDZ",
@@ -1497,7 +1481,7 @@
       "reference_price": 95.62,
       "discount": 70.9,
       "first_seen": "2026-12-07T12:02:09Z",
-      "last_checked": "2026-12-07T12:02:09Z"
+      "last_checked": "2026-12-07T23:09:33Z"
     },
     {
       "asin": "B0FD7WV6KF",
@@ -1609,7 +1593,7 @@
       "reference_price": 2900.0,
       "discount": 70.1,
       "first_seen": "2026-12-07T12:02:12Z",
-      "last_checked": "2026-12-07T12:02:12Z"
+      "last_checked": "2026-12-07T23:09:35Z"
     }
   ]
 }
