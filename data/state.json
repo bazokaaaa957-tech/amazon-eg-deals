@@ -1,11 +1,57 @@
 {
   "cursor": {
-    "band": 13,
-    "page": 7
+    "band": 2,
+    "page": 6
   },
-  "queue": [],
+  "queue": [
+    {
+      "asin": "B0BDLXDKBQ",
+      "title": "Yrzper Compatible with Apple Watch Ultra 49mm Hard PC Case Cover Resistant Impact Shockproof Protective All-Around Edge Protective PC Hard Bumper Cover Face for Apple Watch Ultra 49mm (Star Color)",
+      "image": "https://m.media-amazon.com/images/I/71WfJQcwSuL._AC_UL320_.jpg",
+      "main_price": 245.0,
+      "list_price": null,
+      "secondary_price": 70.74,
+      "prelim_discount": 71.1
+    },
+    {
+      "asin": "B0G4JX51DZ",
+      "title": "Gondol Safety Drawer Lock",
+      "image": "https://m.media-amazon.com/images/I/51yLzd--ycL._AC_UL320_.jpg",
+      "main_price": 95.62,
+      "list_price": null,
+      "secondary_price": 27.81,
+      "prelim_discount": 70.9
+    },
+    {
+      "asin": "B0DJFSR4CT",
+      "title": "V VOLT Compatible with Apple Watch Band 44mm, Watch Band + Screen Protector Shatterproof Cover, Adjustable and Replaceable Sport Band, for Apple Series SE/6/5/4/3/2/1, 44mm",
+      "image": "https://m.media-amazon.com/images/I/61z9ZwEmGZL._AC_UL320_.jpg",
+      "main_price": 161.74,
+      "list_price": null,
+      "secondary_price": 47.84,
+      "prelim_discount": 70.4
+    },
+    {
+      "asin": "B0DJN4BN12",
+      "title": "Next Store Compatible with Samsung Galaxy Watch 7 40mm Case Hard PC Edge with Tempered Glass Cover Shockproof Anti-Scratch - Men and Women (Clear)",
+      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
+      "main_price": 151.88,
+      "list_price": null,
+      "secondary_price": 45.08,
+      "prelim_discount": 70.3
+    },
+    {
+      "asin": "B0CG28MLPX",
+      "title": "Puzzles - \"500+5 Wooden Shaped Puzzles\" - Villains: Cooking Up Trouble/Disney Villains_FSC Mix 70%",
+      "image": "https://m.media-amazon.com/images/I/81cGB+VaPdL._AC_UL320_.jpg",
+      "main_price": 2900.0,
+      "list_price": null,
+      "secondary_price": 868.35,
+      "prelim_discount": 70.1
+    }
+  ],
   "notified": {},
-  "sweeps_completed": 26,
+  "sweeps_completed": 27,
   "blocked_streak": 0,
-  "last_sweep_completed_at": "2026-12-07T12:00:52Z"
+  "last_sweep_completed_at": "2026-12-08T09:09:28Z"
 }
