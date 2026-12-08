@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-08T15:40:52Z",
+    "updated_at": "2026-12-08T17:16:27Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-12-08T15:40:52Z",
+    "last_success_at": "2026-12-08T17:16:27Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -12,18 +12,18 @@
     },
     "run": {
       "pages": 20,
-      "products": 880,
-      "candidates": 3,
-      "verified": 3,
-      "new_deals": 0,
+      "products": 868,
+      "candidates": 17,
+      "verified": 17,
+      "new_deals": 1,
       "expired": 3,
       "alerts": 0
     },
     "sweep": {
-      "band": 12,
+      "band": 1,
       "bands": 15,
-      "completed": 27,
-      "last_completed_at": "2026-12-08T09:09:28Z"
+      "completed": 28,
+      "last_completed_at": "2026-12-08T17:14:18Z"
     }
   },
   "deals": [
@@ -57,7 +57,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-08T10:38:41Z"
+      "last_checked": "2026-12-08T17:14:32Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -89,7 +89,7 @@
       "reference_price": 649.0,
       "discount": 90.3,
       "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-08T10:37:56Z"
+      "last_checked": "2026-12-08T17:16:07Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -121,7 +121,7 @@
       "reference_price": 534.0,
       "discount": 89.4,
       "first_seen": "2026-11-21T22:43:32Z",
-      "last_checked": "2026-12-08T10:37:53Z"
+      "last_checked": "2026-12-08T17:16:04Z"
     },
     {
       "asin": "0241583160",
@@ -185,7 +185,7 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-08T10:38:52Z"
+      "last_checked": "2026-12-08T17:14:39Z"
     },
     {
       "asin": "B0DBSR9Z6J",
@@ -233,7 +233,7 @@
       "reference_price": 102.13,
       "discount": 82.9,
       "first_seen": "2026-12-03T19:27:45Z",
-      "last_checked": "2026-12-08T10:38:57Z"
+      "last_checked": "2026-12-08T17:14:42Z"
     },
     {
       "asin": "B0BVRC2NW4",
@@ -313,7 +313,7 @@
       "reference_price": 119.0,
       "discount": 81.7,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-08T14:23:42Z"
+      "last_checked": "2026-12-08T17:14:45Z"
     },
     {
       "asin": "B09J2TSHS7",
@@ -348,6 +348,22 @@
       "last_checked": "2026-12-08T15:40:43Z"
     },
     {
+      "asin": "B0FJ2KFK88",
+      "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
+      "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FJ2KFK88?aod=1",
+      "price": 17.91,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 94.91,
+      "list_price": null,
+      "reference_price": 94.91,
+      "discount": 81.1,
+      "first_seen": "2026-11-17T00:26:58Z",
+      "last_checked": "2026-12-08T17:14:48Z"
+    },
+    {
       "asin": "B0B9P24XQX",
       "title": "Acrylic Ice Bowl With Plastic Handle And Plastic Ice Tong - Clear",
       "image": "https://m.media-amazon.com/images/I/412SFjdp7YL._AC_UL320_.jpg",
@@ -378,22 +394,6 @@
       "discount": 80.8,
       "first_seen": "2026-11-17T20:07:34Z",
       "last_checked": "2026-12-08T15:40:33Z"
-    },
-    {
-      "asin": "B0FJ2KFK88",
-      "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
-      "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FJ2KFK88?aod=1",
-      "price": 18.32,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 94.91,
-      "list_price": null,
-      "reference_price": 94.91,
-      "discount": 80.7,
-      "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-08T14:23:49Z"
     },
     {
       "asin": "B08YN9RG1C",
@@ -442,22 +442,6 @@
       "discount": 80.5,
       "first_seen": "2026-12-08T09:11:00Z",
       "last_checked": "2026-12-08T14:23:53Z"
-    },
-    {
-      "asin": "B0DFH6VTXM",
-      "title": "T Tersely Case for Samsung Galaxy S24 FE 5G 2024, Magnetic Cover Compatible with MagSafe, Hard Back Slim Shockproof Bumper, Support Wireless Charging",
-      "image": "https://m.media-amazon.com/images/I/61BlE2g6kML._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DFH6VTXM?aod=1",
-      "price": 51.63,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 263.0,
-      "list_price": null,
-      "reference_price": 263.0,
-      "discount": 80.4,
-      "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-12-08T10:38:02Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -556,6 +540,22 @@
       "last_checked": "2026-12-08T14:24:08Z"
     },
     {
+      "asin": "B0DFH6VTXM",
+      "title": "T Tersely Case for Samsung Galaxy S24 FE 5G 2024, Magnetic Cover Compatible with MagSafe, Hard Back Slim Shockproof Bumper, Support Wireless Charging",
+      "image": "https://m.media-amazon.com/images/I/61BlE2g6kML._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DFH6VTXM?aod=1",
+      "price": 54.77,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 263.0,
+      "list_price": null,
+      "reference_price": 263.0,
+      "discount": 79.2,
+      "first_seen": "2026-11-17T04:34:31Z",
+      "last_checked": "2026-12-08T17:16:13Z"
+    },
+    {
       "asin": "B09FZYP7DV",
       "title": "Elevate Your Apple Watch with our Luxury Apple Watch Frame for Men -Premium Design and Protection for Your Device - Hard Watch Case Compatible With Apple Watch-Apple Watch Ultra Case (Silver, 44mm)",
       "image": "https://m.media-amazon.com/images/I/512GV4mTWsL._AC_UL320_.jpg",
@@ -585,7 +585,7 @@
       "reference_price": 250.0,
       "discount": 79.1,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-08T10:38:00Z"
+      "last_checked": "2026-12-08T17:16:09Z"
     },
     {
       "asin": "B09JL9VX3V",
@@ -601,7 +601,7 @@
       "reference_price": 255.52,
       "discount": 78.7,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-08T10:36:59Z"
+      "last_checked": "2026-12-08T17:15:22Z"
     },
     {
       "asin": "B0CFY3WH8B",
@@ -633,7 +633,7 @@
       "reference_price": 93.0,
       "discount": 77.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-08T14:24:10Z"
+      "last_checked": "2026-12-08T17:14:50Z"
     },
     {
       "asin": "B0084DMYB8",
@@ -665,7 +665,7 @@
       "reference_price": 56.61,
       "discount": 76.9,
       "first_seen": "2026-12-04T20:26:47Z",
-      "last_checked": "2026-12-08T14:24:13Z"
+      "last_checked": "2026-12-08T17:14:53Z"
     },
     {
       "asin": "B091CM9VJK",
@@ -681,7 +681,7 @@
       "reference_price": 2591.0,
       "discount": 76.5,
       "first_seen": "2026-11-17T20:07:38Z",
-      "last_checked": "2026-12-08T10:38:04Z"
+      "last_checked": "2026-12-08T17:14:56Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -729,7 +729,7 @@
       "reference_price": 444.48,
       "discount": 76.3,
       "first_seen": "2026-12-05T03:06:11Z",
-      "last_checked": "2026-12-08T10:37:01Z"
+      "last_checked": "2026-12-08T17:15:24Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -794,6 +794,22 @@
       "discount": 76.0,
       "first_seen": "2026-11-20T04:36:58Z",
       "last_checked": "2026-12-08T14:24:18Z"
+    },
+    {
+      "asin": "B0CHK76MQ8",
+      "title": "SPACESHOOP Banana Sahped Lunch Box On The Go Food Container for Fruits, Snacks and Sandwiches Protected Sealing Long Term Food Storage Bento Box BPA Free Reusable Plastic Meal Box Set of 2",
+      "image": "https://m.media-amazon.com/images/I/613Cr8AYVdL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CHK76MQ8?aod=1",
+      "price": 20.6,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 85.83,
+      "list_price": null,
+      "reference_price": 85.83,
+      "discount": 76.0,
+      "first_seen": "2026-12-08T17:14:58Z",
+      "last_checked": "2026-12-08T17:14:58Z"
     },
     {
       "asin": "B0DJFVKRGC",
@@ -908,6 +924,22 @@
       "last_checked": "2026-12-08T14:24:32Z"
     },
     {
+      "asin": "B0FNWVTG2P",
+      "title": "Next Store Borosilicate Glass Spice Storage Jars with Spoons and Oil Bottle with Brush, Elegant Design, Easy to Use and Clean for Modern Kitchen",
+      "image": "https://m.media-amazon.com/images/I/214bjk8UChL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FNWVTG2P?aod=1",
+      "price": 29.57,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 120.0,
+      "list_price": null,
+      "reference_price": 120.0,
+      "discount": 75.4,
+      "first_seen": "2026-12-01T07:24:49Z",
+      "last_checked": "2026-12-08T17:15:01Z"
+    },
+    {
       "asin": "B0CQ6ZGNBK",
       "title": "car Cover 2 Layers for Suzuki Swift GL plus Hatchback 2017five years warranty 35561",
       "image": "https://m.media-amazon.com/images/I/51vYbeZAqhL._AC_UL320_.jpg",
@@ -922,22 +954,6 @@
       "discount": 75.1,
       "first_seen": "2026-11-17T22:57:59Z",
       "last_checked": "2026-12-08T14:24:15Z"
-    },
-    {
-      "asin": "B091BSGSRJ",
-      "title": "Simulation Stone Wallpaper Living Room Bedroom Restaurant Bar Wall Sticker",
-      "image": "https://m.media-amazon.com/images/I/61XMc-l78vL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B091BSGSRJ?aod=1",
-      "price": 85.0,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 342.0,
-      "list_price": null,
-      "reference_price": 342.0,
-      "discount": 75.1,
-      "first_seen": "2026-11-17T04:35:47Z",
-      "last_checked": "2026-12-08T10:37:04Z"
     },
     {
       "asin": "B0F79GSXW5",
@@ -970,22 +986,6 @@
       "discount": 74.8,
       "first_seen": "2026-11-29T04:40:25Z",
       "last_checked": "2026-12-08T15:40:06Z"
-    },
-    {
-      "asin": "B0FNWVTG2P",
-      "title": "Next Store Borosilicate Glass Spice Storage Jars with Spoons and Oil Bottle with Brush, Elegant Design, Easy to Use and Clean for Modern Kitchen",
-      "image": "https://m.media-amazon.com/images/I/214bjk8UChL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FNWVTG2P?aod=1",
-      "price": 30.37,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 120.0,
-      "list_price": null,
-      "reference_price": 120.0,
-      "discount": 74.7,
-      "first_seen": "2026-12-01T07:24:49Z",
-      "last_checked": "2026-12-08T14:24:34Z"
     },
     {
       "asin": "B00EZ5XD8W",
@@ -1049,7 +1049,7 @@
       "reference_price": 385.99,
       "discount": 74.3,
       "first_seen": "2026-12-01T10:16:08Z",
-      "last_checked": "2026-12-08T10:37:06Z"
+      "last_checked": "2026-12-08T17:15:29Z"
     },
     {
       "asin": "B0DPKXFS4S",
@@ -1065,7 +1065,7 @@
       "reference_price": 41.0,
       "discount": 74.1,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-08T14:24:38Z"
+      "last_checked": "2026-12-08T17:15:05Z"
     },
     {
       "asin": "B099ZV38TW",
@@ -1113,7 +1113,7 @@
       "reference_price": 468.0,
       "discount": 74.0,
       "first_seen": "2026-12-07T13:23:39Z",
-      "last_checked": "2026-12-08T10:37:09Z"
+      "last_checked": "2026-12-08T17:15:33Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -1145,7 +1145,7 @@
       "reference_price": 230.0,
       "discount": 73.7,
       "first_seen": "2026-12-06T10:32:30Z",
-      "last_checked": "2026-12-08T10:38:14Z"
+      "last_checked": "2026-12-08T17:16:18Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1177,7 +1177,23 @@
       "reference_price": 322.0,
       "discount": 73.3,
       "first_seen": "2026-12-01T07:25:01Z",
-      "last_checked": "2026-12-08T10:37:12Z"
+      "last_checked": "2026-12-08T17:15:35Z"
+    },
+    {
+      "asin": "B091CRQQBY",
+      "title": "MLP028 My Little Pony Children's Room Window Scenery Wall Sticker Background Wall Wall Sticker Kindergarten Decoration Sticker",
+      "image": "https://m.media-amazon.com/images/I/61ZItulf1zL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091CRQQBY?aod=1",
+      "price": 110.57,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 414.5,
+      "list_price": null,
+      "reference_price": 414.5,
+      "discount": 73.3,
+      "first_seen": "2026-12-01T10:16:13Z",
+      "last_checked": "2026-12-08T17:15:40Z"
     },
     {
       "asin": "B0922ZNXHD",
@@ -1196,22 +1212,6 @@
       "last_checked": "2026-12-08T14:24:46Z"
     },
     {
-      "asin": "B07W554911",
-      "title": "Portable Mini Sewing Machine - Handheld Electric Quick Handy Stitch Tool for Fabric, Clothing, Kids Cloth - Home and Travel Use",
-      "image": "https://m.media-amazon.com/images/I/61BBSrMGqkL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B07W554911?aod=1",
-      "price": 94.6,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 350.0,
-      "list_price": null,
-      "reference_price": 350.0,
-      "discount": 73.0,
-      "first_seen": "2026-12-01T10:16:06Z",
-      "last_checked": "2026-12-08T10:38:22Z"
-    },
-    {
       "asin": "B08YNPJKX3",
       "title": "Portal Wood 3 Cubic Wall Shelves - White",
       "image": "https://m.media-amazon.com/images/I/51P13oEJaqL._AC_UL320_.jpg",
@@ -1225,7 +1225,7 @@
       "reference_price": 300.0,
       "discount": 72.8,
       "first_seen": "2026-11-18T12:04:43Z",
-      "last_checked": "2026-12-08T10:37:16Z"
+      "last_checked": "2026-12-08T17:15:37Z"
     },
     {
       "asin": "B0CLRP4QZ7",
@@ -1260,22 +1260,6 @@
       "last_checked": "2026-12-08T15:39:45Z"
     },
     {
-      "asin": "B0BCZ64NTS",
-      "title": "Nish 12 Piece Clear Color Dish Holder (Large)",
-      "image": "https://m.media-amazon.com/images/I/51cpE2y7S3L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BCZ64NTS?aod=1",
-      "price": 27.7,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 99.0,
-      "list_price": null,
-      "reference_price": 99.0,
-      "discount": 72.0,
-      "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-08T15:39:48Z"
-    },
-    {
       "asin": "B0DRT8DNDZ",
       "title": "Circle M Tissue Box Shell Shape Living Room Elegant Lightweight Home Storage Box for Coffee Table Creative Flexible Tissue Box",
       "image": "https://m.media-amazon.com/images/I/61tN-RHyChL._AC_UL320_.jpg",
@@ -1305,23 +1289,7 @@
       "reference_price": 79.0,
       "discount": 71.9,
       "first_seen": "2026-12-06T22:50:49Z",
-      "last_checked": "2026-12-08T15:39:54Z"
-    },
-    {
-      "asin": "B091CRQQBY",
-      "title": "MLP028 My Little Pony Children's Room Window Scenery Wall Sticker Background Wall Wall Sticker Kindergarten Decoration Sticker",
-      "image": "https://m.media-amazon.com/images/I/61ZItulf1zL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B091CRQQBY?aod=1",
-      "price": 117.08,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 414.5,
-      "list_price": null,
-      "reference_price": 414.5,
-      "discount": 71.8,
-      "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-08T10:37:19Z"
+      "last_checked": "2026-12-08T17:15:07Z"
     },
     {
       "asin": "B0GGCGRJ1Y",
@@ -1337,7 +1305,7 @@
       "reference_price": 187.5,
       "discount": 71.7,
       "first_seen": "2026-12-01T07:25:19Z",
-      "last_checked": "2026-12-08T10:37:22Z"
+      "last_checked": "2026-12-08T17:15:43Z"
     },
     {
       "asin": "B0D8199FKW",
@@ -1369,7 +1337,7 @@
       "reference_price": 132.2,
       "discount": 71.6,
       "first_seen": "2026-12-04T01:43:24Z",
-      "last_checked": "2026-12-08T10:38:16Z"
+      "last_checked": "2026-12-08T17:16:21Z"
     },
     {
       "asin": "B091CX7C8K",
@@ -1385,7 +1353,7 @@
       "reference_price": 85.82,
       "discount": 71.5,
       "first_seen": "2026-12-03T19:27:59Z",
-      "last_checked": "2026-12-08T15:40:01Z"
+      "last_checked": "2026-12-08T17:15:11Z"
     },
     {
       "asin": "B0DV3WMVCW",
@@ -1401,7 +1369,23 @@
       "reference_price": 343.32,
       "discount": 71.5,
       "first_seen": "2026-12-06T22:51:22Z",
-      "last_checked": "2026-12-08T10:37:50Z"
+      "last_checked": "2026-12-08T17:16:01Z"
+    },
+    {
+      "asin": "B0G4JX51DZ",
+      "title": "Gondol Safety Drawer Lock",
+      "image": "https://m.media-amazon.com/images/I/51yLzd--ycL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0G4JX51DZ?aod=1",
+      "price": 27.21,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 95.62,
+      "list_price": null,
+      "reference_price": 95.62,
+      "discount": 71.5,
+      "first_seen": "2026-12-07T12:02:09Z",
+      "last_checked": "2026-12-08T17:15:13Z"
     },
     {
       "asin": "B0BPNY8W7C",
@@ -1417,7 +1401,7 @@
       "reference_price": 187.0,
       "discount": 71.3,
       "first_seen": "2026-12-04T01:43:27Z",
-      "last_checked": "2026-12-08T10:38:20Z"
+      "last_checked": "2026-12-08T17:16:24Z"
     },
     {
       "asin": "B0BDLXDKBQ",
@@ -1433,7 +1417,7 @@
       "reference_price": 245.0,
       "discount": 71.1,
       "first_seen": "2026-11-17T05:35:25Z",
-      "last_checked": "2026-12-08T10:37:24Z"
+      "last_checked": "2026-12-08T17:15:46Z"
     },
     {
       "asin": "B0BXXL4D3F",
@@ -1449,39 +1433,7 @@
       "reference_price": 265.0,
       "discount": 71.0,
       "first_seen": "2026-12-06T22:51:09Z",
-      "last_checked": "2026-12-08T10:37:27Z"
-    },
-    {
-      "asin": "B0DCZD6NDD",
-      "title": "Silver Crest 2 in 1 Electric Food Blender 4500 Watt",
-      "image": "https://m.media-amazon.com/images/I/31vYMMp775L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DCZD6NDD?aod=1",
-      "price": 563.6,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 1935.18,
-      "list_price": null,
-      "reference_price": 1935.18,
-      "discount": 70.9,
-      "first_seen": "2026-12-01T21:36:13Z",
-      "last_checked": "2026-12-08T10:38:10Z"
-    },
-    {
-      "asin": "B0G4JX51DZ",
-      "title": "Gondol Safety Drawer Lock",
-      "image": "https://m.media-amazon.com/images/I/51yLzd--ycL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0G4JX51DZ?aod=1",
-      "price": 27.81,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 95.62,
-      "list_price": null,
-      "reference_price": 95.62,
-      "discount": 70.9,
-      "first_seen": "2026-12-07T12:02:09Z",
-      "last_checked": "2026-12-08T10:37:30Z"
+      "last_checked": "2026-12-08T17:15:49Z"
     },
     {
       "asin": "B0CHTBRBHV",
@@ -1497,7 +1449,7 @@
       "reference_price": 305.41,
       "discount": 70.6,
       "first_seen": "2026-12-04T06:36:53Z",
-      "last_checked": "2026-12-08T10:37:33Z"
+      "last_checked": "2026-12-08T17:15:52Z"
     },
     {
       "asin": "B08D98PKY7",
@@ -1513,7 +1465,23 @@
       "reference_price": 220.0,
       "discount": 70.5,
       "first_seen": "2026-12-04T06:36:50Z",
-      "last_checked": "2026-12-08T10:37:36Z"
+      "last_checked": "2026-12-08T17:15:54Z"
+    },
+    {
+      "asin": "B0BCZ64NTS",
+      "title": "Nish 12 Piece Clear Color Dish Holder (Large)",
+      "image": "https://m.media-amazon.com/images/I/51cpE2y7S3L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0BCZ64NTS?aod=1",
+      "price": 29.33,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 99.0,
+      "list_price": null,
+      "reference_price": 99.0,
+      "discount": 70.4,
+      "first_seen": "2026-12-04T20:27:41Z",
+      "last_checked": "2026-12-08T17:15:16Z"
     },
     {
       "asin": "B0DJFSR4CT",
@@ -1529,7 +1497,7 @@
       "reference_price": 161.74,
       "discount": 70.4,
       "first_seen": "2026-12-06T22:51:03Z",
-      "last_checked": "2026-12-08T10:37:40Z"
+      "last_checked": "2026-12-08T17:15:56Z"
     },
     {
       "asin": "B0DJN4BN12",
@@ -1545,7 +1513,7 @@
       "reference_price": 151.88,
       "discount": 70.3,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-08T10:37:43Z"
+      "last_checked": "2026-12-08T17:15:59Z"
     },
     {
       "asin": "B0CG28MLPX",
@@ -1561,7 +1529,7 @@
       "reference_price": 2900.0,
       "discount": 70.1,
       "first_seen": "2026-12-07T12:02:12Z",
-      "last_checked": "2026-12-08T10:37:45Z"
+      "last_checked": "2026-12-08T17:15:19Z"
     }
   ]
 }
