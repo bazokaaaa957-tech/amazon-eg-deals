@@ -1,57 +1,11 @@
 {
   "cursor": {
-    "band": 3,
-    "page": 6
+    "band": 6,
+    "page": 5
   },
-  "queue": [
-    {
-      "asin": "B0DWT2C9GG",
-      "title": "DE LUJO Glass Oil and Vinegar Dispenser Bottles Set, 500 ml (Pack of 2), Airtight Non-Drip Pouring Spouts, Condiment Cruet for Kitchen, Ideal for Olive Oil, Vinegar, Dressing, and Seasoning",
-      "image": "https://m.media-amazon.com/images/I/61OVW7n4vFL._AC_UL320_.jpg",
-      "main_price": 325.0,
-      "list_price": null,
-      "secondary_price": 94.11,
-      "prelim_discount": 71.0
-    },
-    {
-      "asin": "B0DJFSR4CT",
-      "title": "V VOLT Compatible with Apple Watch Band 44mm, Watch Band + Screen Protector Shatterproof Cover, Adjustable and Replaceable Sport Band, for Apple Series SE/6/5/4/3/2/1, 44mm",
-      "image": "https://m.media-amazon.com/images/I/61z9ZwEmGZL._AC_UL320_.jpg",
-      "main_price": 161.74,
-      "list_price": null,
-      "secondary_price": 47.84,
-      "prelim_discount": 70.4
-    },
-    {
-      "asin": "B0DJN4BN12",
-      "title": "Next Store Compatible with Samsung Galaxy Watch 7 40mm Case Hard PC Edge with Tempered Glass Cover Shockproof Anti-Scratch - Men and Women (Clear)",
-      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
-      "main_price": 151.88,
-      "list_price": null,
-      "secondary_price": 45.08,
-      "prelim_discount": 70.3
-    },
-    {
-      "asin": "B08NP33XTV",
-      "title": "Generic Acrylic spice jars with spoons for kitchen set of 9 pieces - clear",
-      "image": "https://m.media-amazon.com/images/I/61Vzn-jywEL._AC_UL320_.jpg",
-      "main_price": 128.0,
-      "list_price": 264.0,
-      "secondary_price": 79.2,
-      "prelim_discount": 70.0
-    },
-    {
-      "asin": "B07NJQ1J42",
-      "title": "Compatible with Huawei GT/GT 2/GT 2e,GT Active Watch Charger,Charging Cable Dock for Honor Magic Watch/Magic Watch 2 /Dream/Honor Watch ES/GS Pro(Black)",
-      "image": "https://m.media-amazon.com/images/I/51tMUbYe+oL._AC_UL320_.jpg",
-      "main_price": 253.12,
-      "list_price": null,
-      "secondary_price": 75.84,
-      "prelim_discount": 70.0
-    }
-  ],
+  "queue": [],
   "notified": {},
   "sweeps_completed": 28,
-  "blocked_streak": 1,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-12-08T17:14:18Z"
 }
