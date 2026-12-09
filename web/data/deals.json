@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T10:50:34Z",
+    "updated_at": "2026-12-09T12:39:53Z",
     "status": "blocked",
-    "block_reason": "unexpected search page layout",
+    "block_reason": "robot check",
     "last_success_at": "2026-12-08T21:00:29Z",
     "filters": {
       "max_price": 1000,
@@ -11,8 +11,8 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
+      "pages": 2,
+      "products": 96,
       "candidates": 0,
       "verified": 0,
       "new_deals": 0,
