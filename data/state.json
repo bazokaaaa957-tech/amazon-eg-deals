@@ -1,21 +1,11 @@
 {
   "cursor": {
-    "band": 6,
-    "page": 7
+    "band": 9,
+    "page": 6
   },
-  "queue": [
-    {
-      "asin": "B0DJ9LM64G",
-      "title": "Zinnia Light Wood Salt and Pepper Shaker Set, Long",
-      "image": "https://m.media-amazon.com/images/I/61djh3kvL2L._AC_UL320_.jpg",
-      "main_price": 685.0,
-      "list_price": null,
-      "secondary_price": 174.56,
-      "prelim_discount": 74.5
-    }
-  ],
+  "queue": [],
   "notified": {},
   "sweeps_completed": 28,
-  "blocked_streak": 22,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-12-08T17:14:18Z"
 }
