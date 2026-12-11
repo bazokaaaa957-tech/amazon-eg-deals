@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T11:14:44Z",
+    "updated_at": "2026-12-11T13:00:47Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-12-11T11:14:44Z",
+    "last_success_at": "2026-12-11T13:00:47Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -13,14 +13,14 @@
     "run": {
       "pages": 20,
       "products": 870,
-      "candidates": 25,
-      "verified": 25,
-      "new_deals": 5,
-      "expired": 1,
+      "candidates": 7,
+      "verified": 7,
+      "new_deals": 1,
+      "expired": 0,
       "alerts": 0
     },
     "sweep": {
-      "band": 6,
+      "band": 9,
       "bands": 15,
       "completed": 29,
       "last_completed_at": "2026-12-11T05:15:14Z"
@@ -153,7 +153,7 @@
       "reference_price": 1382.0,
       "discount": 86.5,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-11T05:17:34Z"
+      "last_checked": "2026-12-11T12:59:16Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -252,6 +252,22 @@
       "last_checked": "2026-12-11T05:17:22Z"
     },
     {
+      "asin": "B09232FTX8",
+      "title": "Huawei Watch Fit - Soft Silicone Replacement Strap - Red",
+      "image": "https://m.media-amazon.com/images/I/51JsCkA9LCL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B09232FTX8?aod=1",
+      "price": 20.85,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 117.56,
+      "list_price": null,
+      "reference_price": 117.56,
+      "discount": 82.3,
+      "first_seen": "2026-11-17T00:27:08Z",
+      "last_checked": "2026-12-11T12:59:37Z"
+    },
+    {
       "asin": "B0D56NMF1M",
       "title": "Vero Moda Women's Linn 2/4 Woven Shirt, M - Marina",
       "image": "https://m.media-amazon.com/images/I/81WBX5TVcLL._AC_UL320_.jpg",
@@ -300,22 +316,6 @@
       "last_checked": "2026-12-11T11:14:44Z"
     },
     {
-      "asin": "B09232FTX8",
-      "title": "Huawei Watch Fit - Soft Silicone Replacement Strap - Red",
-      "image": "https://m.media-amazon.com/images/I/51JsCkA9LCL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B09232FTX8?aod=1",
-      "price": 21.76,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 117.56,
-      "list_price": null,
-      "reference_price": 117.56,
-      "discount": 81.5,
-      "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-11T05:16:10Z"
-    },
-    {
       "asin": "B0FJ2KFK88",
       "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
       "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
@@ -329,7 +329,7 @@
       "reference_price": 94.91,
       "discount": 81.1,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-11T05:16:13Z"
+      "last_checked": "2026-12-11T12:59:40Z"
     },
     {
       "asin": "B0B4WKS1YM",
@@ -345,7 +345,7 @@
       "reference_price": 230.49,
       "discount": 81.1,
       "first_seen": "2026-12-08T09:11:00Z",
-      "last_checked": "2026-12-11T05:16:15Z"
+      "last_checked": "2026-12-11T12:59:42Z"
     },
     {
       "asin": "B0CZJ3T8FN",
@@ -361,7 +361,7 @@
       "reference_price": 228.0,
       "discount": 81.0,
       "first_seen": "2026-11-20T04:36:04Z",
-      "last_checked": "2026-12-11T05:16:18Z"
+      "last_checked": "2026-12-11T12:59:45Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -377,7 +377,7 @@
       "reference_price": 252.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-12-11T05:16:21Z"
+      "last_checked": "2026-12-11T12:59:49Z"
     },
     {
       "asin": "B0001AU7SO",
@@ -409,7 +409,7 @@
       "reference_price": 680.0,
       "discount": 80.7,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-11T05:17:41Z"
+      "last_checked": "2026-12-11T12:59:19Z"
     },
     {
       "asin": "B0DJFT654B",
@@ -425,7 +425,7 @@
       "reference_price": 168.75,
       "discount": 80.5,
       "first_seen": "2026-12-02T01:16:10Z",
-      "last_checked": "2026-12-11T05:16:24Z"
+      "last_checked": "2026-12-11T12:59:51Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -457,7 +457,7 @@
       "reference_price": 189.0,
       "discount": 80.2,
       "first_seen": "2026-11-17T00:27:20Z",
-      "last_checked": "2026-12-11T05:16:27Z"
+      "last_checked": "2026-12-11T12:59:54Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -489,7 +489,7 @@
       "reference_price": 99.0,
       "discount": 79.4,
       "first_seen": "2026-12-11T05:16:29Z",
-      "last_checked": "2026-12-11T05:16:29Z"
+      "last_checked": "2026-12-11T12:59:57Z"
     },
     {
       "asin": "B0DFH6VTXM",
@@ -617,7 +617,7 @@
       "reference_price": 99.0,
       "discount": 77.9,
       "first_seen": "2026-12-06T22:50:49Z",
-      "last_checked": "2026-12-11T05:16:32Z"
+      "last_checked": "2026-12-11T13:00:00Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -649,7 +649,7 @@
       "reference_price": 93.0,
       "discount": 77.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-11T05:16:34Z"
+      "last_checked": "2026-12-11T13:00:03Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -665,7 +665,7 @@
       "reference_price": 599.0,
       "discount": 77.6,
       "first_seen": "2026-11-17T14:24:56Z",
-      "last_checked": "2026-12-11T05:17:19Z"
+      "last_checked": "2026-12-11T12:59:22Z"
     },
     {
       "asin": "B0FY6XC69T",
@@ -713,7 +713,7 @@
       "reference_price": 170.65,
       "discount": 76.6,
       "first_seen": "2026-11-17T00:27:10Z",
-      "last_checked": "2026-12-11T05:16:37Z"
+      "last_checked": "2026-12-11T13:00:07Z"
     },
     {
       "asin": "B0FWS4P8TK",
@@ -761,7 +761,7 @@
       "reference_price": 54.12,
       "discount": 76.5,
       "first_seen": "2026-12-11T05:16:40Z",
-      "last_checked": "2026-12-11T05:16:40Z"
+      "last_checked": "2026-12-11T13:00:09Z"
     },
     {
       "asin": "B0G3LRR2KX",
@@ -793,7 +793,7 @@
       "reference_price": 187.31,
       "discount": 76.0,
       "first_seen": "2026-11-20T04:36:58Z",
-      "last_checked": "2026-12-11T05:16:42Z"
+      "last_checked": "2026-12-11T13:00:11Z"
     },
     {
       "asin": "B0D4BWDG51",
@@ -825,7 +825,7 @@
       "reference_price": 169.57,
       "discount": 75.8,
       "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-11T05:16:44Z"
+      "last_checked": "2026-12-11T13:00:14Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -841,7 +841,7 @@
       "reference_price": 1029.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-12-11T11:13:40Z"
+      "last_checked": "2026-12-11T12:59:25Z"
     },
     {
       "asin": "B0DPKXFS4S",
@@ -857,7 +857,7 @@
       "reference_price": 41.0,
       "discount": 75.7,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-11T05:16:47Z"
+      "last_checked": "2026-12-11T13:00:17Z"
     },
     {
       "asin": "B0DJK1SLCR",
@@ -873,7 +873,7 @@
       "reference_price": 202.5,
       "discount": 75.6,
       "first_seen": "2026-11-17T00:26:47Z",
-      "last_checked": "2026-12-11T05:16:49Z"
+      "last_checked": "2026-12-11T13:00:20Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -889,7 +889,7 @@
       "reference_price": 150.0,
       "discount": 75.4,
       "first_seen": "2026-11-17T00:27:15Z",
-      "last_checked": "2026-12-11T05:16:52Z"
+      "last_checked": "2026-12-11T13:00:23Z"
     },
     {
       "asin": "B0F8C3KKCM",
@@ -937,7 +937,7 @@
       "reference_price": 685.0,
       "discount": 74.5,
       "first_seen": "2026-12-02T17:56:46Z",
-      "last_checked": "2026-12-11T11:13:43Z"
+      "last_checked": "2026-12-11T12:59:27Z"
     },
     {
       "asin": "B0DYDTK1FY",
@@ -969,7 +969,23 @@
       "reference_price": 179.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T05:16:55Z",
-      "last_checked": "2026-12-11T05:16:55Z"
+      "last_checked": "2026-12-11T13:00:25Z"
+    },
+    {
+      "asin": "B0CRBCH4MB",
+      "title": "High Quality Material Car Windshield Wiper Blade Set 475 ML 19 Inch - 525 ML 21 Inch 2 Piece GOLF 4",
+      "image": "https://m.media-amazon.com/images/I/41DsOExAbpL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CRBCH4MB?aod=1",
+      "price": 145.89,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 570.0,
+      "list_price": null,
+      "reference_price": 570.0,
+      "discount": 74.4,
+      "first_seen": "2026-12-11T12:59:30Z",
+      "last_checked": "2026-12-11T12:59:30Z"
     },
     {
       "asin": "B091JFWFGN",
@@ -1033,7 +1049,7 @@
       "reference_price": 911.46,
       "discount": 73.6,
       "first_seen": "2026-11-27T16:03:20Z",
-      "last_checked": "2026-12-11T11:13:46Z"
+      "last_checked": "2026-12-11T12:59:34Z"
     },
     {
       "asin": "B0DN7SR4C9",
@@ -1065,7 +1081,7 @@
       "reference_price": 149.9,
       "discount": 73.1,
       "first_seen": "2026-11-23T13:21:15Z",
-      "last_checked": "2026-12-11T05:16:59Z"
+      "last_checked": "2026-12-11T13:00:29Z"
     },
     {
       "asin": "B0B7GBJ2CZ",
@@ -1129,7 +1145,7 @@
       "reference_price": 99.0,
       "discount": 71.8,
       "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-11T05:17:02Z"
+      "last_checked": "2026-12-11T13:00:32Z"
     },
     {
       "asin": "B0FD7WV6KF",
@@ -1145,7 +1161,7 @@
       "reference_price": 132.2,
       "discount": 71.6,
       "first_seen": "2026-12-04T01:43:24Z",
-      "last_checked": "2026-12-11T05:17:05Z"
+      "last_checked": "2026-12-11T13:00:36Z"
     },
     {
       "asin": "B0DV3WMVCW",
@@ -1177,7 +1193,7 @@
       "reference_price": 95.62,
       "discount": 71.5,
       "first_seen": "2026-12-07T12:02:09Z",
-      "last_checked": "2026-12-11T05:17:07Z"
+      "last_checked": "2026-12-11T13:00:38Z"
     },
     {
       "asin": "B0BXXL4D3F",
@@ -1289,7 +1305,7 @@
       "reference_price": 151.88,
       "discount": 70.6,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-11T05:17:11Z"
+      "last_checked": "2026-12-11T13:00:41Z"
     },
     {
       "asin": "B0DJFSR4CT",
@@ -1305,7 +1321,7 @@
       "reference_price": 161.74,
       "discount": 70.4,
       "first_seen": "2026-12-06T22:51:03Z",
-      "last_checked": "2026-12-11T05:17:13Z"
+      "last_checked": "2026-12-11T13:00:44Z"
     },
     {
       "asin": "B08YNPT7TM",
@@ -1337,7 +1353,7 @@
       "reference_price": 249.0,
       "discount": 70.3,
       "first_seen": "2026-12-11T05:17:16Z",
-      "last_checked": "2026-12-11T05:17:16Z"
+      "last_checked": "2026-12-11T13:00:47Z"
     },
     {
       "asin": "B08NP33XTV",
