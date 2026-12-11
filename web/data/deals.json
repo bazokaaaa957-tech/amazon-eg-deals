@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T19:22:30Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-11T14:54:17Z",
+    "updated_at": "2026-12-11T20:50:21Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-11T20:50:21Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,19 +11,19 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
+      "pages": 20,
+      "products": 860,
+      "candidates": 2,
+      "verified": 2,
       "new_deals": 0,
       "expired": 0,
       "alerts": 0
     },
     "sweep": {
-      "band": 12,
+      "band": 1,
       "bands": 15,
-      "completed": 29,
-      "last_completed_at": "2026-12-11T05:15:14Z"
+      "completed": 30,
+      "last_completed_at": "2026-12-11T20:49:04Z"
     }
   },
   "deals": [
@@ -57,7 +57,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-11T11:14:32Z"
+      "last_checked": "2026-12-11T20:50:03Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -73,7 +73,7 @@
       "reference_price": 713.0,
       "discount": 90.5,
       "first_seen": "2026-11-17T04:34:03Z",
-      "last_checked": "2026-12-11T11:14:26Z"
+      "last_checked": "2026-12-11T20:49:57Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -153,7 +153,7 @@
       "reference_price": 1382.0,
       "discount": 86.5,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-11T12:59:16Z"
+      "last_checked": "2026-12-11T20:50:18Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -169,7 +169,7 @@
       "reference_price": 259.0,
       "discount": 84.8,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-11T11:13:49Z"
+      "last_checked": "2026-12-11T20:49:32Z"
     },
     {
       "asin": "B08Y96XHX8",
@@ -185,7 +185,7 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-11T11:14:35Z"
+      "last_checked": "2026-12-11T20:50:07Z"
     },
     {
       "asin": "B0DBSR9Z6J",
@@ -201,7 +201,7 @@
       "reference_price": 195.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T04:35:26Z",
-      "last_checked": "2026-12-11T11:14:39Z"
+      "last_checked": "2026-12-11T20:50:09Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -217,7 +217,7 @@
       "reference_price": 235.01,
       "discount": 82.8,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-11T11:14:41Z"
+      "last_checked": "2026-12-11T20:50:12Z"
     },
     {
       "asin": "B0BVRC2NW4",
@@ -297,7 +297,7 @@
       "reference_price": 372.0,
       "discount": 81.8,
       "first_seen": "2026-11-19T05:39:54Z",
-      "last_checked": "2026-12-11T11:14:09Z"
+      "last_checked": "2026-12-11T20:49:45Z"
     },
     {
       "asin": "B0B5HBY451",
@@ -313,7 +313,7 @@
       "reference_price": 237.0,
       "discount": 81.7,
       "first_seen": "2026-11-30T01:16:21Z",
-      "last_checked": "2026-12-11T11:14:44Z"
+      "last_checked": "2026-12-11T20:50:15Z"
     },
     {
       "asin": "B0FJ2KFK88",
@@ -409,7 +409,7 @@
       "reference_price": 680.0,
       "discount": 80.7,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-11T12:59:19Z"
+      "last_checked": "2026-12-11T20:50:21Z"
     },
     {
       "asin": "B0DJFT654B",
@@ -441,7 +441,7 @@
       "reference_price": 286.2,
       "discount": 80.2,
       "first_seen": "2026-11-25T19:59:42Z",
-      "last_checked": "2026-12-11T11:13:54Z"
+      "last_checked": "2026-12-11T20:49:35Z"
     },
     {
       "asin": "B0D11N23QH",
@@ -521,7 +521,7 @@
       "reference_price": 295.89,
       "discount": 79.2,
       "first_seen": "2026-12-02T15:50:44Z",
-      "last_checked": "2026-12-11T11:13:57Z"
+      "last_checked": "2026-12-11T20:49:37Z"
     },
     {
       "asin": "B0DJFVH12D",
@@ -537,7 +537,7 @@
       "reference_price": 250.0,
       "discount": 79.1,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-11T11:13:31Z"
+      "last_checked": "2026-12-11T20:49:27Z"
     },
     {
       "asin": "B09JL9VX3V",
@@ -585,7 +585,7 @@
       "reference_price": 331.2,
       "discount": 78.1,
       "first_seen": "2026-11-17T04:35:14Z",
-      "last_checked": "2026-12-11T11:14:06Z"
+      "last_checked": "2026-12-11T20:49:42Z"
     },
     {
       "asin": "B0CFY3WH8B",
@@ -601,7 +601,7 @@
       "reference_price": 524.95,
       "discount": 78.0,
       "first_seen": "2026-11-21T22:43:57Z",
-      "last_checked": "2026-12-11T11:14:28Z"
+      "last_checked": "2026-12-11T20:50:00Z"
     },
     {
       "asin": "B0F1LTLWDK",
@@ -697,7 +697,7 @@
       "reference_price": 2528.0,
       "discount": 77.4,
       "first_seen": "2026-11-29T04:40:25Z",
-      "last_checked": "2026-12-11T11:14:22Z"
+      "last_checked": "2026-12-11T20:49:06Z"
     },
     {
       "asin": "B0CM4XDW4Q",
@@ -745,7 +745,7 @@
       "reference_price": 2591.0,
       "discount": 76.5,
       "first_seen": "2026-11-17T20:07:38Z",
-      "last_checked": "2026-12-11T11:14:03Z"
+      "last_checked": "2026-12-11T20:49:09Z"
     },
     {
       "asin": "B08WT29297",
@@ -809,7 +809,7 @@
       "reference_price": 779.0,
       "discount": 75.9,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-11T11:14:19Z"
+      "last_checked": "2026-12-11T20:49:54Z"
     },
     {
       "asin": "B0DJFVKRGC",
@@ -842,6 +842,22 @@
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
       "last_checked": "2026-12-11T12:59:25Z"
+    },
+    {
+      "asin": "B0DYDTK1FY",
+      "title": "Next Store Privacy Screen Protector Compatible with iPhone XS Max – Anti-Spy Full Coverage, Waterproof, Anti-Fingerprint, High Quality Silicone Glass, 9H Hardness, Easy Installation, No Bubbles.",
+      "image": "https://m.media-amazon.com/images/I/31fGmMJFBcL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DYDTK1FY?aod=1",
+      "price": 104.78,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 432.15,
+      "list_price": null,
+      "reference_price": 432.15,
+      "discount": 75.8,
+      "first_seen": "2026-11-20T05:39:27Z",
+      "last_checked": "2026-12-11T20:49:48Z"
     },
     {
       "asin": "B0DPKXFS4S",
@@ -938,22 +954,6 @@
       "discount": 74.5,
       "first_seen": "2026-12-02T17:56:46Z",
       "last_checked": "2026-12-11T12:59:27Z"
-    },
-    {
-      "asin": "B0DYDTK1FY",
-      "title": "Next Store Privacy Screen Protector Compatible with iPhone XS Max – Anti-Spy Full Coverage, Waterproof, Anti-Fingerprint, High Quality Silicone Glass, 9H Hardness, Easy Installation, No Bubbles.",
-      "image": "https://m.media-amazon.com/images/I/31fGmMJFBcL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DYDTK1FY?aod=1",
-      "price": 110.57,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 432.15,
-      "list_price": null,
-      "reference_price": 432.15,
-      "discount": 74.4,
-      "first_seen": "2026-11-20T05:39:27Z",
-      "last_checked": "2026-12-11T11:14:13Z"
     },
     {
       "asin": "B0CLYR41RL",
@@ -1065,7 +1065,7 @@
       "reference_price": 221.83,
       "discount": 73.5,
       "first_seen": "2026-12-05T03:05:18Z",
-      "last_checked": "2026-12-11T11:13:59Z"
+      "last_checked": "2026-12-11T20:49:39Z"
     },
     {
       "asin": "B0922ZNXHD",
@@ -1113,7 +1113,7 @@
       "reference_price": 176.02,
       "discount": 72.1,
       "first_seen": "2026-12-01T07:25:06Z",
-      "last_checked": "2026-12-11T11:14:16Z"
+      "last_checked": "2026-12-11T20:49:51Z"
     },
     {
       "asin": "B0GGCGRJ1Y",
@@ -1225,7 +1225,7 @@
       "reference_price": 187.0,
       "discount": 71.3,
       "first_seen": "2026-12-04T01:43:27Z",
-      "last_checked": "2026-12-11T11:13:33Z"
+      "last_checked": "2026-12-11T20:49:29Z"
     },
     {
       "asin": "B0BDLXDKBQ",
@@ -1241,7 +1241,7 @@
       "reference_price": 245.0,
       "discount": 71.3,
       "first_seen": "2026-11-17T05:35:25Z",
-      "last_checked": "2026-12-11T11:13:12Z"
+      "last_checked": "2026-12-11T20:49:12Z"
     },
     {
       "asin": "B0CHTBRBHV",
@@ -1257,7 +1257,7 @@
       "reference_price": 305.41,
       "discount": 71.1,
       "first_seen": "2026-12-04T06:36:53Z",
-      "last_checked": "2026-12-11T11:13:14Z"
+      "last_checked": "2026-12-11T20:49:14Z"
     },
     {
       "asin": "B0DWT2C9GG",
@@ -1273,7 +1273,7 @@
       "reference_price": 324.1,
       "discount": 71.0,
       "first_seen": "2026-12-08T20:58:59Z",
-      "last_checked": "2026-12-11T11:13:17Z"
+      "last_checked": "2026-12-11T20:49:18Z"
     },
     {
       "asin": "B08D98PKY7",
@@ -1289,7 +1289,7 @@
       "reference_price": 220.0,
       "discount": 70.9,
       "first_seen": "2026-12-04T06:36:50Z",
-      "last_checked": "2026-12-11T11:13:21Z"
+      "last_checked": "2026-12-11T20:49:20Z"
     },
     {
       "asin": "B0DJN4BN12",
@@ -1401,7 +1401,7 @@
       "reference_price": 264.0,
       "discount": 70.0,
       "first_seen": "2026-12-08T20:59:13Z",
-      "last_checked": "2026-12-11T11:13:27Z"
+      "last_checked": "2026-12-11T20:49:23Z"
     }
   ]
 }
