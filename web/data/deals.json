@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T13:00:47Z",
+    "updated_at": "2026-12-11T14:54:17Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-12-11T13:00:47Z",
+    "last_success_at": "2026-12-11T14:54:17Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -12,15 +12,15 @@
     },
     "run": {
       "pages": 20,
-      "products": 870,
-      "candidates": 7,
-      "verified": 7,
-      "new_deals": 1,
+      "products": 871,
+      "candidates": 4,
+      "verified": 4,
+      "new_deals": 2,
       "expired": 0,
       "alerts": 0
     },
     "sweep": {
-      "band": 9,
+      "band": 12,
       "bands": 15,
       "completed": 29,
       "last_completed_at": "2026-12-11T05:15:14Z"
@@ -41,7 +41,7 @@
       "reference_price": 1490.0,
       "discount": 92.3,
       "first_seen": "2026-12-02T15:50:16Z",
-      "last_checked": "2026-12-11T11:12:16Z"
+      "last_checked": "2026-12-11T14:53:22Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -89,7 +89,7 @@
       "reference_price": 649.0,
       "discount": 90.3,
       "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-11T11:12:19Z"
+      "last_checked": "2026-12-11T14:53:25Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -105,7 +105,7 @@
       "reference_price": 538.0,
       "discount": 90.0,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-11T11:12:22Z"
+      "last_checked": "2026-12-11T14:53:28Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -121,7 +121,7 @@
       "reference_price": 534.0,
       "discount": 89.4,
       "first_seen": "2026-11-21T22:43:32Z",
-      "last_checked": "2026-12-11T05:18:31Z"
+      "last_checked": "2026-12-11T14:53:19Z"
     },
     {
       "asin": "B0CLBKPD3D",
@@ -137,7 +137,7 @@
       "reference_price": 684.0,
       "discount": 88.4,
       "first_seen": "2026-12-11T11:12:25Z",
-      "last_checked": "2026-12-11T11:12:25Z"
+      "last_checked": "2026-12-11T14:53:31Z"
     },
     {
       "asin": "0241583160",
@@ -233,7 +233,7 @@
       "reference_price": 979.36,
       "discount": 82.6,
       "first_seen": "2026-12-08T14:23:23Z",
-      "last_checked": "2026-12-11T05:17:38Z"
+      "last_checked": "2026-12-11T14:53:11Z"
     },
     {
       "asin": "B09J2TSHS7",
@@ -249,7 +249,7 @@
       "reference_price": 350.0,
       "discount": 82.6,
       "first_seen": "2026-11-17T04:35:04Z",
-      "last_checked": "2026-12-11T05:17:22Z"
+      "last_checked": "2026-12-11T14:53:05Z"
     },
     {
       "asin": "B09232FTX8",
@@ -281,7 +281,7 @@
       "reference_price": 1435.0,
       "discount": 82.2,
       "first_seen": "2026-11-18T15:30:38Z",
-      "last_checked": "2026-12-11T11:13:37Z"
+      "last_checked": "2026-12-11T14:52:53Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -393,7 +393,7 @@
       "reference_price": 1800.0,
       "discount": 80.8,
       "first_seen": "2026-11-17T20:07:34Z",
-      "last_checked": "2026-12-11T05:17:25Z"
+      "last_checked": "2026-12-11T14:53:08Z"
     },
     {
       "asin": "B09DKG7M9J",
@@ -473,7 +473,7 @@
       "reference_price": 506.76,
       "discount": 79.4,
       "first_seen": "2026-11-17T05:34:44Z",
-      "last_checked": "2026-12-11T05:18:06Z"
+      "last_checked": "2026-12-11T14:53:16Z"
     },
     {
       "asin": "B091JQCV6B",
@@ -505,7 +505,7 @@
       "reference_price": 263.0,
       "discount": 79.2,
       "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-12-11T11:12:28Z"
+      "last_checked": "2026-12-11T14:53:34Z"
     },
     {
       "asin": "B09FZYP7DV",
@@ -553,7 +553,7 @@
       "reference_price": 255.52,
       "discount": 78.9,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-11T11:12:31Z"
+      "last_checked": "2026-12-11T14:53:37Z"
     },
     {
       "asin": "B0CP87RW7M",
@@ -569,7 +569,7 @@
       "reference_price": 1436.24,
       "discount": 78.3,
       "first_seen": "2026-11-18T05:41:19Z",
-      "last_checked": "2026-12-11T05:17:28Z"
+      "last_checked": "2026-12-11T14:52:56Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -633,7 +633,7 @@
       "reference_price": 497.4,
       "discount": 77.8,
       "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-11T11:12:35Z"
+      "last_checked": "2026-12-11T14:53:40Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -681,7 +681,7 @@
       "reference_price": 444.48,
       "discount": 77.5,
       "first_seen": "2026-12-05T03:06:11Z",
-      "last_checked": "2026-12-11T11:12:38Z"
+      "last_checked": "2026-12-11T14:53:43Z"
     },
     {
       "asin": "B0BXF9Y8XR",
@@ -729,7 +729,7 @@
       "reference_price": 254.86,
       "discount": 76.6,
       "first_seen": "2026-11-20T04:37:12Z",
-      "last_checked": "2026-12-11T11:12:44Z"
+      "last_checked": "2026-12-11T14:53:50Z"
     },
     {
       "asin": "B091CM9VJK",
@@ -777,7 +777,7 @@
       "reference_price": 359.37,
       "discount": 76.1,
       "first_seen": "2026-12-11T11:12:46Z",
-      "last_checked": "2026-12-11T11:12:46Z"
+      "last_checked": "2026-12-11T14:53:54Z"
     },
     {
       "asin": "B0D5MHJND8",
@@ -905,7 +905,7 @@
       "reference_price": 230.0,
       "discount": 74.9,
       "first_seen": "2026-12-06T10:32:30Z",
-      "last_checked": "2026-12-11T11:12:41Z"
+      "last_checked": "2026-12-11T14:53:47Z"
     },
     {
       "asin": "B0FGV8DR2Q",
@@ -921,7 +921,7 @@
       "reference_price": 324.0,
       "discount": 74.6,
       "first_seen": "2026-12-11T11:12:49Z",
-      "last_checked": "2026-12-11T11:12:49Z"
+      "last_checked": "2026-12-11T14:53:56Z"
     },
     {
       "asin": "B0DJ9LM64G",
@@ -1001,7 +1001,7 @@
       "reference_price": 385.99,
       "discount": 74.3,
       "first_seen": "2026-12-01T10:16:08Z",
-      "last_checked": "2026-12-11T11:12:51Z"
+      "last_checked": "2026-12-11T14:53:59Z"
     },
     {
       "asin": "B0C8TQXV4W",
@@ -1017,7 +1017,7 @@
       "reference_price": 468.0,
       "discount": 74.0,
       "first_seen": "2026-12-07T13:23:39Z",
-      "last_checked": "2026-12-11T11:12:57Z"
+      "last_checked": "2026-12-11T14:54:05Z"
     },
     {
       "asin": "B091KSFYK3",
@@ -1033,7 +1033,7 @@
       "reference_price": 193.08,
       "discount": 73.7,
       "first_seen": "2026-12-11T11:12:54Z",
-      "last_checked": "2026-12-11T11:12:54Z"
+      "last_checked": "2026-12-11T14:54:02Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1097,7 +1097,7 @@
       "reference_price": 275.78,
       "discount": 72.2,
       "first_seen": "2026-12-11T11:13:00Z",
-      "last_checked": "2026-12-11T11:13:00Z"
+      "last_checked": "2026-12-11T14:54:08Z"
     },
     {
       "asin": "B0CVH9S847",
@@ -1129,7 +1129,7 @@
       "reference_price": 187.5,
       "discount": 72.0,
       "first_seen": "2026-12-01T07:25:19Z",
-      "last_checked": "2026-12-11T11:13:03Z"
+      "last_checked": "2026-12-11T14:54:11Z"
     },
     {
       "asin": "B0BCZ64NTS",
@@ -1177,7 +1177,7 @@
       "reference_price": 343.32,
       "discount": 71.5,
       "first_seen": "2026-12-06T22:51:22Z",
-      "last_checked": "2026-12-11T11:13:09Z"
+      "last_checked": "2026-12-11T14:54:17Z"
     },
     {
       "asin": "B0G4JX51DZ",
@@ -1209,7 +1209,7 @@
       "reference_price": 265.0,
       "discount": 71.5,
       "first_seen": "2026-12-06T22:51:09Z",
-      "last_checked": "2026-12-11T11:13:05Z"
+      "last_checked": "2026-12-11T14:54:13Z"
     },
     {
       "asin": "B0BPNY8W7C",
@@ -1324,6 +1324,38 @@
       "last_checked": "2026-12-11T13:00:44Z"
     },
     {
+      "asin": "B091BVRB8H",
+      "title": "Other Transparent Cartoon Kitchen Stove Oil Proof Stickers High Temperature Wall Stickers",
+      "image": "https://m.media-amazon.com/images/I/61VZI+WfSWL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091BVRB8H?aod=1",
+      "price": 324.58,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 1098.0,
+      "list_price": null,
+      "reference_price": 1098.0,
+      "discount": 70.4,
+      "first_seen": "2026-12-11T14:52:58Z",
+      "last_checked": "2026-12-11T14:52:58Z"
+    },
+    {
+      "asin": "B0D9GY5MP8",
+      "title": "Xo Style Comfortable Ballerina",
+      "image": "https://m.media-amazon.com/images/I/51uj6E0ce-L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0D9GY5MP8?aod=1",
+      "price": 307.86,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 1039.2,
+      "list_price": null,
+      "reference_price": 1039.2,
+      "discount": 70.4,
+      "first_seen": "2026-12-11T14:53:01Z",
+      "last_checked": "2026-12-11T14:53:01Z"
+    },
+    {
       "asin": "B08YNPT7TM",
       "title": "Extreme for Flatten Muscles of Arms and Abdomen, 18000-067",
       "image": "https://m.media-amazon.com/images/I/51kXikMIGbL._AC_UL320_.jpg",
@@ -1337,7 +1369,7 @@
       "reference_price": 300.0,
       "discount": 70.3,
       "first_seen": "2026-12-08T20:59:10Z",
-      "last_checked": "2026-12-11T05:17:57Z"
+      "last_checked": "2026-12-11T14:53:14Z"
     },
     {
       "asin": "B0CX73SFD7",
