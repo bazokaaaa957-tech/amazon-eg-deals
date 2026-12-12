@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T06:31:56Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-12T01:38:08Z",
+    "updated_at": "2026-12-12T08:23:42Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-12T08:23:42Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
+      "pages": 20,
+      "products": 870,
+      "candidates": 7,
+      "verified": 7,
+      "new_deals": 1,
       "expired": 0,
       "alerts": 0
     },
     "sweep": {
-      "band": 7,
+      "band": 10,
       "bands": 15,
       "completed": 30,
       "last_completed_at": "2026-12-11T20:49:04Z"
@@ -140,6 +140,22 @@
       "last_checked": "2026-12-12T01:35:47Z"
     },
     {
+      "asin": "B00BXZT6UG",
+      "title": "Bama Rondine Adjustable Balcony Box With Water Reservoir 60 Cm 30218 Red Brown, Made In Italy",
+      "image": "https://m.media-amazon.com/images/I/31kl2hQyqaL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B00BXZT6UG?aod=1",
+      "price": 157.33,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 1360.34,
+      "list_price": null,
+      "reference_price": 1360.34,
+      "discount": 88.4,
+      "first_seen": "2026-12-12T08:22:08Z",
+      "last_checked": "2026-12-12T08:22:08Z"
+    },
+    {
       "asin": "0241583160",
       "title": "Diary of a Wimpy Kid: Hot Mess (Book 19)",
       "image": "https://m.media-amazon.com/images/I/8123aKCLCLL._AC_UL320_.jpg",
@@ -153,7 +169,7 @@
       "reference_price": 1382.0,
       "discount": 86.5,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-12T01:37:33Z"
+      "last_checked": "2026-12-12T08:22:12Z"
     },
     {
       "asin": "B0FJ2KFK88",
@@ -297,7 +313,7 @@
       "reference_price": 1435.0,
       "discount": 82.2,
       "first_seen": "2026-11-18T15:30:38Z",
-      "last_checked": "2026-12-11T22:13:30Z"
+      "last_checked": "2026-12-12T08:22:14Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -361,7 +377,7 @@
       "reference_price": 228.0,
       "discount": 81.0,
       "first_seen": "2026-11-20T04:36:04Z",
-      "last_checked": "2026-12-11T22:11:35Z"
+      "last_checked": "2026-12-12T08:22:29Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -377,7 +393,7 @@
       "reference_price": 252.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-12-11T22:11:38Z"
+      "last_checked": "2026-12-12T08:22:32Z"
     },
     {
       "asin": "B09D7ZMSBT",
@@ -393,7 +409,7 @@
       "reference_price": 350.0,
       "discount": 80.9,
       "first_seen": "2026-12-11T22:11:41Z",
-      "last_checked": "2026-12-11T22:11:41Z"
+      "last_checked": "2026-12-12T08:22:35Z"
     },
     {
       "asin": "B0001AU7SO",
@@ -441,7 +457,7 @@
       "reference_price": 168.75,
       "discount": 80.5,
       "first_seen": "2026-12-02T01:16:10Z",
-      "last_checked": "2026-12-11T22:11:44Z"
+      "last_checked": "2026-12-12T08:22:38Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -473,7 +489,7 @@
       "reference_price": 189.0,
       "discount": 80.2,
       "first_seen": "2026-11-17T00:27:20Z",
-      "last_checked": "2026-12-11T22:11:46Z"
+      "last_checked": "2026-12-12T08:22:40Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -505,7 +521,7 @@
       "reference_price": 263.0,
       "discount": 79.2,
       "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-12-11T22:11:49Z"
+      "last_checked": "2026-12-12T08:22:43Z"
     },
     {
       "asin": "B09FZYP7DV",
@@ -537,7 +553,7 @@
       "reference_price": 250.0,
       "discount": 79.1,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-11T22:11:53Z"
+      "last_checked": "2026-12-12T08:22:46Z"
     },
     {
       "asin": "B09JL9VX3V",
@@ -553,7 +569,7 @@
       "reference_price": 255.52,
       "discount": 78.9,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-11T22:11:56Z"
+      "last_checked": "2026-12-12T08:22:49Z"
     },
     {
       "asin": "B0CZ46HB5W",
@@ -569,7 +585,7 @@
       "reference_price": 413.0,
       "discount": 78.9,
       "first_seen": "2026-12-11T22:11:59Z",
-      "last_checked": "2026-12-11T22:11:59Z"
+      "last_checked": "2026-12-12T08:22:51Z"
     },
     {
       "asin": "B0DY78GYSK",
@@ -585,7 +601,7 @@
       "reference_price": 224.13,
       "discount": 78.8,
       "first_seen": "2026-12-11T22:12:02Z",
-      "last_checked": "2026-12-11T22:12:02Z"
+      "last_checked": "2026-12-12T08:22:55Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -601,7 +617,7 @@
       "reference_price": 93.0,
       "discount": 78.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-11T22:12:04Z"
+      "last_checked": "2026-12-12T08:22:58Z"
     },
     {
       "asin": "B0CP87RW7M",
@@ -665,7 +681,7 @@
       "reference_price": 99.0,
       "discount": 77.9,
       "first_seen": "2026-12-06T22:50:49Z",
-      "last_checked": "2026-12-11T22:12:07Z"
+      "last_checked": "2026-12-12T08:23:00Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -682,6 +698,22 @@
       "discount": 77.8,
       "first_seen": "2026-12-01T10:16:13Z",
       "last_checked": "2026-12-12T01:35:59Z"
+    },
+    {
+      "asin": "B0DJFVKRGC",
+      "title": "V VOLT Stainless Steel Metal Band Compatible with Huawei Band 8 Strap Metal Mesh Magnetic Closure",
+      "image": "https://m.media-amazon.com/images/I/81wHQRl7iOL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJFVKRGC?aod=1",
+      "price": 37.77,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 169.98,
+      "list_price": null,
+      "reference_price": 169.98,
+      "discount": 77.8,
+      "first_seen": "2026-11-27T04:07:31Z",
+      "last_checked": "2026-12-12T08:23:21Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -745,7 +777,7 @@
       "reference_price": 60.25,
       "discount": 77.4,
       "first_seen": "2026-12-11T22:12:11Z",
-      "last_checked": "2026-12-11T22:12:11Z"
+      "last_checked": "2026-12-12T08:23:02Z"
     },
     {
       "asin": "B0CM4XDW4Q",
@@ -761,7 +793,7 @@
       "reference_price": 170.65,
       "discount": 76.6,
       "first_seen": "2026-11-17T00:27:10Z",
-      "last_checked": "2026-12-11T22:12:16Z"
+      "last_checked": "2026-12-12T08:23:08Z"
     },
     {
       "asin": "B0FWS4P8TK",
@@ -777,7 +809,7 @@
       "reference_price": 254.86,
       "discount": 76.6,
       "first_seen": "2026-11-20T04:37:12Z",
-      "last_checked": "2026-12-11T22:12:18Z"
+      "last_checked": "2026-12-12T08:23:12Z"
     },
     {
       "asin": "B091CM9VJK",
@@ -809,7 +841,7 @@
       "reference_price": 54.12,
       "discount": 76.5,
       "first_seen": "2026-12-11T05:16:40Z",
-      "last_checked": "2026-12-11T22:12:21Z"
+      "last_checked": "2026-12-12T08:23:15Z"
     },
     {
       "asin": "B0G3LRR2KX",
@@ -841,7 +873,7 @@
       "reference_price": 187.31,
       "discount": 76.0,
       "first_seen": "2026-11-20T04:36:58Z",
-      "last_checked": "2026-12-11T22:12:23Z"
+      "last_checked": "2026-12-12T08:23:18Z"
     },
     {
       "asin": "B0D4BWDG51",
@@ -857,23 +889,7 @@
       "reference_price": 779.0,
       "discount": 75.9,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-12T01:37:25Z"
-    },
-    {
-      "asin": "B0DJFVKRGC",
-      "title": "V VOLT Stainless Steel Metal Band Compatible with Huawei Band 8 Strap Metal Mesh Magnetic Closure",
-      "image": "https://m.media-amazon.com/images/I/81wHQRl7iOL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DJFVKRGC?aod=1",
-      "price": 41.09,
-      "condition": "Open Box - Very Good",
-      "condition_ar": "علبة مفتوحة - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 169.57,
-      "list_price": null,
-      "reference_price": 169.57,
-      "discount": 75.8,
-      "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-11T22:12:27Z"
+      "last_checked": "2026-12-12T08:22:17Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -889,7 +905,7 @@
       "reference_price": 1029.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-12-11T22:12:57Z"
+      "last_checked": "2026-12-12T08:22:20Z"
     },
     {
       "asin": "B0DYDTK1FY",
@@ -921,7 +937,7 @@
       "reference_price": 41.0,
       "discount": 75.7,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-11T22:12:30Z"
+      "last_checked": "2026-12-12T08:23:25Z"
     },
     {
       "asin": "B0DJK1SLCR",
@@ -953,7 +969,7 @@
       "reference_price": 150.0,
       "discount": 75.4,
       "first_seen": "2026-11-17T00:27:15Z",
-      "last_checked": "2026-12-11T22:12:34Z"
+      "last_checked": "2026-12-12T08:23:28Z"
     },
     {
       "asin": "B0F8C3KKCM",
@@ -969,7 +985,7 @@
       "reference_price": 230.0,
       "discount": 74.9,
       "first_seen": "2026-12-06T10:32:30Z",
-      "last_checked": "2026-12-11T22:12:13Z"
+      "last_checked": "2026-12-12T08:23:05Z"
     },
     {
       "asin": "B0FGV8DR2Q",
@@ -1001,7 +1017,7 @@
       "reference_price": 685.0,
       "discount": 74.5,
       "first_seen": "2026-12-02T17:56:46Z",
-      "last_checked": "2026-12-11T22:13:00Z"
+      "last_checked": "2026-12-12T08:22:23Z"
     },
     {
       "asin": "B0CLYR41RL",
@@ -1017,7 +1033,7 @@
       "reference_price": 179.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T05:16:55Z",
-      "last_checked": "2026-12-11T22:12:37Z"
+      "last_checked": "2026-12-12T08:23:32Z"
     },
     {
       "asin": "B0CRBCH4MB",
@@ -1081,7 +1097,7 @@
       "reference_price": 193.08,
       "discount": 73.7,
       "first_seen": "2026-12-11T11:12:54Z",
-      "last_checked": "2026-12-11T22:12:40Z"
+      "last_checked": "2026-12-12T08:23:35Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1097,7 +1113,7 @@
       "reference_price": 911.46,
       "discount": 73.6,
       "first_seen": "2026-11-27T16:03:20Z",
-      "last_checked": "2026-12-11T22:13:07Z"
+      "last_checked": "2026-12-12T08:22:26Z"
     },
     {
       "asin": "B0DN7SR4C9",
@@ -1129,7 +1145,7 @@
       "reference_price": 149.9,
       "discount": 73.3,
       "first_seen": "2026-11-23T13:21:15Z",
-      "last_checked": "2026-12-11T22:12:42Z"
+      "last_checked": "2026-12-12T08:23:39Z"
     },
     {
       "asin": "B0DJFSR4CT",
@@ -1145,7 +1161,7 @@
       "reference_price": 161.74,
       "discount": 72.5,
       "first_seen": "2026-12-06T22:51:03Z",
-      "last_checked": "2026-12-11T22:12:46Z"
+      "last_checked": "2026-12-12T08:23:42Z"
     },
     {
       "asin": "B0B7GBJ2CZ",
