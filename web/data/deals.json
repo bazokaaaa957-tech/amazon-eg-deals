@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T12:14:10Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-12T08:23:42Z",
+    "updated_at": "2026-12-12T13:58:25Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-12T13:58:25Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
+      "pages": 20,
+      "products": 863,
+      "candidates": 3,
+      "verified": 3,
       "new_deals": 0,
-      "expired": 0,
+      "expired": 1,
       "alerts": 0
     },
     "sweep": {
-      "band": 10,
+      "band": 13,
       "bands": 15,
       "completed": 30,
       "last_completed_at": "2026-12-11T20:49:04Z"
@@ -41,7 +41,7 @@
       "reference_price": 1490.0,
       "discount": 92.3,
       "first_seen": "2026-12-02T15:50:16Z",
-      "last_checked": "2026-12-12T01:35:43Z"
+      "last_checked": "2026-12-12T13:57:42Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -121,7 +121,7 @@
       "reference_price": 534.0,
       "discount": 89.4,
       "first_seen": "2026-11-21T22:43:32Z",
-      "last_checked": "2026-12-11T22:13:54Z"
+      "last_checked": "2026-12-12T13:57:39Z"
     },
     {
       "asin": "B0CLBKPD3D",
@@ -137,7 +137,7 @@
       "reference_price": 684.0,
       "discount": 88.4,
       "first_seen": "2026-12-11T11:12:25Z",
-      "last_checked": "2026-12-12T01:35:47Z"
+      "last_checked": "2026-12-12T13:57:45Z"
     },
     {
       "asin": "B00BXZT6UG",
@@ -266,22 +266,6 @@
       "discount": 82.8,
       "first_seen": "2026-11-20T04:36:21Z",
       "last_checked": "2026-12-12T01:38:00Z"
-    },
-    {
-      "asin": "B0BVRC2NW4",
-      "title": "Orange Juice Squeezer â€“ USB Rechargeable Electric Citrus Juicer, Wireless Portable Orange Juice Machine, Premium Electric Juicer for Lemon Tomato Grape Watermelon",
-      "image": "https://m.media-amazon.com/images/I/71sVukzMWEL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BVRC2NW4?aod=1",
-      "price": 170.41,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 979.36,
-      "list_price": null,
-      "reference_price": 979.36,
-      "discount": 82.6,
-      "first_seen": "2026-12-08T14:23:23Z",
-      "last_checked": "2026-12-11T22:13:47Z"
     },
     {
       "asin": "B09232FTX8",
@@ -425,7 +409,7 @@
       "reference_price": 1800.0,
       "discount": 80.8,
       "first_seen": "2026-11-17T20:07:34Z",
-      "last_checked": "2026-12-11T22:13:44Z"
+      "last_checked": "2026-12-12T13:57:05Z"
     },
     {
       "asin": "B09DKG7M9J",
@@ -441,7 +425,7 @@
       "reference_price": 680.0,
       "discount": 80.7,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-12T01:35:50Z"
+      "last_checked": "2026-12-12T13:57:48Z"
     },
     {
       "asin": "B0DJFT654B",
@@ -496,16 +480,32 @@
       "title": "M-Store Super J Hula Hoop Fitting",
       "image": "https://m.media-amazon.com/images/I/41P4NtMln-L._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B0G262S77Z?aod=1",
-      "price": 104.62,
+      "price": 101.48,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
       "new_price": 506.76,
       "list_price": null,
       "reference_price": 506.76,
-      "discount": 79.4,
+      "discount": 80.0,
       "first_seen": "2026-11-17T05:34:44Z",
-      "last_checked": "2026-12-12T01:35:53Z"
+      "last_checked": "2026-12-12T13:57:51Z"
+    },
+    {
+      "asin": "B0BVRC2NW4",
+      "title": "Orange Juice Squeezer â€“ USB Rechargeable Electric Citrus Juicer, Wireless Portable Orange Juice Machine, Premium Electric Juicer for Lemon Tomato Grape Watermelon",
+      "image": "https://m.media-amazon.com/images/I/71sVukzMWEL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0BVRC2NW4?aod=1",
+      "price": 170.41,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 832.46,
+      "list_price": null,
+      "reference_price": 832.46,
+      "discount": 79.5,
+      "first_seen": "2026-12-08T14:23:23Z",
+      "last_checked": "2026-12-12T13:57:34Z"
     },
     {
       "asin": "B0DFH6VTXM",
@@ -633,7 +633,7 @@
       "reference_price": 1436.24,
       "discount": 78.3,
       "first_seen": "2026-11-18T05:41:19Z",
-      "last_checked": "2026-12-11T22:13:33Z"
+      "last_checked": "2026-12-12T13:57:28Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -665,7 +665,7 @@
       "reference_price": 524.95,
       "discount": 78.0,
       "first_seen": "2026-11-21T22:43:57Z",
-      "last_checked": "2026-12-12T01:35:56Z"
+      "last_checked": "2026-12-12T13:57:54Z"
     },
     {
       "asin": "B0F1LTLWDK",
@@ -697,7 +697,7 @@
       "reference_price": 497.4,
       "discount": 77.8,
       "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-12T01:35:59Z"
+      "last_checked": "2026-12-12T13:57:58Z"
     },
     {
       "asin": "B0DJFVKRGC",
@@ -729,7 +729,7 @@
       "reference_price": 599.0,
       "discount": 77.6,
       "first_seen": "2026-11-17T14:24:56Z",
-      "last_checked": "2026-12-12T01:36:03Z"
+      "last_checked": "2026-12-12T13:58:02Z"
     },
     {
       "asin": "B0FY6XC69T",
@@ -761,7 +761,7 @@
       "reference_price": 2528.0,
       "discount": 77.4,
       "first_seen": "2026-11-29T04:40:25Z",
-      "last_checked": "2026-12-12T01:37:01Z"
+      "last_checked": "2026-12-12T13:57:07Z"
     },
     {
       "asin": "B0BCRTC5CR",
@@ -857,7 +857,7 @@
       "reference_price": 359.37,
       "discount": 76.1,
       "first_seen": "2026-12-11T11:12:46Z",
-      "last_checked": "2026-12-12T01:36:06Z"
+      "last_checked": "2026-12-12T13:58:04Z"
     },
     {
       "asin": "B0D5MHJND8",
@@ -953,7 +953,7 @@
       "reference_price": 202.5,
       "discount": 75.6,
       "first_seen": "2026-11-17T00:26:47Z",
-      "last_checked": "2026-12-11T22:13:12Z"
+      "last_checked": "2026-12-12T13:57:18Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -1001,7 +1001,7 @@
       "reference_price": 324.0,
       "discount": 74.6,
       "first_seen": "2026-12-11T11:12:49Z",
-      "last_checked": "2026-12-12T01:36:08Z"
+      "last_checked": "2026-12-12T13:58:06Z"
     },
     {
       "asin": "B0DJ9LM64G",
@@ -1049,7 +1049,7 @@
       "reference_price": 570.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T12:59:30Z",
-      "last_checked": "2026-12-12T01:36:13Z"
+      "last_checked": "2026-12-12T13:58:12Z"
     },
     {
       "asin": "B0C8TQXV4W",
@@ -1065,7 +1065,7 @@
       "reference_price": 468.0,
       "discount": 74.4,
       "first_seen": "2026-12-07T13:23:39Z",
-      "last_checked": "2026-12-12T01:36:10Z"
+      "last_checked": "2026-12-12T13:58:09Z"
     },
     {
       "asin": "B091JFWFGN",
@@ -1081,7 +1081,7 @@
       "reference_price": 385.99,
       "discount": 74.3,
       "first_seen": "2026-12-01T10:16:08Z",
-      "last_checked": "2026-12-12T01:36:15Z"
+      "last_checked": "2026-12-12T13:58:15Z"
     },
     {
       "asin": "B091KSFYK3",
@@ -1177,7 +1177,7 @@
       "reference_price": 275.78,
       "discount": 72.2,
       "first_seen": "2026-12-11T11:13:00Z",
-      "last_checked": "2026-12-12T01:36:18Z"
+      "last_checked": "2026-12-12T13:58:19Z"
     },
     {
       "asin": "B0CVH9S847",
@@ -1188,12 +1188,12 @@
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 145.22,
+      "new_price": 146.57,
       "list_price": 176.02,
       "reference_price": 176.02,
       "discount": 72.1,
       "first_seen": "2026-12-01T07:25:06Z",
-      "last_checked": "2026-12-11T22:12:48Z"
+      "last_checked": "2026-12-12T13:57:13Z"
     },
     {
       "asin": "B0GGCGRJ1Y",
@@ -1209,7 +1209,7 @@
       "reference_price": 187.5,
       "discount": 72.0,
       "first_seen": "2026-12-01T07:25:19Z",
-      "last_checked": "2026-12-11T22:12:51Z"
+      "last_checked": "2026-12-12T13:57:16Z"
     },
     {
       "asin": "B0BCZ64NTS",
@@ -1225,7 +1225,7 @@
       "reference_price": 99.0,
       "discount": 71.8,
       "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-12T01:36:21Z"
+      "last_checked": "2026-12-12T13:58:22Z"
     },
     {
       "asin": "B0FD7WV6KF",
@@ -1241,7 +1241,7 @@
       "reference_price": 132.2,
       "discount": 71.6,
       "first_seen": "2026-12-04T01:43:24Z",
-      "last_checked": "2026-12-11T22:13:17Z"
+      "last_checked": "2026-12-12T13:57:21Z"
     },
     {
       "asin": "B0DV3WMVCW",
@@ -1273,7 +1273,7 @@
       "reference_price": 95.62,
       "discount": 71.5,
       "first_seen": "2026-12-07T12:02:09Z",
-      "last_checked": "2026-12-12T01:36:23Z"
+      "last_checked": "2026-12-12T13:58:25Z"
     },
     {
       "asin": "B0BXXL4D3F",
@@ -1401,7 +1401,7 @@
       "reference_price": 1098.0,
       "discount": 70.4,
       "first_seen": "2026-12-11T14:52:58Z",
-      "last_checked": "2026-12-11T22:13:36Z"
+      "last_checked": "2026-12-12T13:57:31Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1417,7 +1417,7 @@
       "reference_price": 1039.2,
       "discount": 70.4,
       "first_seen": "2026-12-11T14:53:01Z",
-      "last_checked": "2026-12-11T22:13:39Z"
+      "last_checked": "2026-12-12T13:57:10Z"
     },
     {
       "asin": "B08YNPT7TM",
@@ -1433,23 +1433,7 @@
       "reference_price": 300.0,
       "discount": 70.3,
       "first_seen": "2026-12-08T20:59:10Z",
-      "last_checked": "2026-12-11T22:13:49Z"
-    },
-    {
-      "asin": "B0CX73SFD7",
-      "title": "PROQSHOP 5 Pcs Set Silicone Hand Grip Adjustable 10-60KG Finger Grip Ring Forearm Trainer Carpal Expander Muscle Expander Gym Fitness (Blue)",
-      "image": "https://m.media-amazon.com/images/I/71ok1lFRk4L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CX73SFD7?aod=1",
-      "price": 74.03,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 249.0,
-      "list_price": null,
-      "reference_price": 249.0,
-      "discount": 70.3,
-      "first_seen": "2026-12-11T05:17:16Z",
-      "last_checked": "2026-12-11T22:13:27Z"
+      "last_checked": "2026-12-12T13:57:36Z"
     },
     {
       "asin": "B09LVLQHGY",
