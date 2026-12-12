@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T17:36:27Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-12T13:58:25Z",
+    "updated_at": "2026-12-12T18:32:44Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-12T18:32:44Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,19 +11,19 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
-      "expired": 0,
+      "pages": 20,
+      "products": 890,
+      "candidates": 19,
+      "verified": 19,
+      "new_deals": 1,
+      "expired": 5,
       "alerts": 0
     },
     "sweep": {
-      "band": 13,
+      "band": 2,
       "bands": 15,
-      "completed": 30,
-      "last_completed_at": "2026-12-11T20:49:04Z"
+      "completed": 31,
+      "last_completed_at": "2026-12-12T18:30:09Z"
     }
   },
   "deals": [
@@ -57,7 +57,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-12T01:37:35Z"
+      "last_checked": "2026-12-12T18:30:37Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -73,7 +73,7 @@
       "reference_price": 713.0,
       "discount": 90.5,
       "first_seen": "2026-11-17T04:34:03Z",
-      "last_checked": "2026-12-12T01:37:28Z"
+      "last_checked": "2026-12-12T18:32:20Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -89,14 +89,14 @@
       "reference_price": 649.0,
       "discount": 90.3,
       "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-12T01:37:38Z"
+      "last_checked": "2026-12-12T18:32:22Z"
     },
     {
       "asin": "B07WRBDXZ8",
       "title": "Misxi 2 Pack Hard PC Case with Tempered Glass Screen Protector Compatible with Apple Watch Series 6 SE Series 5 Series 4 44mm, Black",
       "image": "https://m.media-amazon.com/images/I/61wDa7Ea5TL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B07WRBDXZ8?aod=1",
-      "price": 53.81,
+      "price": 53.89,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
@@ -105,7 +105,7 @@
       "reference_price": 538.0,
       "discount": 90.0,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-12T01:37:41Z"
+      "last_checked": "2026-12-12T18:32:25Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -153,23 +153,23 @@
       "reference_price": 1360.34,
       "discount": 88.4,
       "first_seen": "2026-12-12T08:22:08Z",
-      "last_checked": "2026-12-12T08:22:08Z"
+      "last_checked": "2026-12-12T18:32:41Z"
     },
     {
       "asin": "0241583160",
       "title": "Diary of a Wimpy Kid: Hot Mess (Book 19)",
       "image": "https://m.media-amazon.com/images/I/8123aKCLCLL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/0241583160?aod=1",
-      "price": 186.61,
+      "price": 171.12,
       "condition": "Used - Like New",
       "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
       "new_price": 750.0,
       "list_price": 1382.0,
       "reference_price": 1382.0,
-      "discount": 86.5,
+      "discount": 87.6,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-12T08:22:12Z"
+      "last_checked": "2026-12-12T18:32:44Z"
     },
     {
       "asin": "B0FJ2KFK88",
@@ -185,7 +185,7 @@
       "reference_price": 120.04,
       "discount": 85.1,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-12T01:37:48Z"
+      "last_checked": "2026-12-12T18:30:40Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -201,23 +201,7 @@
       "reference_price": 259.0,
       "discount": 84.8,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-12T01:37:50Z"
-    },
-    {
-      "asin": "B0DBSR9Z6J",
-      "title": "Dream Catcher Mirror Hanging - Multi Color",
-      "image": "https://m.media-amazon.com/images/I/413QyF6bFwL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DBSR9Z6J?aod=1",
-      "price": 29.56,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 195.0,
-      "list_price": null,
-      "reference_price": 195.0,
-      "discount": 84.8,
-      "first_seen": "2026-11-17T04:35:26Z",
-      "last_checked": "2026-12-12T01:37:54Z"
+      "last_checked": "2026-12-12T18:32:27Z"
     },
     {
       "asin": "B08Y96XHX8",
@@ -233,11 +217,11 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-12T01:37:30Z"
+      "last_checked": "2026-12-12T18:30:48Z"
     },
     {
       "asin": "B0DWTDP1RH",
-      "title": "Generic Type-C to USB Converter,3.0 Male Adapter (A) to 3.1 Female Adapter (C) - Mulit color (1)",
+      "title": "Type-C to USB Converter,3.0 Male Adapter (A) to 3.1 Female Adapter (C) - Mulit color (1)",
       "image": "https://m.media-amazon.com/images/I/51rNhEBUuwL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B0DWTDP1RH?aod=1",
       "price": 34.07,
@@ -249,7 +233,7 @@
       "reference_price": 201.0,
       "discount": 83.0,
       "first_seen": "2026-12-11T22:11:23Z",
-      "last_checked": "2026-12-12T01:37:57Z"
+      "last_checked": "2026-12-12T18:30:50Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -265,7 +249,7 @@
       "reference_price": 235.01,
       "discount": 82.8,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-12T01:38:00Z"
+      "last_checked": "2026-12-12T18:32:32Z"
     },
     {
       "asin": "B09232FTX8",
@@ -281,7 +265,7 @@
       "reference_price": 117.56,
       "discount": 82.3,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-12T01:38:03Z"
+      "last_checked": "2026-12-12T18:30:54Z"
     },
     {
       "asin": "B0D56NMF1M",
@@ -313,7 +297,7 @@
       "reference_price": 372.0,
       "discount": 81.8,
       "first_seen": "2026-11-19T05:39:54Z",
-      "last_checked": "2026-12-12T01:37:18Z"
+      "last_checked": "2026-12-12T18:32:14Z"
     },
     {
       "asin": "B0B5HBY451",
@@ -329,39 +313,7 @@
       "reference_price": 237.0,
       "discount": 81.7,
       "first_seen": "2026-11-30T01:16:21Z",
-      "last_checked": "2026-12-12T01:38:05Z"
-    },
-    {
-      "asin": "B0B4WKS1YM",
-      "title": "فوطه مطبخ قطن 5 قطعه من الياسين 30 * 30 سم - متعدد الالوان",
-      "image": "https://m.media-amazon.com/images/I/61LJk452P6L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0B4WKS1YM?aod=1",
-      "price": 43.63,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 230.49,
-      "list_price": null,
-      "reference_price": 230.49,
-      "discount": 81.1,
-      "first_seen": "2026-12-08T09:11:00Z",
-      "last_checked": "2026-12-12T01:38:08Z"
-    },
-    {
-      "asin": "B0CZJ3T8FN",
-      "title": "Banana Protection Storage Box, Safe Plastic with Air Holes, Cute Durable Holder - 3 Pcs Random Colors",
-      "image": "https://m.media-amazon.com/images/I/51BruYF-SxL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CZJ3T8FN?aod=1",
-      "price": 43.26,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 228.0,
-      "list_price": null,
-      "reference_price": 228.0,
-      "discount": 81.0,
-      "first_seen": "2026-11-20T04:36:04Z",
-      "last_checked": "2026-12-12T08:22:29Z"
+      "last_checked": "2026-12-12T18:32:35Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -394,6 +346,22 @@
       "discount": 80.9,
       "first_seen": "2026-12-11T22:11:41Z",
       "last_checked": "2026-12-12T08:22:35Z"
+    },
+    {
+      "asin": "B0CZJ3T8FN",
+      "title": "Banana Protection Storage Box, Safe Plastic with Air Holes, Cute Durable Holder - 3 Pcs Random Colors",
+      "image": "https://m.media-amazon.com/images/I/51BruYF-SxL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CZJ3T8FN?aod=1",
+      "price": 43.26,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 150.68,
+      "list_price": 225.0,
+      "reference_price": 225.0,
+      "discount": 80.8,
+      "first_seen": "2026-11-20T04:36:04Z",
+      "last_checked": "2026-12-12T18:30:56Z"
     },
     {
       "asin": "B0001AU7SO",
@@ -457,7 +425,7 @@
       "reference_price": 286.2,
       "discount": 80.3,
       "first_seen": "2026-11-25T19:59:42Z",
-      "last_checked": "2026-12-12T01:37:07Z"
+      "last_checked": "2026-12-12T18:32:02Z"
     },
     {
       "asin": "B0D11N23QH",
@@ -537,7 +505,7 @@
       "reference_price": 295.89,
       "discount": 79.2,
       "first_seen": "2026-12-02T15:50:44Z",
-      "last_checked": "2026-12-12T01:37:10Z"
+      "last_checked": "2026-12-12T18:32:04Z"
     },
     {
       "asin": "B0DJFVH12D",
@@ -601,7 +569,7 @@
       "reference_price": 224.13,
       "discount": 78.8,
       "first_seen": "2026-12-11T22:12:02Z",
-      "last_checked": "2026-12-12T08:22:55Z"
+      "last_checked": "2026-12-12T18:30:59Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -617,7 +585,7 @@
       "reference_price": 93.0,
       "discount": 78.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-12T08:22:58Z"
+      "last_checked": "2026-12-12T18:31:02Z"
     },
     {
       "asin": "B0CP87RW7M",
@@ -649,7 +617,7 @@
       "reference_price": 331.2,
       "discount": 78.1,
       "first_seen": "2026-11-17T04:35:14Z",
-      "last_checked": "2026-12-12T01:37:16Z"
+      "last_checked": "2026-12-12T18:32:11Z"
     },
     {
       "asin": "B0CFY3WH8B",
@@ -681,7 +649,7 @@
       "reference_price": 99.0,
       "discount": 77.9,
       "first_seen": "2026-12-06T22:50:49Z",
-      "last_checked": "2026-12-12T08:23:00Z"
+      "last_checked": "2026-12-12T18:31:04Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -745,7 +713,7 @@
       "reference_price": 444.48,
       "discount": 77.5,
       "first_seen": "2026-12-05T03:06:11Z",
-      "last_checked": "2026-12-12T01:36:58Z"
+      "last_checked": "2026-12-12T18:31:58Z"
     },
     {
       "asin": "B0BXF9Y8XR",
@@ -793,7 +761,7 @@
       "reference_price": 170.65,
       "discount": 76.6,
       "first_seen": "2026-11-17T00:27:10Z",
-      "last_checked": "2026-12-12T08:23:08Z"
+      "last_checked": "2026-12-12T18:31:08Z"
     },
     {
       "asin": "B0FWS4P8TK",
@@ -825,7 +793,7 @@
       "reference_price": 2591.0,
       "discount": 76.5,
       "first_seen": "2026-11-17T20:07:38Z",
-      "last_checked": "2026-12-12T01:37:04Z"
+      "last_checked": "2026-12-12T18:31:11Z"
     },
     {
       "asin": "B08WT29297",
@@ -921,7 +889,7 @@
       "reference_price": 432.15,
       "discount": 75.8,
       "first_seen": "2026-11-20T05:39:27Z",
-      "last_checked": "2026-12-12T01:37:22Z"
+      "last_checked": "2026-12-12T18:32:17Z"
     },
     {
       "asin": "B0DPKXFS4S",
@@ -937,7 +905,7 @@
       "reference_price": 41.0,
       "discount": 75.7,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-12T08:23:25Z"
+      "last_checked": "2026-12-12T18:31:13Z"
     },
     {
       "asin": "B0DJK1SLCR",
@@ -1033,7 +1001,7 @@
       "reference_price": 179.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T05:16:55Z",
-      "last_checked": "2026-12-12T08:23:32Z"
+      "last_checked": "2026-12-12T18:31:16Z"
     },
     {
       "asin": "B0CRBCH4MB",
@@ -1129,7 +1097,7 @@
       "reference_price": 221.83,
       "discount": 73.5,
       "first_seen": "2026-12-05T03:05:18Z",
-      "last_checked": "2026-12-12T01:37:13Z"
+      "last_checked": "2026-12-12T18:32:07Z"
     },
     {
       "asin": "B0922ZNXHD",
@@ -1225,7 +1193,7 @@
       "reference_price": 99.0,
       "discount": 71.8,
       "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-12T13:58:22Z"
+      "last_checked": "2026-12-12T18:31:19Z"
     },
     {
       "asin": "B0FD7WV6KF",
@@ -1257,7 +1225,7 @@
       "reference_price": 343.32,
       "discount": 71.5,
       "first_seen": "2026-12-06T22:51:22Z",
-      "last_checked": "2026-12-12T01:36:28Z"
+      "last_checked": "2026-12-12T18:31:35Z"
     },
     {
       "asin": "B0G4JX51DZ",
@@ -1273,7 +1241,7 @@
       "reference_price": 95.62,
       "discount": 71.5,
       "first_seen": "2026-12-07T12:02:09Z",
-      "last_checked": "2026-12-12T13:58:25Z"
+      "last_checked": "2026-12-12T18:31:21Z"
     },
     {
       "asin": "B0BXXL4D3F",
@@ -1289,39 +1257,7 @@
       "reference_price": 265.0,
       "discount": 71.5,
       "first_seen": "2026-12-06T22:51:09Z",
-      "last_checked": "2026-12-12T01:36:25Z"
-    },
-    {
-      "asin": "B0BPNY8W7C",
-      "title": "Door Stop Wall Protector, Cartoon Silicone Door Crash pad, Used for Wall Protection and Muffler, Door Handle, Refrigerator Door, Cabinet (Pack of 4)",
-      "image": "https://m.media-amazon.com/images/I/615vihGOK6L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BPNY8W7C?aod=1",
-      "price": 53.58,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 130.41,
-      "list_price": 187.0,
-      "reference_price": 187.0,
-      "discount": 71.3,
-      "first_seen": "2026-12-04T01:43:27Z",
-      "last_checked": "2026-12-12T01:36:31Z"
-    },
-    {
-      "asin": "B0BDLXDKBQ",
-      "title": "Yrzper Compatible with Apple Watch Ultra 49mm Hard PC Case Cover Resistant Impact Shockproof Protective All-Around Edge Protective PC Hard Bumper Cover Face for Apple Watch Ultra 49mm (Star Color)",
-      "image": "https://m.media-amazon.com/images/I/71WfJQcwSuL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BDLXDKBQ?aod=1",
-      "price": 70.2,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 245.0,
-      "list_price": null,
-      "reference_price": 245.0,
-      "discount": 71.3,
-      "first_seen": "2026-11-17T05:35:25Z",
-      "last_checked": "2026-12-12T01:36:34Z"
+      "last_checked": "2026-12-12T18:31:32Z"
     },
     {
       "asin": "B0CHTBRBHV",
@@ -1337,7 +1273,7 @@
       "reference_price": 305.41,
       "discount": 71.1,
       "first_seen": "2026-12-04T06:36:53Z",
-      "last_checked": "2026-12-12T01:36:37Z"
+      "last_checked": "2026-12-12T18:31:46Z"
     },
     {
       "asin": "B0DWT2C9GG",
@@ -1353,7 +1289,7 @@
       "reference_price": 324.1,
       "discount": 71.0,
       "first_seen": "2026-12-08T20:58:59Z",
-      "last_checked": "2026-12-12T01:36:40Z"
+      "last_checked": "2026-12-12T18:31:49Z"
     },
     {
       "asin": "B08D98PKY7",
@@ -1369,7 +1305,7 @@
       "reference_price": 220.0,
       "discount": 70.9,
       "first_seen": "2026-12-04T06:36:50Z",
-      "last_checked": "2026-12-12T01:36:43Z"
+      "last_checked": "2026-12-12T18:31:51Z"
     },
     {
       "asin": "B0DJN4BN12",
@@ -1385,7 +1321,7 @@
       "reference_price": 151.88,
       "discount": 70.6,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-12T01:36:46Z"
+      "last_checked": "2026-12-12T18:31:24Z"
     },
     {
       "asin": "B091BVRB8H",
@@ -1449,23 +1385,23 @@
       "reference_price": 68.0,
       "discount": 70.3,
       "first_seen": "2026-12-12T01:36:49Z",
-      "last_checked": "2026-12-12T01:36:49Z"
+      "last_checked": "2026-12-12T18:31:27Z"
     },
     {
-      "asin": "B08NP33XTV",
-      "title": "Generic Acrylic spice jars with spoons for kitchen set of 9 pieces - clear",
-      "image": "https://m.media-amazon.com/images/I/61Vzn-jywEL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B08NP33XTV?aod=1",
-      "price": 79.2,
+      "asin": "B0D817ZFQM",
+      "title": "Make Up Storage, Storage and Drawer Organizer, Multi-layer Drawer Storage Box Stationery Jewelry, Accessories Tool Desktop Organizer Container (Light Grey)",
+      "image": "https://m.media-amazon.com/images/I/51owTyfHXKL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0D817ZFQM?aod=1",
+      "price": 45.59,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 128.0,
-      "list_price": 264.0,
-      "reference_price": 264.0,
-      "discount": 70.0,
-      "first_seen": "2026-12-08T20:59:13Z",
-      "last_checked": "2026-12-12T01:36:55Z"
+      "new_price": 153.03,
+      "list_price": null,
+      "reference_price": 153.03,
+      "discount": 70.2,
+      "first_seen": "2026-12-12T18:31:30Z",
+      "last_checked": "2026-12-12T18:31:30Z"
     }
   ]
 }
