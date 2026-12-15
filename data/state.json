@@ -1,57 +1,11 @@
 {
   "cursor": {
-    "band": 4,
-    "page": 1
+    "band": 6,
+    "page": 7
   },
-  "queue": [
-    {
-      "asin": "B0CHTBRBHV",
-      "title": "Next store Metal Band Compatible with Apple Watch Band 42/44/45/49 Ultra Series SE 6/5/4/3/2/1 Stainless Steel Strap for iWatch",
-      "image": "https://m.media-amazon.com/images/I/81gRGVKlPmL._AC_UL320_.jpg",
-      "main_price": 305.41,
-      "list_price": null,
-      "secondary_price": 88.33,
-      "prelim_discount": 71.1
-    },
-    {
-      "asin": "B0DRN3MX1W",
-      "title": "V VOLT Compatible with Huawei Band 6 Silicone Strap with Cover",
-      "image": "https://m.media-amazon.com/images/I/61LY0D4ybcL._AC_UL320_.jpg",
-      "main_price": 167.0,
-      "list_price": null,
-      "secondary_price": 49.0,
-      "prelim_discount": 70.7
-    },
-    {
-      "asin": "B0D6VQXHFB",
-      "title": "YEEHAW 16 oz. - 100 Pack Clear Plastic Cups With Lids, Disposable Iced Coffee Cups with Flat Lids, Crystal Smoothie Cup for Party, Lemonade Stand, Cold Drinks, Juice, Milkshake",
-      "image": "https://m.media-amazon.com/images/I/81ksImRQFiL._AC_UL320_.jpg",
-      "main_price": 300.0,
-      "list_price": null,
-      "secondary_price": 87.83,
-      "prelim_discount": 70.7
-    },
-    {
-      "asin": "B0DJN4BN12",
-      "title": "Next Store Compatible with Samsung Galaxy Watch 7 40mm Case Hard PC Edge with Tempered Glass Cover Shockproof Anti-Scratch - Men and Women (Clear)",
-      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
-      "main_price": 151.88,
-      "list_price": null,
-      "secondary_price": 44.69,
-      "prelim_discount": 70.6
-    },
-    {
-      "asin": "B08YNPT7TM",
-      "title": "Extreme for Flatten Muscles of Arms and Abdomen, 18000-067",
-      "image": "https://m.media-amazon.com/images/I/51kXikMIGbL._AC_UL320_.jpg",
-      "main_price": 300.0,
-      "list_price": null,
-      "secondary_price": 89.0,
-      "prelim_discount": 70.3
-    }
-  ],
+  "queue": [],
   "notified": {},
   "sweeps_completed": 33,
-  "blocked_streak": 2,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-12-14T04:20:24Z"
 }
