@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-15T20:48:09Z",
-    "status": "blocked",
-    "block_reason": "unexpected search page layout",
-    "last_success_at": "2026-12-15T16:13:40Z",
+    "updated_at": "2026-12-15T22:20:46Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-15T22:20:46Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,19 +11,19 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
-      "expired": 0,
+      "pages": 20,
+      "products": 860,
+      "candidates": 34,
+      "verified": 34,
+      "new_deals": 1,
+      "expired": 2,
       "alerts": 0
     },
     "sweep": {
-      "band": 14,
+      "band": 3,
       "bands": 15,
-      "completed": 33,
-      "last_completed_at": "2026-12-14T04:20:24Z"
+      "completed": 34,
+      "last_completed_at": "2026-12-15T22:17:09Z"
     }
   },
   "deals": [
@@ -57,7 +57,7 @@
       "reference_price": 608.78,
       "discount": 90.7,
       "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-15T06:41:46Z"
+      "last_checked": "2026-12-15T22:20:06Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-15T16:13:03Z"
+      "last_checked": "2026-12-15T22:18:01Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -121,7 +121,7 @@
       "reference_price": 684.0,
       "discount": 88.9,
       "first_seen": "2026-12-11T11:12:25Z",
-      "last_checked": "2026-12-15T06:41:49Z"
+      "last_checked": "2026-12-15T22:20:10Z"
     },
     {
       "asin": "B00BXZT6UG",
@@ -165,11 +165,11 @@
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
       "new_price": 118.94,
-      "list_price": 120.04,
-      "reference_price": 120.04,
-      "discount": 85.4,
+      "list_price": null,
+      "reference_price": 118.94,
+      "discount": 85.3,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-15T16:13:06Z"
+      "last_checked": "2026-12-15T22:18:03Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -185,7 +185,7 @@
       "reference_price": 259.0,
       "discount": 84.8,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-15T06:41:43Z"
+      "last_checked": "2026-12-15T22:18:06Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -217,7 +217,7 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-15T16:13:09Z"
+      "last_checked": "2026-12-15T22:18:12Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -233,7 +233,23 @@
       "reference_price": 235.01,
       "discount": 83.3,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-15T06:41:52Z"
+      "last_checked": "2026-12-15T22:18:14Z"
+    },
+    {
+      "asin": "B091BVQ91K",
+      "title": "Children's cartoon wall stickers solar wall stickers children's room background decorative wall stickers",
+      "image": "https://m.media-amazon.com/images/I/619hMk5mk3L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091BVQ91K?aod=1",
+      "price": 64.38,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 372.0,
+      "list_price": null,
+      "reference_price": 372.0,
+      "discount": 82.7,
+      "first_seen": "2026-11-19T05:39:54Z",
+      "last_checked": "2026-12-15T22:20:16Z"
     },
     {
       "asin": "B09D7ZMSBT",
@@ -249,7 +265,7 @@
       "reference_price": 350.0,
       "discount": 82.6,
       "first_seen": "2026-12-11T22:11:41Z",
-      "last_checked": "2026-12-15T06:41:57Z"
+      "last_checked": "2026-12-15T22:20:13Z"
     },
     {
       "asin": "B0D818XL29",
@@ -265,7 +281,7 @@
       "reference_price": 265.0,
       "discount": 82.6,
       "first_seen": "2026-12-15T00:49:32Z",
-      "last_checked": "2026-12-15T06:41:55Z"
+      "last_checked": "2026-12-15T22:18:17Z"
     },
     {
       "asin": "B09232FTX8",
@@ -281,39 +297,7 @@
       "reference_price": 117.56,
       "discount": 82.3,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-15T16:13:12Z"
-    },
-    {
-      "asin": "B0D56NMF1M",
-      "title": "Vero Moda Women's Linn 2/4 Woven Shirt, M - Marina",
-      "image": "https://m.media-amazon.com/images/I/81WBX5TVcLL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D56NMF1M?aod=1",
-      "price": 255.35,
-      "condition": "Open Box - Like New",
-      "condition_ar": "علبة مفتوحة - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 1435.0,
-      "list_price": null,
-      "reference_price": 1435.0,
-      "discount": 82.2,
-      "first_seen": "2026-11-18T15:30:38Z",
-      "last_checked": "2026-12-15T09:03:21Z"
-    },
-    {
-      "asin": "B091BVQ91K",
-      "title": "Children's cartoon wall stickers solar wall stickers children's room background decorative wall stickers",
-      "image": "https://m.media-amazon.com/images/I/619hMk5mk3L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B091BVQ91K?aod=1",
-      "price": 67.55,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 372.0,
-      "list_price": null,
-      "reference_price": 372.0,
-      "discount": 81.8,
-      "first_seen": "2026-11-19T05:39:54Z",
-      "last_checked": "2026-12-15T06:42:01Z"
+      "last_checked": "2026-12-15T22:18:19Z"
     },
     {
       "asin": "B0D11N23QH",
@@ -329,7 +313,23 @@
       "reference_price": 189.0,
       "discount": 81.7,
       "first_seen": "2026-11-17T00:27:20Z",
-      "last_checked": "2026-12-15T06:42:04Z"
+      "last_checked": "2026-12-15T22:18:22Z"
+    },
+    {
+      "asin": "B0B5HBY451",
+      "title": "Bestway swimming goggles for kids and juniors | anti fog, uv protection and adjustable strap, aqua burst essential, assorted colours",
+      "image": "https://m.media-amazon.com/images/I/71dB270sblL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0B5HBY451?aod=1",
+      "price": 43.43,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 219.0,
+      "list_price": 237.0,
+      "reference_price": 237.0,
+      "discount": 81.7,
+      "first_seen": "2026-11-30T01:16:21Z",
+      "last_checked": "2026-12-15T22:18:25Z"
     },
     {
       "asin": "B0DJFT654B",
@@ -345,7 +345,7 @@
       "reference_price": 168.75,
       "discount": 81.6,
       "first_seen": "2026-12-02T01:16:10Z",
-      "last_checked": "2026-12-15T09:03:55Z"
+      "last_checked": "2026-12-15T22:18:28Z"
     },
     {
       "asin": "B0CZJ3T8FN",
@@ -361,7 +361,23 @@
       "reference_price": 225.0,
       "discount": 81.5,
       "first_seen": "2026-11-20T04:36:04Z",
-      "last_checked": "2026-12-15T16:12:51Z"
+      "last_checked": "2026-12-15T22:18:31Z"
+    },
+    {
+      "asin": "B0BCRTC5CR",
+      "title": "Fresh Toothpick Holder Dispenser, Pop-Up Automatic Toothpick Dispenser, Toothpick Storage Box (Pink)",
+      "image": "https://m.media-amazon.com/images/I/41JP+VUU2UL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0BCRTC5CR?aod=1",
+      "price": 13.21,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 70.9,
+      "list_price": null,
+      "reference_price": 70.9,
+      "discount": 81.4,
+      "first_seen": "2026-12-11T22:12:11Z",
+      "last_checked": "2026-12-15T22:19:57Z"
     },
     {
       "asin": "B0972NJM6W",
@@ -377,23 +393,7 @@
       "reference_price": 460.0,
       "discount": 81.2,
       "first_seen": "2026-12-13T18:28:21Z",
-      "last_checked": "2026-12-15T06:42:10Z"
-    },
-    {
-      "asin": "B0B5HBY451",
-      "title": "Bestway swimming goggles for kids and juniors | anti fog, uv protection and adjustable strap, aqua burst essential, assorted colours",
-      "image": "https://m.media-amazon.com/images/I/71dB270sblL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0B5HBY451?aod=1",
-      "price": 43.43,
-      "condition": "Open Box - Very Good",
-      "condition_ar": "علبة مفتوحة - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 228.0,
-      "list_price": null,
-      "reference_price": 228.0,
-      "discount": 81.0,
-      "first_seen": "2026-11-30T01:16:21Z",
-      "last_checked": "2026-12-15T06:42:07Z"
+      "last_checked": "2026-12-15T22:20:18Z"
     },
     {
       "asin": "B09FZYP7DV",
@@ -409,7 +409,7 @@
       "reference_price": 295.89,
       "discount": 81.0,
       "first_seen": "2026-12-02T15:50:44Z",
-      "last_checked": "2026-12-15T09:03:45Z"
+      "last_checked": "2026-12-15T22:20:46Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -425,7 +425,7 @@
       "reference_price": 252.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-12-15T09:03:49Z"
+      "last_checked": "2026-12-15T22:18:34Z"
     },
     {
       "asin": "B0001AU7SO",
@@ -441,7 +441,7 @@
       "reference_price": 1800.0,
       "discount": 80.8,
       "first_seen": "2026-11-17T20:07:34Z",
-      "last_checked": "2026-12-15T09:03:23Z"
+      "last_checked": "2026-12-15T22:20:24Z"
     },
     {
       "asin": "B09DKG7M9J",
@@ -474,22 +474,6 @@
       "discount": 80.0,
       "first_seen": "2026-11-17T05:34:44Z",
       "last_checked": "2026-12-15T16:13:28Z"
-    },
-    {
-      "asin": "B0BCRTC5CR",
-      "title": "Fresh Toothpick Holder Dispenser, Pop-Up Automatic Toothpick Dispenser, Toothpick Storage Box (Pink)",
-      "image": "https://m.media-amazon.com/images/I/41JP+VUU2UL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BCRTC5CR?aod=1",
-      "price": 13.21,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 65.4,
-      "list_price": null,
-      "reference_price": 65.4,
-      "discount": 79.8,
-      "first_seen": "2026-12-11T22:12:11Z",
-      "last_checked": "2026-12-15T06:41:33Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -569,7 +553,7 @@
       "reference_price": 255.52,
       "discount": 79.1,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-15T06:41:25Z"
+      "last_checked": "2026-12-15T22:19:49Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -601,7 +585,7 @@
       "reference_price": 224.13,
       "discount": 78.8,
       "first_seen": "2026-12-11T22:12:02Z",
-      "last_checked": "2026-12-15T09:04:05Z"
+      "last_checked": "2026-12-15T22:18:36Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -617,7 +601,7 @@
       "reference_price": 93.0,
       "discount": 78.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-15T06:41:00Z"
+      "last_checked": "2026-12-15T22:18:38Z"
     },
     {
       "asin": "B0CP87RW7M",
@@ -649,7 +633,7 @@
       "reference_price": 359.37,
       "discount": 78.2,
       "first_seen": "2026-12-11T11:12:46Z",
-      "last_checked": "2026-12-15T06:41:40Z"
+      "last_checked": "2026-12-15T22:20:03Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -697,7 +681,7 @@
       "reference_price": 169.98,
       "discount": 77.8,
       "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-15T09:04:14Z"
+      "last_checked": "2026-12-15T22:18:41Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -745,7 +729,7 @@
       "reference_price": 41.0,
       "discount": 77.3,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-15T06:41:05Z"
+      "last_checked": "2026-12-15T22:18:44Z"
     },
     {
       "asin": "B0FWS4P8TK",
@@ -777,7 +761,7 @@
       "reference_price": 187.31,
       "discount": 76.9,
       "first_seen": "2026-11-20T04:36:58Z",
-      "last_checked": "2026-12-15T09:04:23Z"
+      "last_checked": "2026-12-15T22:18:47Z"
     },
     {
       "asin": "B091CM9VJK",
@@ -825,7 +809,7 @@
       "reference_price": 779.0,
       "discount": 75.9,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-15T09:03:29Z"
+      "last_checked": "2026-12-15T22:20:27Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -841,7 +825,7 @@
       "reference_price": 1029.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-12-15T09:03:31Z"
+      "last_checked": "2026-12-15T22:20:30Z"
     },
     {
       "asin": "B0DYDTK1FY",
@@ -873,7 +857,7 @@
       "reference_price": 202.5,
       "discount": 75.6,
       "first_seen": "2026-11-17T00:26:47Z",
-      "last_checked": "2026-12-15T09:04:27Z"
+      "last_checked": "2026-12-15T22:18:50Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -889,7 +873,23 @@
       "reference_price": 150.0,
       "discount": 75.4,
       "first_seen": "2026-11-17T00:27:15Z",
-      "last_checked": "2026-12-15T09:04:29Z"
+      "last_checked": "2026-12-15T22:18:53Z"
+    },
+    {
+      "asin": "B0C8TQXV4W",
+      "title": "UGREEN for iPhone 15 Pro Max 6.7 inch With Easy Install Kit",
+      "image": "https://m.media-amazon.com/images/I/710MOUKRYDL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0C8TQXV4W?aod=1",
+      "price": 117.76,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 140.0,
+      "list_price": 468.0,
+      "reference_price": 468.0,
+      "discount": 74.8,
+      "first_seen": "2026-12-07T13:23:39Z",
+      "last_checked": "2026-12-15T22:19:54Z"
     },
     {
       "asin": "B091KSFYK3",
@@ -905,7 +905,7 @@
       "reference_price": 193.08,
       "discount": 74.6,
       "first_seen": "2026-12-11T11:12:54Z",
-      "last_checked": "2026-12-15T09:04:31Z"
+      "last_checked": "2026-12-15T22:18:56Z"
     },
     {
       "asin": "B0CLYR41RL",
@@ -921,7 +921,7 @@
       "reference_price": 179.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T05:16:55Z",
-      "last_checked": "2026-12-15T16:12:42Z"
+      "last_checked": "2026-12-15T22:18:58Z"
     },
     {
       "asin": "B0CRBCH4MB",
@@ -937,23 +937,7 @@
       "reference_price": 570.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T12:59:30Z",
-      "last_checked": "2026-12-15T06:40:40Z"
-    },
-    {
-      "asin": "B0C8TQXV4W",
-      "title": "UGREEN for iPhone 15 Pro Max 6.7 inch With Easy Install Kit",
-      "image": "https://m.media-amazon.com/images/I/710MOUKRYDL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0C8TQXV4W?aod=1",
-      "price": 119.66,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 140.0,
-      "list_price": 468.0,
-      "reference_price": 468.0,
-      "discount": 74.4,
-      "first_seen": "2026-12-07T13:23:39Z",
-      "last_checked": "2026-12-15T06:41:30Z"
+      "last_checked": "2026-12-15T22:19:34Z"
     },
     {
       "asin": "B091JFWFGN",
@@ -985,7 +969,23 @@
       "reference_price": 499.0,
       "discount": 73.9,
       "first_seen": "2026-12-15T06:40:42Z",
-      "last_checked": "2026-12-15T06:40:42Z"
+      "last_checked": "2026-12-15T22:19:37Z"
+    },
+    {
+      "asin": "B00ECEVFFO",
+      "title": "SanDisk Extreme PRO CF 160MB/s 64 GB VPG 65, UDMA 7",
+      "image": "https://m.media-amazon.com/images/I/71gzKBG5mPL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B00ECEVFFO?aod=1",
+      "price": 730.06,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 2779.46,
+      "list_price": null,
+      "reference_price": 2779.46,
+      "discount": 73.7,
+      "first_seen": "2026-12-15T22:19:01Z",
+      "last_checked": "2026-12-15T22:19:01Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1001,7 +1001,7 @@
       "reference_price": 911.46,
       "discount": 73.6,
       "first_seen": "2026-11-27T16:03:20Z",
-      "last_checked": "2026-12-15T09:03:34Z"
+      "last_checked": "2026-12-15T22:20:34Z"
     },
     {
       "asin": "B0DN7SR4C9",
@@ -1065,7 +1065,7 @@
       "reference_price": 99.0,
       "discount": 72.6,
       "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-15T06:41:10Z"
+      "last_checked": "2026-12-15T22:19:03Z"
     },
     {
       "asin": "B0FGV8DR2Q",
@@ -1081,7 +1081,7 @@
       "reference_price": 285.12,
       "discount": 72.5,
       "first_seen": "2026-12-11T11:12:49Z",
-      "last_checked": "2026-12-15T06:41:27Z"
+      "last_checked": "2026-12-15T22:19:52Z"
     },
     {
       "asin": "B0DJFSR4CT",
@@ -1097,7 +1097,7 @@
       "reference_price": 161.74,
       "discount": 72.5,
       "first_seen": "2026-12-06T22:51:03Z",
-      "last_checked": "2026-12-15T09:04:49Z"
+      "last_checked": "2026-12-15T22:19:05Z"
     },
     {
       "asin": "B0FD7WV6KF",
@@ -1113,7 +1113,7 @@
       "reference_price": 132.2,
       "discount": 72.5,
       "first_seen": "2026-12-04T01:43:24Z",
-      "last_checked": "2026-12-15T16:12:45Z"
+      "last_checked": "2026-12-15T22:19:09Z"
     },
     {
       "asin": "B0DRT8DNDZ",
@@ -1161,7 +1161,7 @@
       "reference_price": 95.62,
       "discount": 72.2,
       "first_seen": "2026-12-07T12:02:09Z",
-      "last_checked": "2026-12-15T06:41:08Z"
+      "last_checked": "2026-12-15T22:19:12Z"
     },
     {
       "asin": "B0CVH9S847",
@@ -1172,12 +1172,12 @@
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 160.0,
+      "new_price": 146.57,
       "list_price": 176.02,
       "reference_price": 176.02,
       "discount": 72.1,
       "first_seen": "2026-12-01T07:25:06Z",
-      "last_checked": "2026-12-15T06:41:36Z"
+      "last_checked": "2026-12-15T22:20:00Z"
     },
     {
       "asin": "B08CCJRPM8",
@@ -1209,7 +1209,7 @@
       "reference_price": 265.0,
       "discount": 72.0,
       "first_seen": "2026-12-06T22:51:09Z",
-      "last_checked": "2026-12-15T06:41:21Z"
+      "last_checked": "2026-12-15T22:19:15Z"
     },
     {
       "asin": "B0D817ZFQM",
@@ -1225,7 +1225,23 @@
       "reference_price": 160.36,
       "discount": 71.6,
       "first_seen": "2026-12-12T18:31:30Z",
-      "last_checked": "2026-12-15T16:12:30Z"
+      "last_checked": "2026-12-15T22:19:18Z"
+    },
+    {
+      "asin": "B0CHTBRBHV",
+      "title": "Next store Metal Band Compatible with Apple Watch Band 42/44/45/49 Ultra Series SE 6/5/4/3/2/1 Stainless Steel Strap for iWatch",
+      "image": "https://m.media-amazon.com/images/I/81gRGVKlPmL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CHTBRBHV?aod=1",
+      "price": 86.74,
+      "condition": "Open Box - Like New",
+      "condition_ar": "علبة مفتوحة - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 305.41,
+      "list_price": null,
+      "reference_price": 305.41,
+      "discount": 71.6,
+      "first_seen": "2026-12-04T06:36:53Z",
+      "last_checked": "2026-12-15T22:19:41Z"
     },
     {
       "asin": "B0DV3WMVCW",
@@ -1276,22 +1292,6 @@
       "last_checked": "2026-12-15T16:12:39Z"
     },
     {
-      "asin": "B0CHTBRBHV",
-      "title": "Next store Metal Band Compatible with Apple Watch Band 42/44/45/49 Ultra Series SE 6/5/4/3/2/1 Stainless Steel Strap for iWatch",
-      "image": "https://m.media-amazon.com/images/I/81gRGVKlPmL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CHTBRBHV?aod=1",
-      "price": 88.33,
-      "condition": "Open Box - Like New",
-      "condition_ar": "علبة مفتوحة - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 305.41,
-      "list_price": null,
-      "reference_price": 305.41,
-      "discount": 71.1,
-      "first_seen": "2026-12-04T06:36:53Z",
-      "last_checked": "2026-12-15T06:40:45Z"
-    },
-    {
       "asin": "B0DZ74X2L6",
       "title": "Generic Oppo Reno 13 Phone Case - Camel Leather Back Case - Heavy Duty Protection",
       "image": "https://m.media-amazon.com/images/I/615vcNIdAeL._AC_UL320_.jpg",
@@ -1321,7 +1321,7 @@
       "reference_price": 167.0,
       "discount": 70.7,
       "first_seen": "2026-12-15T06:40:48Z",
-      "last_checked": "2026-12-15T06:40:48Z"
+      "last_checked": "2026-12-15T22:19:20Z"
     },
     {
       "asin": "B0D6VQXHFB",
@@ -1337,7 +1337,7 @@
       "reference_price": 300.0,
       "discount": 70.7,
       "first_seen": "2026-12-15T06:40:52Z",
-      "last_checked": "2026-12-15T06:40:52Z"
+      "last_checked": "2026-12-15T22:19:43Z"
     },
     {
       "asin": "B0DJN4BN12",
@@ -1353,7 +1353,7 @@
       "reference_price": 151.88,
       "discount": 70.6,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-15T06:40:54Z"
+      "last_checked": "2026-12-15T22:19:23Z"
     },
     {
       "asin": "B0FYKQLYK2",
@@ -1369,23 +1369,7 @@
       "reference_price": 750.0,
       "discount": 70.6,
       "first_seen": "2026-12-15T09:03:37Z",
-      "last_checked": "2026-12-15T09:03:37Z"
-    },
-    {
-      "asin": "B0F88MQ71Q",
-      "title": "Kitchen Storage Canisters Set, Metal Tea Coffee Sugar Containers, 1 kg Capacity, Light Blue with Gold Trim, 3-Piece .soh",
-      "image": "https://m.media-amazon.com/images/I/51n43ax+3-L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0F88MQ71Q?aod=1",
-      "price": 242.0,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 820.0,
-      "list_price": null,
-      "reference_price": 820.0,
-      "discount": 70.5,
-      "first_seen": "2026-12-15T09:03:40Z",
-      "last_checked": "2026-12-15T09:03:40Z"
+      "last_checked": "2026-12-15T22:20:37Z"
     },
     {
       "asin": "B091BVRB8H",
@@ -1401,7 +1385,7 @@
       "reference_price": 1098.0,
       "discount": 70.4,
       "first_seen": "2026-12-11T14:52:58Z",
-      "last_checked": "2026-12-15T09:03:43Z"
+      "last_checked": "2026-12-15T22:20:43Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1433,7 +1417,7 @@
       "reference_price": 300.0,
       "discount": 70.3,
       "first_seen": "2026-12-08T20:59:10Z",
-      "last_checked": "2026-12-15T06:40:57Z"
+      "last_checked": "2026-12-15T22:19:45Z"
     },
     {
       "asin": "B09LVLQHGY",
@@ -1449,7 +1433,7 @@
       "reference_price": 68.0,
       "discount": 70.3,
       "first_seen": "2026-12-12T01:36:49Z",
-      "last_checked": "2026-12-15T06:41:13Z"
+      "last_checked": "2026-12-15T22:19:26Z"
     },
     {
       "asin": "B0CG28MLPX",
@@ -1465,7 +1449,7 @@
       "reference_price": 2900.0,
       "discount": 70.1,
       "first_seen": "2026-12-13T17:18:33Z",
-      "last_checked": "2026-12-15T06:41:16Z"
+      "last_checked": "2026-12-15T22:19:29Z"
     },
     {
       "asin": "B0CP6N8SS3",
@@ -1481,7 +1465,7 @@
       "reference_price": 83.0,
       "discount": 70.1,
       "first_seen": "2026-12-13T17:18:36Z",
-      "last_checked": "2026-12-15T06:41:19Z"
+      "last_checked": "2026-12-15T22:19:32Z"
     },
     {
       "asin": "B0H8TGKL6R",
