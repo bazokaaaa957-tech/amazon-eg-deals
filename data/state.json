@@ -1,7 +1,7 @@
 {
   "cursor": {
     "band": 2,
-    "page": 4
+    "page": 5
   },
   "queue": [
     {
@@ -12,10 +12,19 @@
       "list_price": null,
       "secondary_price": 52.86,
       "prelim_discount": 72.5
+    },
+    {
+      "asin": "B08D98PKY7",
+      "title": "Crysendo APL Air-Pods Pro Ear Tips Silicone Small Replacement Ear Tips for Air-Pods Pro & Air-Pods Pro 2 | Pain Reducing, Anti-Slip Eartips | Fits in The Charging Case (2 Sets, 4Pc) (White)",
+      "image": "https://m.media-amazon.com/images/I/412Yz1kq-yL._AC_UL320_.jpg",
+      "main_price": 220.0,
+      "list_price": null,
+      "secondary_price": 63.09,
+      "prelim_discount": 71.3
     }
   ],
   "notified": {},
   "sweeps_completed": 34,
-  "blocked_streak": 3,
+  "blocked_streak": 4,
   "last_sweep_completed_at": "2026-12-15T22:17:09Z"
 }
