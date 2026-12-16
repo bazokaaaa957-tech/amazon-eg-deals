@@ -1,57 +1,11 @@
 {
   "cursor": {
-    "band": 3,
-    "page": 4
+    "band": 6,
+    "page": 3
   },
-  "queue": [
-    {
-      "asin": "B0D6VQXHFB",
-      "title": "YEEHAW 16 oz. - 100 Pack Clear Plastic Cups With Lids, Disposable Iced Coffee Cups with Flat Lids, Crystal Smoothie Cup for Party, Lemonade Stand, Cold Drinks, Juice, Milkshake",
-      "image": "https://m.media-amazon.com/images/I/81ksImRQFiL._AC_UL320_.jpg",
-      "main_price": 300.0,
-      "list_price": null,
-      "secondary_price": 87.83,
-      "prelim_discount": 70.7
-    },
-    {
-      "asin": "B0DJN4BN12",
-      "title": "Next Store Compatible with Samsung Galaxy Watch 7 40mm Case Hard PC Edge with Tempered Glass Cover Shockproof Anti-Scratch - Men and Women (Clear)",
-      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
-      "main_price": 151.88,
-      "list_price": null,
-      "secondary_price": 44.69,
-      "prelim_discount": 70.6
-    },
-    {
-      "asin": "B0FPBCMS48",
-      "title": "Portable Projector Toy with 3 Animal Slides for Kids - 1 Piece - Random Color",
-      "image": "https://m.media-amazon.com/images/I/613KglviFlL._AC_UL320_.jpg",
-      "main_price": 193.69,
-      "list_price": null,
-      "secondary_price": 57.14,
-      "prelim_discount": 70.5
-    },
-    {
-      "asin": "B09KCMHQ53",
-      "title": "Portal Other 6 Hook Flexible Silicone Stick Hanger 40cm by 8cm",
-      "image": "https://m.media-amazon.com/images/I/51u4IqbmayL._AC_UL320_.jpg",
-      "main_price": 53.9,
-      "list_price": null,
-      "secondary_price": 16.01,
-      "prelim_discount": 70.3
-    },
-    {
-      "asin": "B09LVLQHGY",
-      "title": "Ice Ball Maker Mold",
-      "image": "https://m.media-amazon.com/images/I/41kfBoP-igL._AC_UL320_.jpg",
-      "main_price": 68.0,
-      "list_price": null,
-      "secondary_price": 20.22,
-      "prelim_discount": 70.3
-    }
-  ],
+  "queue": [],
   "notified": {},
   "sweeps_completed": 35,
-  "blocked_streak": 1,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-12-16T07:40:07Z"
 }

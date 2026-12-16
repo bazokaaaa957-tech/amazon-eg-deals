@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-16T16:41:49Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-16T15:46:31Z",
+    "updated_at": "2026-12-16T17:40:07Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-16T17:40:07Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
-      "expired": 0,
+      "pages": 20,
+      "products": 870,
+      "candidates": 19,
+      "verified": 19,
+      "new_deals": 2,
+      "expired": 2,
       "alerts": 0
     },
     "sweep": {
-      "band": 4,
+      "band": 7,
       "bands": 15,
       "completed": 35,
       "last_completed_at": "2026-12-16T07:40:07Z"
@@ -41,7 +41,7 @@
       "reference_price": 1490.0,
       "discount": 92.3,
       "first_seen": "2026-12-02T15:50:16Z",
-      "last_checked": "2026-12-16T06:17:42Z"
+      "last_checked": "2026-12-16T17:37:59Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -57,7 +57,7 @@
       "reference_price": 608.78,
       "discount": 90.7,
       "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-16T06:17:44Z"
+      "last_checked": "2026-12-16T17:38:59Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-16T15:43:14Z"
+      "last_checked": "2026-12-16T17:39:55Z"
     },
     {
       "asin": "B0DSSXZF2P",
@@ -89,7 +89,7 @@
       "reference_price": 713.0,
       "discount": 90.5,
       "first_seen": "2026-11-17T04:34:03Z",
-      "last_checked": "2026-12-16T06:17:46Z"
+      "last_checked": "2026-12-16T17:39:03Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -105,7 +105,7 @@
       "reference_price": 534.0,
       "discount": 89.6,
       "first_seen": "2026-11-21T22:43:32Z",
-      "last_checked": "2026-12-16T06:17:49Z"
+      "last_checked": "2026-12-16T17:39:05Z"
     },
     {
       "asin": "B0CLBKPD3D",
@@ -121,7 +121,7 @@
       "reference_price": 684.0,
       "discount": 88.9,
       "first_seen": "2026-12-11T11:12:25Z",
-      "last_checked": "2026-12-16T06:17:53Z"
+      "last_checked": "2026-12-16T17:38:02Z"
     },
     {
       "asin": "0241583160",
@@ -153,7 +153,7 @@
       "reference_price": 118.94,
       "discount": 85.3,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-16T15:43:17Z"
+      "last_checked": "2026-12-16T17:39:58Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -185,7 +185,7 @@
       "reference_price": 335.77,
       "discount": 84.0,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-16T15:43:21Z"
+      "last_checked": "2026-12-16T17:40:01Z"
     },
     {
       "asin": "B08Y96XHX8",
@@ -201,7 +201,7 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-16T15:43:24Z"
+      "last_checked": "2026-12-16T17:40:04Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -217,7 +217,7 @@
       "reference_price": 235.01,
       "discount": 83.3,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-16T15:43:27Z"
+      "last_checked": "2026-12-16T17:40:07Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -377,7 +377,7 @@
       "reference_price": 295.89,
       "discount": 81.0,
       "first_seen": "2026-12-02T15:50:44Z",
-      "last_checked": "2026-12-16T06:18:04Z"
+      "last_checked": "2026-12-16T17:39:09Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -425,7 +425,7 @@
       "reference_price": 680.0,
       "discount": 80.7,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-16T15:45:24Z"
+      "last_checked": "2026-12-16T17:38:05Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -441,7 +441,7 @@
       "reference_price": 506.76,
       "discount": 80.0,
       "first_seen": "2026-11-17T05:34:44Z",
-      "last_checked": "2026-12-16T06:18:06Z"
+      "last_checked": "2026-12-16T17:38:08Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -473,7 +473,7 @@
       "reference_price": 695.0,
       "discount": 79.7,
       "first_seen": "2026-12-16T05:17:40Z",
-      "last_checked": "2026-12-16T15:45:27Z"
+      "last_checked": "2026-12-16T17:38:11Z"
     },
     {
       "asin": "B0BVRC2NW4",
@@ -489,7 +489,7 @@
       "reference_price": 832.46,
       "discount": 79.5,
       "first_seen": "2026-12-08T14:23:23Z",
-      "last_checked": "2026-12-16T07:41:27Z"
+      "last_checked": "2026-12-16T17:39:47Z"
     },
     {
       "asin": "B0DY78GYSK",
@@ -553,7 +553,7 @@
       "reference_price": 255.52,
       "discount": 79.1,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-16T06:18:19Z"
+      "last_checked": "2026-12-16T17:39:12Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -569,7 +569,7 @@
       "reference_price": 497.4,
       "discount": 79.1,
       "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-16T06:18:16Z"
+      "last_checked": "2026-12-16T17:38:14Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -585,7 +585,7 @@
       "reference_price": 599.0,
       "discount": 79.0,
       "first_seen": "2026-11-17T14:24:56Z",
-      "last_checked": "2026-12-16T07:41:33Z"
+      "last_checked": "2026-12-16T17:39:52Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -617,7 +617,7 @@
       "reference_price": 444.48,
       "discount": 78.7,
       "first_seen": "2026-12-05T03:06:11Z",
-      "last_checked": "2026-12-16T07:40:29Z"
+      "last_checked": "2026-12-16T17:38:17Z"
     },
     {
       "asin": "B0CP87RW7M",
@@ -634,22 +634,6 @@
       "discount": 78.3,
       "first_seen": "2026-11-18T05:41:19Z",
       "last_checked": "2026-12-16T15:45:58Z"
-    },
-    {
-      "asin": "B0G3LRR2KX",
-      "title": "Practical kitchen apron to protect clothes while cooking - comfortable and modern design",
-      "image": "https://m.media-amazon.com/images/I/31tyDxSUCxL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0G3LRR2KX?aod=1",
-      "price": 78.31,
-      "condition": "Open Box - Like New",
-      "condition_ar": "علبة مفتوحة - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 359.37,
-      "list_price": null,
-      "reference_price": 359.37,
-      "discount": 78.2,
-      "first_seen": "2026-12-11T11:12:46Z",
-      "last_checked": "2026-12-16T07:40:32Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -681,7 +665,7 @@
       "reference_price": 524.95,
       "discount": 78.0,
       "first_seen": "2026-11-21T22:43:57Z",
-      "last_checked": "2026-12-16T07:41:31Z"
+      "last_checked": "2026-12-16T17:39:49Z"
     },
     {
       "asin": "B0DJFVKRGC",
@@ -729,7 +713,7 @@
       "reference_price": 254.86,
       "discount": 77.2,
       "first_seen": "2026-11-20T04:37:12Z",
-      "last_checked": "2026-12-16T07:40:35Z"
+      "last_checked": "2026-12-16T17:39:35Z"
     },
     {
       "asin": "B0CB4RHN27",
@@ -777,7 +761,7 @@
       "reference_price": 2591.0,
       "discount": 76.5,
       "first_seen": "2026-11-17T20:07:38Z",
-      "last_checked": "2026-12-16T07:40:14Z"
+      "last_checked": "2026-12-16T17:39:16Z"
     },
     {
       "asin": "B0F8C3KKCM",
@@ -841,7 +825,7 @@
       "reference_price": 432.15,
       "discount": 75.8,
       "first_seen": "2026-11-20T05:39:27Z",
-      "last_checked": "2026-12-16T07:41:24Z"
+      "last_checked": "2026-12-16T17:39:44Z"
     },
     {
       "asin": "B0DJK1SLCR",
@@ -889,7 +873,7 @@
       "reference_price": 468.0,
       "discount": 74.8,
       "first_seen": "2026-12-07T13:23:39Z",
-      "last_checked": "2026-12-16T07:40:40Z"
+      "last_checked": "2026-12-16T17:38:22Z"
     },
     {
       "asin": "B0CLYR41RL",
@@ -906,6 +890,22 @@
       "discount": 74.7,
       "first_seen": "2026-12-11T05:16:55Z",
       "last_checked": "2026-12-16T15:45:42Z"
+    },
+    {
+      "asin": "B091BLDXDS",
+      "title": "LaserArts Wooden WAll Hangings, ma sha' Allah, 60 * 40cm, 3 mm - G311586",
+      "image": "https://m.media-amazon.com/images/I/61UaNyo8ygL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091BLDXDS?aod=1",
+      "price": 82.49,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 326.6,
+      "list_price": null,
+      "reference_price": 326.6,
+      "discount": 74.7,
+      "first_seen": "2026-12-16T17:38:19Z",
+      "last_checked": "2026-12-16T17:38:19Z"
     },
     {
       "asin": "B091KSFYK3",
@@ -937,7 +937,7 @@
       "reference_price": 570.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T12:59:30Z",
-      "last_checked": "2026-12-16T15:45:33Z"
+      "last_checked": "2026-12-16T17:38:25Z"
     },
     {
       "asin": "B091JFWFGN",
@@ -953,7 +953,7 @@
       "reference_price": 385.99,
       "discount": 74.3,
       "first_seen": "2026-12-01T10:16:08Z",
-      "last_checked": "2026-12-16T07:40:42Z"
+      "last_checked": "2026-12-16T17:38:28Z"
     },
     {
       "asin": "B0C6H7NJSH",
@@ -969,7 +969,7 @@
       "reference_price": 499.0,
       "discount": 73.9,
       "first_seen": "2026-12-15T06:40:42Z",
-      "last_checked": "2026-12-16T15:45:36Z"
+      "last_checked": "2026-12-16T17:38:30Z"
     },
     {
       "asin": "B00ECEVFFO",
@@ -985,7 +985,7 @@
       "reference_price": 2779.46,
       "discount": 73.7,
       "first_seen": "2026-12-15T22:19:01Z",
-      "last_checked": "2026-12-16T07:40:17Z"
+      "last_checked": "2026-12-16T17:39:19Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1001,7 +1001,7 @@
       "reference_price": 911.46,
       "discount": 73.6,
       "first_seen": "2026-11-27T16:03:20Z",
-      "last_checked": "2026-12-16T06:17:35Z"
+      "last_checked": "2026-12-16T17:38:53Z"
     },
     {
       "asin": "B0DN7SR4C9",
@@ -1033,7 +1033,7 @@
       "reference_price": 275.78,
       "discount": 72.8,
       "first_seen": "2026-12-11T11:13:00Z",
-      "last_checked": "2026-12-16T07:40:46Z"
+      "last_checked": "2026-12-16T17:38:33Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1065,7 +1065,7 @@
       "reference_price": 99.0,
       "discount": 72.6,
       "first_seen": "2026-12-04T20:27:41Z",
-      "last_checked": "2026-12-16T07:40:20Z"
+      "last_checked": "2026-12-16T17:39:22Z"
     },
     {
       "asin": "B0FGV8DR2Q",
@@ -1225,7 +1225,7 @@
       "reference_price": 305.41,
       "discount": 71.6,
       "first_seen": "2026-12-04T06:36:53Z",
-      "last_checked": "2026-12-16T07:40:55Z"
+      "last_checked": "2026-12-16T17:39:38Z"
     },
     {
       "asin": "B0DV3WMVCW",
@@ -1241,7 +1241,7 @@
       "reference_price": 343.32,
       "discount": 71.5,
       "first_seen": "2026-12-06T22:51:22Z",
-      "last_checked": "2026-12-16T07:40:57Z"
+      "last_checked": "2026-12-16T17:38:36Z"
     },
     {
       "asin": "B0CJF6R94P",
@@ -1308,22 +1308,6 @@
       "last_checked": "2026-12-16T15:45:07Z"
     },
     {
-      "asin": "B098QDNJT7",
-      "title": "Bosch Car Front Wiper Blade 3397015561",
-      "image": "https://m.media-amazon.com/images/I/61WOHyamL0L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B098QDNJT7?aod=1",
-      "price": 103.87,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 359.0,
-      "list_price": null,
-      "reference_price": 359.0,
-      "discount": 71.1,
-      "first_seen": "2026-12-16T04:20:30Z",
-      "last_checked": "2026-12-16T07:41:11Z"
-    },
-    {
       "asin": "B0DRN3MX1W",
       "title": "V VOLT Compatible with Huawei Band 6 Silicone Strap with Cover",
       "image": "https://m.media-amazon.com/images/I/61LY0D4ybcL._AC_UL320_.jpg",
@@ -1353,7 +1337,7 @@
       "reference_price": 300.0,
       "discount": 70.7,
       "first_seen": "2026-12-15T06:40:52Z",
-      "last_checked": "2026-12-16T15:46:10Z"
+      "last_checked": "2026-12-16T17:38:39Z"
     },
     {
       "asin": "B0DJN4Q674",
@@ -1385,7 +1369,7 @@
       "reference_price": 151.88,
       "discount": 70.6,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-16T15:45:51Z"
+      "last_checked": "2026-12-16T17:38:42Z"
     },
     {
       "asin": "B0FYKQLYK2",
@@ -1401,7 +1385,23 @@
       "reference_price": 750.0,
       "discount": 70.6,
       "first_seen": "2026-12-15T09:03:37Z",
-      "last_checked": "2026-12-16T06:17:38Z"
+      "last_checked": "2026-12-16T17:38:56Z"
+    },
+    {
+      "asin": "B0FPBCMS48",
+      "title": "Portable Projector Toy with 3 Animal Slides for Kids - 1 Piece - Random Color",
+      "image": "https://m.media-amazon.com/images/I/613KglviFlL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FPBCMS48?aod=1",
+      "price": 57.14,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 193.69,
+      "list_price": null,
+      "reference_price": 193.69,
+      "discount": 70.5,
+      "first_seen": "2026-12-16T17:38:45Z",
+      "last_checked": "2026-12-16T17:38:45Z"
     },
     {
       "asin": "B091BVRB8H",
@@ -1449,7 +1449,7 @@
       "reference_price": 68.0,
       "discount": 70.3,
       "first_seen": "2026-12-12T01:36:49Z",
-      "last_checked": "2026-12-16T15:45:55Z"
+      "last_checked": "2026-12-16T17:38:50Z"
     },
     {
       "asin": "B0CG28MLPX",
@@ -1465,7 +1465,7 @@
       "reference_price": 2900.0,
       "discount": 70.1,
       "first_seen": "2026-12-13T17:18:33Z",
-      "last_checked": "2026-12-16T07:40:24Z"
+      "last_checked": "2026-12-16T17:39:26Z"
     },
     {
       "asin": "B0CP6N8SS3",
@@ -1481,7 +1481,7 @@
       "reference_price": 83.0,
       "discount": 70.1,
       "first_seen": "2026-12-13T17:18:36Z",
-      "last_checked": "2026-12-16T07:40:26Z"
+      "last_checked": "2026-12-16T17:39:29Z"
     },
     {
       "asin": "B0H8TGKL6R",
