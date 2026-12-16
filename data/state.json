@@ -1,11 +1,21 @@
 {
   "cursor": {
     "band": 2,
-    "page": 3
+    "page": 4
   },
-  "queue": [],
+  "queue": [
+    {
+      "asin": "B0DRT8DNDZ",
+      "title": "Circle M Tissue Box Shell Shape Living Room Elegant Lightweight Home Storage Box for Coffee Table Creative Flexible Tissue Box",
+      "image": "https://m.media-amazon.com/images/I/61tN-RHyChL._AC_UL320_.jpg",
+      "main_price": 191.95,
+      "list_price": null,
+      "secondary_price": 52.86,
+      "prelim_discount": 72.5
+    }
+  ],
   "notified": {},
   "sweeps_completed": 34,
-  "blocked_streak": 2,
+  "blocked_streak": 3,
   "last_sweep_completed_at": "2026-12-15T22:17:09Z"
 }
