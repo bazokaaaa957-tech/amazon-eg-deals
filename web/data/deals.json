@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-20T00:48:38Z",
-    "status": "blocked",
-    "block_reason": "unexpected search page layout",
-    "last_success_at": "2026-12-19T21:42:21Z",
+    "updated_at": "2026-12-20T06:12:04Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-20T06:12:04Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
-      "expired": 0,
+      "pages": 20,
+      "products": 863,
+      "candidates": 35,
+      "verified": 35,
+      "new_deals": 10,
+      "expired": 5,
       "alerts": 0
     },
     "sweep": {
-      "band": 2,
+      "band": 5,
       "bands": 15,
       "completed": 36,
       "last_completed_at": "2026-12-19T21:39:16Z"
@@ -41,7 +41,7 @@
       "reference_price": 1490.0,
       "discount": 92.3,
       "first_seen": "2026-12-02T15:50:16Z",
-      "last_checked": "2026-12-19T18:18:31Z"
+      "last_checked": "2026-12-20T06:09:15Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -92,6 +92,22 @@
       "last_checked": "2026-12-19T21:41:52Z"
     },
     {
+      "asin": "0241583160",
+      "title": "Diary of a Wimpy Kid: Hot Mess (Book 19)",
+      "image": "https://m.media-amazon.com/images/I/8123aKCLCLL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/0241583160?aod=1",
+      "price": 155.63,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 750.0,
+      "list_price": 1382.0,
+      "reference_price": 1382.0,
+      "discount": 88.7,
+      "first_seen": "2026-11-17T14:24:41Z",
+      "last_checked": "2026-12-20T06:10:58Z"
+    },
+    {
       "asin": "B001EL3MOA",
       "title": "Maped Helix USA Pyramid Eraser, Assorted Colors, Pack of 3 (119510ST)",
       "image": "https://m.media-amazon.com/images/I/61UsPCKl8wS._AC_UL320_.jpg",
@@ -108,20 +124,20 @@
       "last_checked": "2026-12-19T21:39:49Z"
     },
     {
-      "asin": "0241583160",
-      "title": "Diary of a Wimpy Kid: Hot Mess (Book 19)",
-      "image": "https://m.media-amazon.com/images/I/8123aKCLCLL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/0241583160?aod=1",
-      "price": 171.12,
+      "asin": "B08JD5BPH3",
+      "title": "CTR CL0261L Stabilizer Link",
+      "image": "https://m.media-amazon.com/images/I/61X0v6GIleL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B08JD5BPH3?aod=1",
+      "price": 55.8,
       "condition": "Used - Like New",
       "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
-      "new_price": 750.0,
-      "list_price": 1382.0,
-      "reference_price": 1382.0,
-      "discount": 87.6,
-      "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-16T20:06:56Z"
+      "new_price": 416.1,
+      "list_price": null,
+      "reference_price": 416.1,
+      "discount": 86.6,
+      "first_seen": "2026-12-20T06:09:19Z",
+      "last_checked": "2026-12-20T06:09:19Z"
     },
     {
       "asin": "B00I3DKOKM",
@@ -137,7 +153,23 @@
       "reference_price": 3943.51,
       "discount": 85.7,
       "first_seen": "2026-12-19T18:17:23Z",
-      "last_checked": "2026-12-19T18:17:23Z"
+      "last_checked": "2026-12-20T06:11:40Z"
+    },
+    {
+      "asin": "B0BDLXDKBQ",
+      "title": "Yrzper Compatible with Apple Watch Ultra 49mm Hard PC Case Cover Resistant Impact Shockproof Protective All-Around Edge Protective PC Hard Bumper Cover Face for Apple Watch Ultra 49mm (Star Color)",
+      "image": "https://m.media-amazon.com/images/I/71WfJQcwSuL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0BDLXDKBQ?aod=1",
+      "price": 69.12,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 473.0,
+      "list_price": null,
+      "reference_price": 473.0,
+      "discount": 85.4,
+      "first_seen": "2026-12-20T06:09:22Z",
+      "last_checked": "2026-12-20T06:09:22Z"
     },
     {
       "asin": "B0FJ2KFK88",
@@ -169,7 +201,7 @@
       "reference_price": 259.0,
       "discount": 85.0,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-19T18:18:01Z"
+      "last_checked": "2026-12-20T06:09:25Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -185,7 +217,7 @@
       "reference_price": 335.77,
       "discount": 84.0,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-19T21:42:21Z"
+      "last_checked": "2026-12-20T06:09:27Z"
     },
     {
       "asin": "B08Y96XHX8",
@@ -204,6 +236,22 @@
       "last_checked": "2026-12-19T21:39:56Z"
     },
     {
+      "asin": "B0GJMN88P9",
+      "title": "Cannes Glass Jar Bowknot - Glass Mug with Wood Lid - 550ml Capacity - Multi Use - Generic",
+      "image": "https://m.media-amazon.com/images/I/81jACwc8ASL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0GJMN88P9?aod=1",
+      "price": 38.02,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 235.01,
+      "list_price": null,
+      "reference_price": 235.01,
+      "discount": 83.8,
+      "first_seen": "2026-11-20T04:36:21Z",
+      "last_checked": "2026-12-20T06:09:29Z"
+    },
+    {
       "asin": "B0DY78GYSK",
       "title": "ARK Document Tray 2 levels Plastic Transparent Model 4092",
       "image": "https://m.media-amazon.com/images/I/519WUuMXUlL._AC_UL320_.jpg",
@@ -218,22 +266,6 @@
       "discount": 83.5,
       "first_seen": "2026-12-11T22:12:02Z",
       "last_checked": "2026-12-19T21:39:58Z"
-    },
-    {
-      "asin": "B0GJMN88P9",
-      "title": "Cannes Glass Jar Bowknot - Glass Mug with Wood Lid - 550ml Capacity - Multi Use - Generic",
-      "image": "https://m.media-amazon.com/images/I/81jACwc8ASL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0GJMN88P9?aod=1",
-      "price": 39.26,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 235.01,
-      "list_price": null,
-      "reference_price": 235.01,
-      "discount": 83.3,
-      "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-16T17:40:07Z"
     },
     {
       "asin": "B0D818XL29",
@@ -297,23 +329,23 @@
       "reference_price": 372.0,
       "discount": 82.7,
       "first_seen": "2026-11-19T05:39:54Z",
-      "last_checked": "2026-12-19T18:18:26Z"
+      "last_checked": "2026-12-20T06:12:00Z"
     },
     {
-      "asin": "B09D7ZMSBT",
-      "title": "YESIDO 2 in 1 OTG adapter GS11White",
-      "image": "https://m.media-amazon.com/images/I/616YFEx1bvL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B09D7ZMSBT?aod=1",
-      "price": 61.07,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
+      "asin": "B0FVWKL973",
+      "title": "Desk Ornament - Delightful 3D Printed Turtle Coaster and Cup Holder Symbolizing Patience, Humor, and Comfort While Adding a Playful Vibe to Office Desks, Study Rooms, and Living Spaces (beige)",
+      "image": "https://m.media-amazon.com/images/I/51jgLju+giL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FVWKL973?aod=1",
+      "price": 70.38,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 350.0,
+      "new_price": 401.28,
       "list_price": null,
-      "reference_price": 350.0,
-      "discount": 82.6,
-      "first_seen": "2026-12-11T22:11:41Z",
-      "last_checked": "2026-12-16T20:07:19Z"
+      "reference_price": 401.28,
+      "discount": 82.5,
+      "first_seen": "2026-12-20T06:09:33Z",
+      "last_checked": "2026-12-20T06:09:33Z"
     },
     {
       "asin": "B0CZJ3T8FN",
@@ -346,38 +378,6 @@
       "discount": 82.1,
       "first_seen": "2026-12-19T21:40:11Z",
       "last_checked": "2026-12-19T21:40:11Z"
-    },
-    {
-      "asin": "B0D11N23QH",
-      "title": "Next store Compatible with Apple Watch Band 45mm 42mm 44mm 49mm Women Men, Silicone Wavy Sport Wristbands Compatible with iWatch Ultra Series 8/7/6/5/4/3/2/1 SE,",
-      "image": "https://m.media-amazon.com/images/I/61OB54uE6AL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D11N23QH?aod=1",
-      "price": 34.62,
-      "condition": "Open Box - Like New",
-      "condition_ar": "علبة مفتوحة - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 189.0,
-      "list_price": null,
-      "reference_price": 189.0,
-      "discount": 81.7,
-      "first_seen": "2026-11-17T00:27:20Z",
-      "last_checked": "2026-12-16T20:07:25Z"
-    },
-    {
-      "asin": "B0B5HBY451",
-      "title": "Bestway swimming goggles for kids and juniors | anti fog, uv protection and adjustable strap, aqua burst essential, assorted colours",
-      "image": "https://m.media-amazon.com/images/I/71dB270sblL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0B5HBY451?aod=1",
-      "price": 43.43,
-      "condition": "Open Box - Very Good",
-      "condition_ar": "علبة مفتوحة - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 219.0,
-      "list_price": 237.0,
-      "reference_price": 237.0,
-      "discount": 81.7,
-      "first_seen": "2026-11-30T01:16:21Z",
-      "last_checked": "2026-12-16T20:07:28Z"
     },
     {
       "asin": "B0DJFT654B",
@@ -420,12 +420,12 @@
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 121.57,
+      "new_price": 210.0,
       "list_price": 460.0,
       "reference_price": 460.0,
       "discount": 81.2,
       "first_seen": "2026-12-13T18:28:21Z",
-      "last_checked": "2026-12-16T20:07:34Z"
+      "last_checked": "2026-12-20T06:09:36Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -457,7 +457,7 @@
       "reference_price": 680.0,
       "discount": 80.7,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-19T18:18:37Z"
+      "last_checked": "2026-12-20T06:12:04Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -489,23 +489,55 @@
       "reference_price": 497.4,
       "discount": 80.4,
       "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-19T21:41:09Z"
+      "last_checked": "2026-12-20T06:09:39Z"
+    },
+    {
+      "asin": "B0DFH6VTXM",
+      "title": "T Tersely Case for Samsung Galaxy S24 FE 5G 2024, Magnetic Cover Compatible with MagSafe, Hard Back Slim Shockproof Bumper, Support Wireless Charging",
+      "image": "https://m.media-amazon.com/images/I/61BlE2g6kML._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DFH6VTXM?aod=1",
+      "price": 51.47,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 263.0,
+      "list_price": null,
+      "reference_price": 263.0,
+      "discount": 80.4,
+      "first_seen": "2026-11-17T04:34:31Z",
+      "last_checked": "2026-12-20T06:09:43Z"
     },
     {
       "asin": "B0965LVXJ7",
       "title": "Plastic Trash Bin - Assorted Colors - 28HX29W cm",
       "image": "https://m.media-amazon.com/images/I/610XQNsbDpL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B0965LVXJ7?aod=1",
-      "price": 55.82,
+      "price": 55.39,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 68.68,
+      "new_price": 85.5,
       "list_price": 274.72,
       "reference_price": 274.72,
-      "discount": 79.7,
+      "discount": 79.8,
       "first_seen": "2026-11-25T19:59:42Z",
-      "last_checked": "2026-12-16T20:07:41Z"
+      "last_checked": "2026-12-20T06:11:26Z"
+    },
+    {
+      "asin": "B0DJFVKRGC",
+      "title": "V VOLT Stainless Steel Metal Band Compatible with Huawei Band 8 Strap Metal Mesh Magnetic Closure",
+      "image": "https://m.media-amazon.com/images/I/81wHQRl7iOL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJFVKRGC?aod=1",
+      "price": 34.44,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 170.73,
+      "list_price": null,
+      "reference_price": 170.73,
+      "discount": 79.8,
+      "first_seen": "2026-11-27T04:07:31Z",
+      "last_checked": "2026-12-20T06:09:46Z"
     },
     {
       "asin": "B0FHDX5QKR",
@@ -540,22 +572,6 @@
       "last_checked": "2026-12-19T21:40:25Z"
     },
     {
-      "asin": "B0BVRC2NW4",
-      "title": "Orange Juice Squeezer â€“ USB Rechargeable Electric Citrus Juicer, Wireless Portable Orange Juice Machine, Premium Electric Juicer for Lemon Tomato Grape Watermelon",
-      "image": "https://m.media-amazon.com/images/I/71sVukzMWEL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BVRC2NW4?aod=1",
-      "price": 170.41,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 832.46,
-      "list_price": null,
-      "reference_price": 832.46,
-      "discount": 79.5,
-      "first_seen": "2026-12-08T14:23:23Z",
-      "last_checked": "2026-12-16T20:06:59Z"
-    },
-    {
       "asin": "B0DJFVH12D",
       "title": "V VOLT Compatible with Huawei Band 7 Mesh Stainless Steel Magnetic Clasp Replacement Watch Band",
       "image": "https://m.media-amazon.com/images/I/51ViEmSoSEL._AC_UL320_.jpg",
@@ -569,7 +585,7 @@
       "reference_price": 250.0,
       "discount": 79.3,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-16T20:07:46Z"
+      "last_checked": "2026-12-20T06:09:49Z"
     },
     {
       "asin": "B09JL9VX3V",
@@ -585,23 +601,7 @@
       "reference_price": 255.52,
       "discount": 79.3,
       "first_seen": "2026-11-19T04:37:52Z",
-      "last_checked": "2026-12-19T21:41:58Z"
-    },
-    {
-      "asin": "B0DFH6VTXM",
-      "title": "T Tersely Case for Samsung Galaxy S24 FE 5G 2024, Magnetic Cover Compatible with MagSafe, Hard Back Slim Shockproof Bumper, Support Wireless Charging",
-      "image": "https://m.media-amazon.com/images/I/61BlE2g6kML._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DFH6VTXM?aod=1",
-      "price": 54.77,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 263.0,
-      "list_price": null,
-      "reference_price": 263.0,
-      "discount": 79.2,
-      "first_seen": "2026-11-17T04:34:31Z",
-      "last_checked": "2026-12-16T20:07:48Z"
+      "last_checked": "2026-12-20T06:09:52Z"
     },
     {
       "asin": "B0FCXQWRHW",
@@ -649,7 +649,7 @@
       "reference_price": 444.48,
       "discount": 78.7,
       "first_seen": "2026-12-05T03:06:11Z",
-      "last_checked": "2026-12-19T21:41:12Z"
+      "last_checked": "2026-12-20T06:09:57Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -665,7 +665,7 @@
       "reference_price": 331.2,
       "discount": 78.1,
       "first_seen": "2026-11-17T04:35:14Z",
-      "last_checked": "2026-12-16T20:07:51Z"
+      "last_checked": "2026-12-20T06:11:30Z"
     },
     {
       "asin": "B0CFY3WH8B",
@@ -700,22 +700,6 @@
       "last_checked": "2026-12-19T21:40:32Z"
     },
     {
-      "asin": "B0DJFVKRGC",
-      "title": "V VOLT Stainless Steel Metal Band Compatible with Huawei Band 8 Strap Metal Mesh Magnetic Closure",
-      "image": "https://m.media-amazon.com/images/I/81wHQRl7iOL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DJFVKRGC?aod=1",
-      "price": 37.77,
-      "condition": "Open Box - Very Good",
-      "condition_ar": "علبة مفتوحة - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 169.98,
-      "list_price": null,
-      "reference_price": 169.98,
-      "discount": 77.8,
-      "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-16T20:07:59Z"
-    },
-    {
       "asin": "B0FWS4P8TK",
       "title": "Next Store 18mm Stainless Steel Magnetic Metal Smart Watch Band | Compatible with Huawei Watch gt4 41mm & gt5 41mm & gt6 41mm Stylish Adjustable Replacement Strap Durable Comfortable",
       "image": "https://m.media-amazon.com/images/I/61Uaa6BxmeL._AC_UL320_.jpg",
@@ -729,7 +713,55 @@
       "reference_price": 254.86,
       "discount": 77.8,
       "first_seen": "2026-11-20T04:37:12Z",
-      "last_checked": "2026-12-19T21:42:07Z"
+      "last_checked": "2026-12-20T06:10:02Z"
+    },
+    {
+      "asin": "B091BSGSRJ",
+      "title": "Simulation Stone Wallpaper Living Room Bedroom Restaurant Bar Wall Sticker",
+      "image": "https://m.media-amazon.com/images/I/61XMc-l78vL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B091BSGSRJ?aod=1",
+      "price": 91.29,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 410.4,
+      "list_price": null,
+      "reference_price": 410.4,
+      "discount": 77.8,
+      "first_seen": "2026-12-20T06:10:00Z",
+      "last_checked": "2026-12-20T06:10:00Z"
+    },
+    {
+      "asin": "B0GZW4QP7X",
+      "title": "Strawberry Squishy (Red)",
+      "image": "https://m.media-amazon.com/images/I/714ssRwUIkL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0GZW4QP7X?aod=1",
+      "price": 78.14,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 350.0,
+      "list_price": null,
+      "reference_price": 350.0,
+      "discount": 77.7,
+      "first_seen": "2026-12-20T06:10:06Z",
+      "last_checked": "2026-12-20T06:10:06Z"
+    },
+    {
+      "asin": "B0F8C3KKCM",
+      "title": "Glass Tumbler with Wooden Lid and Straw - Suitable for Iced Coffee, Juices, Hot and Cold Drinks (1)",
+      "image": "https://m.media-amazon.com/images/I/31sVzUyjg0L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0F8C3KKCM?aod=1",
+      "price": 51.84,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 230.0,
+      "list_price": null,
+      "reference_price": 230.0,
+      "discount": 77.5,
+      "first_seen": "2026-12-06T10:32:30Z",
+      "last_checked": "2026-12-20T06:09:55Z"
     },
     {
       "asin": "B0DYDTK1FY",
@@ -761,23 +793,7 @@
       "reference_price": 2591.0,
       "discount": 76.5,
       "first_seen": "2026-11-17T20:07:38Z",
-      "last_checked": "2026-12-19T18:17:26Z"
-    },
-    {
-      "asin": "B0F8C3KKCM",
-      "title": "Glass Tumbler with Wooden Lid and Straw - Suitable for Iced Coffee, Juices, Hot and Cold Drinks (1)",
-      "image": "https://m.media-amazon.com/images/I/31sVzUyjg0L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0F8C3KKCM?aod=1",
-      "price": 54.74,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 230.0,
-      "list_price": null,
-      "reference_price": 230.0,
-      "discount": 76.2,
-      "first_seen": "2026-12-06T10:32:30Z",
-      "last_checked": "2026-12-16T20:07:57Z"
+      "last_checked": "2026-12-20T06:11:42Z"
     },
     {
       "asin": "B091BLDXDS",
@@ -809,7 +825,7 @@
       "reference_price": 779.0,
       "discount": 75.9,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-16T20:07:02Z"
+      "last_checked": "2026-12-20T06:11:03Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -825,7 +841,7 @@
       "reference_price": 1029.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-12-16T20:07:05Z"
+      "last_checked": "2026-12-20T06:11:06Z"
     },
     {
       "asin": "B091KSFYK3",
@@ -857,7 +873,7 @@
       "reference_price": 150.0,
       "discount": 75.4,
       "first_seen": "2026-11-17T00:27:15Z",
-      "last_checked": "2026-12-16T20:08:12Z"
+      "last_checked": "2026-12-20T06:10:11Z"
     },
     {
       "asin": "B0C8TQXV4W",
@@ -873,7 +889,55 @@
       "reference_price": 468.0,
       "discount": 75.2,
       "first_seen": "2026-12-07T13:23:39Z",
-      "last_checked": "2026-12-19T21:41:18Z"
+      "last_checked": "2026-12-20T06:10:14Z"
+    },
+    {
+      "asin": "B0CLBKPD3D",
+      "title": "Next store Hard Case Compatible with iWatch 45mm Series 8/7 with Tempered Glass Screen Protector, Ultra-Thin Rugged Protective Cover for iWatch 45mm (Black)",
+      "image": "https://m.media-amazon.com/images/I/71G0YhNeDtL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CLBKPD3D?aod=1",
+      "price": 73.07,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 294.12,
+      "list_price": null,
+      "reference_price": 294.12,
+      "discount": 75.2,
+      "first_seen": "2026-12-11T11:12:25Z",
+      "last_checked": "2026-12-20T06:12:02Z"
+    },
+    {
+      "asin": "B0DJFSR4CT",
+      "title": "V VOLT Compatible with Apple Watch Band 44mm, Watch Band + Screen Protector Shatterproof Cover, Adjustable and Replaceable Sport Band, for Apple Series SE/6/5/4/3/2/1, 44mm",
+      "image": "https://m.media-amazon.com/images/I/61z9ZwEmGZL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJFSR4CT?aod=1",
+      "price": 41.09,
+      "condition": "Open Box - Like New",
+      "condition_ar": "علبة مفتوحة - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 161.74,
+      "list_price": null,
+      "reference_price": 161.74,
+      "discount": 74.6,
+      "first_seen": "2026-12-06T22:51:03Z",
+      "last_checked": "2026-12-20T06:11:36Z"
+    },
+    {
+      "asin": "B0BVRC2NW4",
+      "title": "Orange Juice Squeezer â€“ USB Rechargeable Electric Citrus Juicer, Wireless Portable Orange Juice Machine, Premium Electric Juicer for Lemon Tomato Grape Watermelon",
+      "image": "https://m.media-amazon.com/images/I/71sVukzMWEL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0BVRC2NW4?aod=1",
+      "price": 170.41,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 666.63,
+      "list_price": null,
+      "reference_price": 666.63,
+      "discount": 74.4,
+      "first_seen": "2026-12-08T14:23:23Z",
+      "last_checked": "2026-12-20T06:11:00Z"
     },
     {
       "asin": "B0CRBCH4MB",
@@ -905,7 +969,7 @@
       "reference_price": 385.99,
       "discount": 74.3,
       "first_seen": "2026-12-01T10:16:08Z",
-      "last_checked": "2026-12-19T21:41:24Z"
+      "last_checked": "2026-12-20T06:10:21Z"
     },
     {
       "asin": "B0B7GBJ2CZ",
@@ -916,28 +980,12 @@
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 187.98,
+      "new_price": 169.18,
       "list_price": 275.78,
       "reference_price": 275.78,
       "discount": 74.3,
       "first_seen": "2026-12-11T11:13:00Z",
-      "last_checked": "2026-12-19T21:41:30Z"
-    },
-    {
-      "asin": "B0CLBKPD3D",
-      "title": "Next store Hard Case Compatible with iWatch 45mm Series 8/7 with Tempered Glass Screen Protector, Ultra-Thin Rugged Protective Cover for iWatch 45mm (Black)",
-      "image": "https://m.media-amazon.com/images/I/71G0YhNeDtL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CLBKPD3D?aod=1",
-      "price": 76.12,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 294.12,
-      "list_price": null,
-      "reference_price": 294.12,
-      "discount": 74.1,
-      "first_seen": "2026-12-11T11:12:25Z",
-      "last_checked": "2026-12-19T18:18:34Z"
+      "last_checked": "2026-12-20T06:10:17Z"
     },
     {
       "asin": "B00ECEVFFO",
@@ -985,7 +1033,7 @@
       "reference_price": 285.12,
       "discount": 73.8,
       "first_seen": "2026-12-11T11:12:49Z",
-      "last_checked": "2026-12-19T18:18:20Z"
+      "last_checked": "2026-12-20T06:11:55Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1049,27 +1097,11 @@
       "reference_price": 202.5,
       "discount": 73.5,
       "first_seen": "2026-11-17T00:26:47Z",
-      "last_checked": "2026-12-16T20:08:09Z"
-    },
-    {
-      "asin": "B0DN7SR4C9",
-      "title": "Generic 2-in-1 Self-Wringing Spin Mop: 360° Rotating Microfiber Head, Multi-Color, Ideal for Floors, Walls & Hard-to-Reach Areas",
-      "image": "https://m.media-amazon.com/images/I/518tISrkbkL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DN7SR4C9?aod=1",
-      "price": 58.87,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 221.83,
-      "list_price": null,
-      "reference_price": 221.83,
-      "discount": 73.5,
-      "first_seen": "2026-12-05T03:05:18Z",
-      "last_checked": "2026-12-16T20:08:22Z"
+      "last_checked": "2026-12-20T06:10:30Z"
     },
     {
       "asin": "B0FD7WV6KF",
-      "title": "Gas Hobby Cover \"Safe Your Home\" Protects from Insects and Mice and Keeps Your Kitchens and Bathrooms in Shape, Made of High Quality Plastic, Standard.T - Generic",
+      "title": "Generic Gas Hobby Cover \"Safe Your Home\" Protects from Insects and Mice and Keeps Your Kitchens and Bathrooms in Shape, Made of High Quality Plastic, Standard.T - Generic",
       "image": "https://m.media-amazon.com/images/I/81lLbBd2x2L._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B0FD7WV6KF?aod=1",
       "price": 35.01,
@@ -1081,7 +1113,23 @@
       "reference_price": 132.2,
       "discount": 73.5,
       "first_seen": "2026-12-04T01:43:24Z",
-      "last_checked": "2026-12-19T18:18:10Z"
+      "last_checked": "2026-12-20T06:10:27Z"
+    },
+    {
+      "asin": "B0C4JZVC37",
+      "title": "Plastic Food Container Size 4 - Multi Color",
+      "image": "https://m.media-amazon.com/images/I/51B370NOnOL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0C4JZVC37?aod=1",
+      "price": 77.85,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 290.0,
+      "list_price": null,
+      "reference_price": 290.0,
+      "discount": 73.2,
+      "first_seen": "2026-12-20T06:10:33Z",
+      "last_checked": "2026-12-20T06:10:33Z"
     },
     {
       "asin": "B0DRT8DNDZ",
@@ -1097,7 +1145,7 @@
       "reference_price": 191.95,
       "discount": 72.9,
       "first_seen": "2026-12-12T19:55:05Z",
-      "last_checked": "2026-12-19T18:17:34Z"
+      "last_checked": "2026-12-20T06:10:36Z"
     },
     {
       "asin": "B0G4JX51DZ",
@@ -1129,23 +1177,55 @@
       "reference_price": 1039.2,
       "discount": 72.7,
       "first_seen": "2026-12-11T14:53:01Z",
-      "last_checked": "2026-12-16T20:07:08Z"
+      "last_checked": "2026-12-20T06:11:08Z"
     },
     {
-      "asin": "B0DJFSR4CT",
-      "title": "V VOLT Compatible with Apple Watch Band 44mm, Watch Band + Screen Protector Shatterproof Cover, Adjustable and Replaceable Sport Band, for Apple Series SE/6/5/4/3/2/1, 44mm",
-      "image": "https://m.media-amazon.com/images/I/61z9ZwEmGZL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DJFSR4CT?aod=1",
-      "price": 44.46,
-      "condition": "Open Box - Like New",
-      "condition_ar": "علبة مفتوحة - كالجديد",
+      "asin": "B0DZ74X2L6",
+      "title": "Oppo Reno 13 Phone Case - Camel Leather Back Case - Heavy Duty Protection",
+      "image": "https://m.media-amazon.com/images/I/615vcNIdAeL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DZ74X2L6?aod=1",
+      "price": 47.72,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
-      "new_price": 161.74,
+      "new_price": 175.0,
       "list_price": null,
-      "reference_price": 161.74,
-      "discount": 72.5,
-      "first_seen": "2026-12-06T22:51:03Z",
-      "last_checked": "2026-12-16T20:08:24Z"
+      "reference_price": 175.0,
+      "discount": 72.7,
+      "first_seen": "2026-12-15T00:50:40Z",
+      "last_checked": "2026-12-20T06:10:09Z"
+    },
+    {
+      "asin": "B0FB9G7MX6",
+      "title": "BEST MEDIA 12-Piece Clear Acrylic Name Plate Holders, 20 x 5 cm Horizontal Slanted Sign Holders for Desk, Office, Reception, Classroom, Door Sign Display, Business, Events, or Home Use - Flat Back",
+      "image": "https://m.media-amazon.com/images/I/613SVD1MB5L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FB9G7MX6?aod=1",
+      "price": 272.48,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 999.25,
+      "list_price": null,
+      "reference_price": 999.25,
+      "discount": 72.7,
+      "first_seen": "2026-12-16T20:07:11Z",
+      "last_checked": "2026-12-20T06:11:11Z"
+    },
+    {
+      "asin": "B0F924T6L2",
+      "title": "Wall wiper-extendable 360 degree rotatable triangle for ceiling cleaning and floor cleaning with automatic water pressure technology",
+      "image": "https://m.media-amazon.com/images/I/61FcjH-QGmL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0F924T6L2?aod=1",
+      "price": 86.08,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 314.0,
+      "list_price": null,
+      "reference_price": 314.0,
+      "discount": 72.6,
+      "first_seen": "2026-12-20T06:10:39Z",
+      "last_checked": "2026-12-20T06:10:39Z"
     },
     {
       "asin": "B098TZXC8Z",
@@ -1164,22 +1244,6 @@
       "last_checked": "2026-12-19T21:40:49Z"
     },
     {
-      "asin": "B0GGCGRJ1Y",
-      "title": "Spin Mop - Eco‑friendly self‑wringing floor mop with microfiber head, 360° spin, hand‑free operation, lightweight green design, durable for home and office, easy storage and mess‑free cleaning.",
-      "image": "https://m.media-amazon.com/images/I/71fIktkHEtL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0GGCGRJ1Y?aod=1",
-      "price": 51.91,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 187.5,
-      "list_price": null,
-      "reference_price": 187.5,
-      "discount": 72.3,
-      "first_seen": "2026-12-01T07:25:19Z",
-      "last_checked": "2026-12-19T18:17:38Z"
-    },
-    {
       "asin": "B0CVH9S847",
       "title": "Portable Blender, Personal Size Blender, Battery Operated USB Juicer Blender for Juices and Smoothies for Travel and Sports",
       "image": "https://m.media-amazon.com/images/I/6121jZhAgeL._AC_UL320_.jpg",
@@ -1188,12 +1252,12 @@
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 149.5,
+      "new_price": 137.11,
       "list_price": 176.02,
       "reference_price": 176.02,
       "discount": 72.1,
       "first_seen": "2026-12-01T07:25:06Z",
-      "last_checked": "2026-12-19T18:18:23Z"
+      "last_checked": "2026-12-20T06:11:58Z"
     },
     {
       "asin": "B0CHTBRBHV",
@@ -1210,6 +1274,22 @@
       "discount": 72.1,
       "first_seen": "2026-12-04T06:36:53Z",
       "last_checked": "2026-12-19T21:42:11Z"
+    },
+    {
+      "asin": "B0FYKQLYK2",
+      "title": "Crystal Glass Tumblers, Square Textured, Set of 6 Drinking Glasses .A2",
+      "image": "https://m.media-amazon.com/images/I/71+B49bw9CL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FYKQLYK2?aod=1",
+      "price": 209.72,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 750.0,
+      "list_price": null,
+      "reference_price": 750.0,
+      "discount": 72.0,
+      "first_seen": "2026-12-15T09:03:37Z",
+      "last_checked": "2026-12-20T06:11:13Z"
     },
     {
       "asin": "B0D817ZFQM",
@@ -1241,7 +1321,7 @@
       "reference_price": 220.0,
       "discount": 71.8,
       "first_seen": "2026-12-04T06:36:50Z",
-      "last_checked": "2026-12-19T18:17:50Z"
+      "last_checked": "2026-12-20T06:10:42Z"
     },
     {
       "asin": "B0DRN3MX1W",
@@ -1273,23 +1353,7 @@
       "reference_price": 193.69,
       "discount": 71.4,
       "first_seen": "2026-12-16T17:38:45Z",
-      "last_checked": "2026-12-19T21:41:40Z"
-    },
-    {
-      "asin": "B0DZ74X2L6",
-      "title": "Oppo Reno 13 Phone Case - Camel Leather Back Case - Heavy Duty Protection",
-      "image": "https://m.media-amazon.com/images/I/615vcNIdAeL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DZ74X2L6?aod=1",
-      "price": 50.62,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 175.0,
-      "list_price": null,
-      "reference_price": 175.0,
-      "discount": 71.1,
-      "first_seen": "2026-12-15T00:50:40Z",
-      "last_checked": "2026-12-16T20:08:18Z"
+      "last_checked": "2026-12-20T06:10:44Z"
     },
     {
       "asin": "B0FG8F7HHQ",
@@ -1305,23 +1369,23 @@
       "reference_price": 251.85,
       "discount": 71.1,
       "first_seen": "2026-12-16T04:20:27Z",
-      "last_checked": "2026-12-19T18:17:53Z"
+      "last_checked": "2026-12-20T06:10:47Z"
     },
     {
-      "asin": "B0FB9G7MX6",
-      "title": "BEST MEDIA 12-Piece Clear Acrylic Name Plate Holders, 20 x 5 cm Horizontal Slanted Sign Holders for Desk, Office, Reception, Classroom, Door Sign Display, Business, Events, or Home Use - Flat Back",
-      "image": "https://m.media-amazon.com/images/I/613SVD1MB5L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FB9G7MX6?aod=1",
-      "price": 288.45,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
+      "asin": "B08DXJ7N2G",
+      "title": "POCADOM Lace Doilies, 100 Pieces 7.5\" Round Decorative Placemats for Cake, Desert, Wedding, Tableware Decoration (Assorted Colors)",
+      "image": "https://m.media-amazon.com/images/I/71ygfJS-Q4L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B08DXJ7N2G?aod=1",
+      "price": 71.44,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 999.25,
+      "new_price": 245.0,
       "list_price": null,
-      "reference_price": 999.25,
-      "discount": 71.1,
-      "first_seen": "2026-12-16T20:07:11Z",
-      "last_checked": "2026-12-16T20:07:11Z"
+      "reference_price": 245.0,
+      "discount": 70.8,
+      "first_seen": "2026-12-20T06:10:49Z",
+      "last_checked": "2026-12-20T06:10:49Z"
     },
     {
       "asin": "B0D6VQXHFB",
@@ -1372,20 +1436,52 @@
       "last_checked": "2026-12-19T21:41:01Z"
     },
     {
-      "asin": "B0FYKQLYK2",
-      "title": "Crystal Glass Tumblers, Square Textured, Set of 6 Drinking Glasses .A2",
-      "image": "https://m.media-amazon.com/images/I/71+B49bw9CL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FYKQLYK2?aod=1",
-      "price": 220.24,
+      "asin": "B0H8TGKL6R",
+      "title": "Next Store 4 Tier Shoe Cabinet with Dust Cover with 8 Hooks Hanging Stand",
+      "image": "https://m.media-amazon.com/images/I/41gU4M8lc9L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0H8TGKL6R?aod=1",
+      "price": 485.67,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 750.0,
+      "new_price": 1649.9,
       "list_price": null,
-      "reference_price": 750.0,
+      "reference_price": 1649.9,
       "discount": 70.6,
-      "first_seen": "2026-12-15T09:03:37Z",
-      "last_checked": "2026-12-16T20:07:13Z"
+      "first_seen": "2026-12-15T16:12:24Z",
+      "last_checked": "2026-12-20T06:11:47Z"
+    },
+    {
+      "asin": "B0G82QCXBD",
+      "title": "Next Store Parquet and Floor Mop, Stylish Design with Stainless Handle and Microfiber Mop, Multi-Purpose for Cleaning Parquet, Porcelain, Ceramics Easily and Efficiently (Pink)",
+      "image": "https://m.media-amazon.com/images/I/51bublXJ9-L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0G82QCXBD?aod=1",
+      "price": 55.61,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 189.02,
+      "list_price": null,
+      "reference_price": 189.02,
+      "discount": 70.6,
+      "first_seen": "2026-12-20T06:10:52Z",
+      "last_checked": "2026-12-20T06:10:52Z"
+    },
+    {
+      "asin": "B0CB4RHN27",
+      "title": "Self Contemporary Floor Cleaning Ceramic Parquet Floor Space, Sliding Worn 360 Degree Rotating Home Space, Stainless Steel Handle, with 2 Microfiber Replacement",
+      "image": "https://m.media-amazon.com/images/I/51KB-Gb-RQL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CB4RHN27?aod=1",
+      "price": 55.82,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 190.0,
+      "list_price": null,
+      "reference_price": 190.0,
+      "discount": 70.6,
+      "first_seen": "2026-12-20T06:10:55Z",
+      "last_checked": "2026-12-20T06:10:55Z"
     },
     {
       "asin": "B091BVRB8H",
@@ -1401,7 +1497,7 @@
       "reference_price": 1098.0,
       "discount": 70.4,
       "first_seen": "2026-12-11T14:52:58Z",
-      "last_checked": "2026-12-19T18:17:29Z"
+      "last_checked": "2026-12-20T06:11:44Z"
     },
     {
       "asin": "B08YNPT7TM",
@@ -1417,7 +1513,7 @@
       "reference_price": 300.0,
       "discount": 70.3,
       "first_seen": "2026-12-08T20:59:10Z",
-      "last_checked": "2026-12-19T18:18:17Z"
+      "last_checked": "2026-12-20T06:11:52Z"
     },
     {
       "asin": "B0CG28MLPX",
@@ -1450,22 +1546,6 @@
       "discount": 70.1,
       "first_seen": "2026-12-19T21:41:07Z",
       "last_checked": "2026-12-19T21:41:07Z"
-    },
-    {
-      "asin": "B0H8TGKL6R",
-      "title": "Next Store 4 Tier Shoe Cabinet with Dust Cover with 8 Hooks Hanging Stand",
-      "image": "https://m.media-amazon.com/images/I/41gU4M8lc9L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0H8TGKL6R?aod=1",
-      "price": 494.64,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 1649.9,
-      "list_price": null,
-      "reference_price": 1649.9,
-      "discount": 70.0,
-      "first_seen": "2026-12-15T16:12:24Z",
-      "last_checked": "2026-12-19T18:17:32Z"
     }
   ]
 }
