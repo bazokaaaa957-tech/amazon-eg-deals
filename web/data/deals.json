@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-21T00:41:03Z",
-    "status": "blocked",
-    "block_reason": "robot check",
-    "last_success_at": "2026-12-20T06:12:04Z",
+    "updated_at": "2026-12-21T07:11:05Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-21T07:11:05Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
-      "expired": 0,
+      "pages": 20,
+      "products": 870,
+      "candidates": 7,
+      "verified": 7,
+      "new_deals": 2,
+      "expired": 1,
       "alerts": 0
     },
     "sweep": {
-      "band": 5,
+      "band": 8,
       "bands": 15,
       "completed": 36,
       "last_completed_at": "2026-12-19T21:39:16Z"
@@ -57,7 +57,7 @@
       "reference_price": 566.17,
       "discount": 91.2,
       "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-19T21:39:43Z"
+      "last_checked": "2026-12-21T07:09:59Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-19T21:39:46Z"
+      "last_checked": "2026-12-21T07:10:01Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -105,7 +105,7 @@
       "reference_price": 1382.0,
       "discount": 88.7,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-20T06:10:58Z"
+      "last_checked": "2026-12-21T07:09:36Z"
     },
     {
       "asin": "B001EL3MOA",
@@ -121,7 +121,7 @@
       "reference_price": 295.0,
       "discount": 88.0,
       "first_seen": "2026-12-19T21:39:49Z",
-      "last_checked": "2026-12-19T21:39:49Z"
+      "last_checked": "2026-12-21T07:10:05Z"
     },
     {
       "asin": "B08JD5BPH3",
@@ -156,6 +156,22 @@
       "last_checked": "2026-12-20T06:11:40Z"
     },
     {
+      "asin": "B0FJ2KFK88",
+      "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
+      "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FJ2KFK88?aod=1",
+      "price": 17.09,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 118.94,
+      "list_price": null,
+      "reference_price": 118.94,
+      "discount": 85.6,
+      "first_seen": "2026-11-17T00:26:58Z",
+      "last_checked": "2026-12-21T07:10:08Z"
+    },
+    {
       "asin": "B0BDLXDKBQ",
       "title": "Yrzper Compatible with Apple Watch Ultra 49mm Hard PC Case Cover Resistant Impact Shockproof Protective All-Around Edge Protective PC Hard Bumper Cover Face for Apple Watch Ultra 49mm (Star Color)",
       "image": "https://m.media-amazon.com/images/I/71WfJQcwSuL._AC_UL320_.jpg",
@@ -170,22 +186,6 @@
       "discount": 85.4,
       "first_seen": "2026-12-20T06:09:22Z",
       "last_checked": "2026-12-20T06:09:22Z"
-    },
-    {
-      "asin": "B0FJ2KFK88",
-      "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
-      "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FJ2KFK88?aod=1",
-      "price": 17.5,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 118.94,
-      "list_price": null,
-      "reference_price": 118.94,
-      "discount": 85.3,
-      "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-19T21:39:52Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -220,6 +220,22 @@
       "last_checked": "2026-12-20T06:09:27Z"
     },
     {
+      "asin": "B0DY78GYSK",
+      "title": "ARK Document Tray 2 levels Plastic Transparent Model 4092",
+      "image": "https://m.media-amazon.com/images/I/519WUuMXUlL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DY78GYSK?aod=1",
+      "price": 44.89,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 279.84,
+      "list_price": null,
+      "reference_price": 279.84,
+      "discount": 84.0,
+      "first_seen": "2026-12-11T22:12:02Z",
+      "last_checked": "2026-12-21T07:10:13Z"
+    },
+    {
       "asin": "B08Y96XHX8",
       "title": "Tempered glass screen protector for huawei honor 8X-black5d",
       "image": "https://m.media-amazon.com/images/I/61zorf1MdfL._AC_UL320_.jpg",
@@ -233,7 +249,7 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-19T21:39:56Z"
+      "last_checked": "2026-12-21T07:10:11Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -252,22 +268,6 @@
       "last_checked": "2026-12-20T06:09:29Z"
     },
     {
-      "asin": "B0DY78GYSK",
-      "title": "ARK Document Tray 2 levels Plastic Transparent Model 4092",
-      "image": "https://m.media-amazon.com/images/I/519WUuMXUlL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DY78GYSK?aod=1",
-      "price": 46.17,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 279.84,
-      "list_price": null,
-      "reference_price": 279.84,
-      "discount": 83.5,
-      "first_seen": "2026-12-11T22:12:02Z",
-      "last_checked": "2026-12-19T21:39:58Z"
-    },
-    {
       "asin": "B0D818XL29",
       "title": "Fresh Lime Cup With Straw 0,7L",
       "image": "https://m.media-amazon.com/images/I/41+KmO6+GbL._AC_UL320_.jpg",
@@ -281,7 +281,7 @@
       "reference_price": 265.0,
       "discount": 83.3,
       "first_seen": "2026-12-15T00:49:32Z",
-      "last_checked": "2026-12-19T21:40:02Z"
+      "last_checked": "2026-12-21T07:10:16Z"
     },
     {
       "asin": "B09232FTX8",
@@ -297,7 +297,7 @@
       "reference_price": 117.56,
       "discount": 83.0,
       "first_seen": "2026-11-17T00:27:08Z",
-      "last_checked": "2026-12-19T21:40:04Z"
+      "last_checked": "2026-12-21T07:10:19Z"
     },
     {
       "asin": "B09FZYP7DV",
@@ -332,6 +332,22 @@
       "last_checked": "2026-12-20T06:12:00Z"
     },
     {
+      "asin": "B0DJFT654B",
+      "title": "V VOLT Compatible with Huawei Honor Band 4 / Band 5 Smart Watch Band, Durable Strong Silicone Replacement Strap",
+      "image": "https://m.media-amazon.com/images/I/51X7JeU8qcL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJFT654B?aod=1",
+      "price": 29.16,
+      "condition": "Open Box - Very Good",
+      "condition_ar": "علبة مفتوحة - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 168.75,
+      "list_price": null,
+      "reference_price": 168.75,
+      "discount": 82.7,
+      "first_seen": "2026-12-02T01:16:10Z",
+      "last_checked": "2026-12-21T07:10:30Z"
+    },
+    {
       "asin": "B0FVWKL973",
       "title": "Desk Ornament - Delightful 3D Printed Turtle Coaster and Cup Holder Symbolizing Patience, Humor, and Comfort While Adding a Playful Vibe to Office Desks, Study Rooms, and Living Spaces (beige)",
       "image": "https://m.media-amazon.com/images/I/51jgLju+giL._AC_UL320_.jpg",
@@ -361,7 +377,7 @@
       "reference_price": 225.0,
       "discount": 82.2,
       "first_seen": "2026-11-20T04:36:04Z",
-      "last_checked": "2026-12-19T21:40:08Z"
+      "last_checked": "2026-12-21T07:10:22Z"
     },
     {
       "asin": "B0B4WKS1YM",
@@ -377,23 +393,7 @@
       "reference_price": 230.49,
       "discount": 82.1,
       "first_seen": "2026-12-19T21:40:11Z",
-      "last_checked": "2026-12-19T21:40:11Z"
-    },
-    {
-      "asin": "B0DJFT654B",
-      "title": "V VOLT Compatible with Huawei Honor Band 4 / Band 5 Smart Watch Band, Durable Strong Silicone Replacement Strap",
-      "image": "https://m.media-amazon.com/images/I/51X7JeU8qcL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DJFT654B?aod=1",
-      "price": 31.08,
-      "condition": "Open Box - Very Good",
-      "condition_ar": "علبة مفتوحة - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 168.75,
-      "list_price": null,
-      "reference_price": 168.75,
-      "discount": 81.6,
-      "first_seen": "2026-12-02T01:16:10Z",
-      "last_checked": "2026-12-19T21:40:20Z"
+      "last_checked": "2026-12-21T07:10:25Z"
     },
     {
       "asin": "B0BFG3PZKX",
@@ -409,7 +409,23 @@
       "reference_price": 149.9,
       "discount": 81.6,
       "first_seen": "2026-12-19T21:40:17Z",
-      "last_checked": "2026-12-19T21:40:17Z"
+      "last_checked": "2026-12-21T07:10:28Z"
+    },
+    {
+      "asin": "B0FHDX5QKR",
+      "title": "LUCKY Portable Heating Set 55 Degree Thermostatic Electronic Cup Warmer Ceramic Cup Warmer for Tea Coffee Milk Heating -…",
+      "image": "https://m.media-amazon.com/images/I/51iFdh20fEL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FHDX5QKR?aod=1",
+      "price": 130.08,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 695.0,
+      "list_price": null,
+      "reference_price": 695.0,
+      "discount": 81.3,
+      "first_seen": "2026-12-16T05:17:40Z",
+      "last_checked": "2026-12-21T07:09:38Z"
     },
     {
       "asin": "B0972NJM6W",
@@ -441,7 +457,7 @@
       "reference_price": 252.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-12-19T21:40:23Z"
+      "last_checked": "2026-12-21T07:10:33Z"
     },
     {
       "asin": "B09DKG7M9J",
@@ -473,7 +489,7 @@
       "reference_price": 506.76,
       "discount": 80.6,
       "first_seen": "2026-11-17T05:34:44Z",
-      "last_checked": "2026-12-19T18:18:40Z"
+      "last_checked": "2026-12-21T07:09:56Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -540,22 +556,6 @@
       "last_checked": "2026-12-20T06:09:46Z"
     },
     {
-      "asin": "B0FHDX5QKR",
-      "title": "LUCKY Portable Heating Set 55 Degree Thermostatic Electronic Cup Warmer Ceramic Cup Warmer for Tea Coffee Milk Heating -…",
-      "image": "https://m.media-amazon.com/images/I/51iFdh20fEL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FHDX5QKR?aod=1",
-      "price": 140.79,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 695.0,
-      "list_price": null,
-      "reference_price": 695.0,
-      "discount": 79.7,
-      "first_seen": "2026-12-16T05:17:40Z",
-      "last_checked": "2026-12-19T18:18:43Z"
-    },
-    {
       "asin": "B0CF9DK8L3",
       "title": "Keendex KX 1180 Mobile Cover Back Stand IPhone 8G / 7G - Black",
       "image": "https://m.media-amazon.com/images/I/61SSV1FI1hL._AC_UL320_.jpg",
@@ -569,7 +569,7 @@
       "reference_price": 93.0,
       "discount": 79.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-19T21:40:25Z"
+      "last_checked": "2026-12-21T07:10:36Z"
     },
     {
       "asin": "B0DJFVH12D",
@@ -633,7 +633,7 @@
       "reference_price": 41.0,
       "discount": 78.8,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-19T21:40:29Z"
+      "last_checked": "2026-12-21T07:10:39Z"
     },
     {
       "asin": "B0FY6XC69T",
@@ -697,7 +697,7 @@
       "reference_price": 187.31,
       "discount": 77.9,
       "first_seen": "2026-11-20T04:36:58Z",
-      "last_checked": "2026-12-19T21:40:32Z"
+      "last_checked": "2026-12-21T07:10:42Z"
     },
     {
       "asin": "B0FWS4P8TK",
@@ -796,6 +796,22 @@
       "last_checked": "2026-12-20T06:11:42Z"
     },
     {
+      "asin": "B0DSG2FS6F",
+      "title": "grinta mens Sneakers Sneaker",
+      "image": "https://m.media-amazon.com/images/I/51es4U7rFzL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DSG2FS6F?aod=1",
+      "price": 199.68,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 839.0,
+      "list_price": null,
+      "reference_price": 839.0,
+      "discount": 76.2,
+      "first_seen": "2026-12-21T07:09:44Z",
+      "last_checked": "2026-12-21T07:09:44Z"
+    },
+    {
       "asin": "B091BLDXDS",
       "title": "LaserArts Wooden WAll Hangings, ma sha' Allah, 60 * 40cm, 3 mm - G311586",
       "image": "https://m.media-amazon.com/images/I/61UaNyo8ygL._AC_UL320_.jpg",
@@ -825,7 +841,7 @@
       "reference_price": 779.0,
       "discount": 75.9,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-20T06:11:03Z"
+      "last_checked": "2026-12-21T07:09:41Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -857,7 +873,7 @@
       "reference_price": 193.08,
       "discount": 75.5,
       "first_seen": "2026-12-11T11:12:54Z",
-      "last_checked": "2026-12-19T21:40:35Z"
+      "last_checked": "2026-12-21T07:10:46Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -953,7 +969,7 @@
       "reference_price": 570.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T12:59:30Z",
-      "last_checked": "2026-12-19T21:41:21Z"
+      "last_checked": "2026-12-21T07:09:46Z"
     },
     {
       "asin": "B091JFWFGN",
@@ -988,6 +1004,22 @@
       "last_checked": "2026-12-20T06:10:17Z"
     },
     {
+      "asin": "B0BYT8P7SN",
+      "title": "VIO Coffee Mug Warmer with Mug, Coffee Cup Mug Warmer for Desk with Auto Shut Off, Electric Beverage for Keeping Cocoa Soop Tea Water Milk Warm, Cup and Spoon (GREEN)",
+      "image": "https://m.media-amazon.com/images/I/61YfuYofoIL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0BYT8P7SN?aod=1",
+      "price": 159.11,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 619.38,
+      "list_price": null,
+      "reference_price": 619.38,
+      "discount": 74.3,
+      "first_seen": "2026-12-21T07:09:50Z",
+      "last_checked": "2026-12-21T07:09:50Z"
+    },
+    {
       "asin": "B00ECEVFFO",
       "title": "SanDisk Extreme PRO CF 160MB/s 64 GB VPG 65, UDMA 7",
       "image": "https://m.media-amazon.com/images/I/71gzKBG5mPL._AC_UL320_.jpg",
@@ -1001,7 +1033,7 @@
       "reference_price": 2779.46,
       "discount": 73.9,
       "first_seen": "2026-12-15T22:19:01Z",
-      "last_checked": "2026-12-19T21:40:38Z"
+      "last_checked": "2026-12-21T07:10:48Z"
     },
     {
       "asin": "B0C6H7NJSH",
@@ -1017,7 +1049,7 @@
       "reference_price": 498.5,
       "discount": 73.8,
       "first_seen": "2026-12-15T06:40:42Z",
-      "last_checked": "2026-12-19T21:41:27Z"
+      "last_checked": "2026-12-21T07:09:53Z"
     },
     {
       "asin": "B0FGV8DR2Q",
@@ -1065,23 +1097,7 @@
       "reference_price": 154.9,
       "discount": 73.6,
       "first_seen": "2026-12-19T21:40:41Z",
-      "last_checked": "2026-12-19T21:40:41Z"
-    },
-    {
-      "asin": "B08YNM3H9Q",
-      "title": "Microwave Popcorn Maker - Yellow",
-      "image": "https://m.media-amazon.com/images/I/41GFxw0+vmL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B08YNM3H9Q?aod=1",
-      "price": 43.58,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 165.0,
-      "list_price": null,
-      "reference_price": 165.0,
-      "discount": 73.6,
-      "first_seen": "2026-12-19T21:40:44Z",
-      "last_checked": "2026-12-19T21:40:44Z"
+      "last_checked": "2026-12-21T07:10:51Z"
     },
     {
       "asin": "B0DJK1SLCR",
@@ -1161,7 +1177,7 @@
       "reference_price": 95.62,
       "discount": 72.8,
       "first_seen": "2026-12-07T12:02:09Z",
-      "last_checked": "2026-12-19T21:40:46Z"
+      "last_checked": "2026-12-21T07:10:56Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -1232,16 +1248,32 @@
       "title": "Portal Pottery Casserole 6 pieces",
       "image": "https://m.media-amazon.com/images/I/81ifWWbAjXL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B098TZXC8Z?aod=1",
-      "price": 33.02,
+      "price": 32.63,
       "condition": "Used - Good",
       "condition_ar": "مستعمل - جيد",
       "seller": "Amazon Resale",
-      "new_price": 119.46,
+      "new_price": 117.66,
       "list_price": null,
-      "reference_price": 119.46,
-      "discount": 72.4,
+      "reference_price": 117.66,
+      "discount": 72.3,
       "first_seen": "2026-12-19T21:40:49Z",
-      "last_checked": "2026-12-19T21:40:49Z"
+      "last_checked": "2026-12-21T07:10:59Z"
+    },
+    {
+      "asin": "B0D817ZFQM",
+      "title": "Make Up Storage, Storage and Drawer Organizer, Multi-layer Drawer Storage Box Stationery Jewelry, Accessories Tool Desktop Organizer Container (Light Grey)",
+      "image": "https://m.media-amazon.com/images/I/51owTyfHXKL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0D817ZFQM?aod=1",
+      "price": 44.57,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 160.36,
+      "list_price": null,
+      "reference_price": 160.36,
+      "discount": 72.2,
+      "first_seen": "2026-12-12T18:31:30Z",
+      "last_checked": "2026-12-21T07:11:02Z"
     },
     {
       "asin": "B0CVH9S847",
@@ -1292,22 +1324,6 @@
       "last_checked": "2026-12-20T06:11:13Z"
     },
     {
-      "asin": "B0D817ZFQM",
-      "title": "Make Up Storage, Storage and Drawer Organizer, Multi-layer Drawer Storage Box Stationery Jewelry, Accessories Tool Desktop Organizer Container (Light Grey)",
-      "image": "https://m.media-amazon.com/images/I/51owTyfHXKL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0D817ZFQM?aod=1",
-      "price": 45.08,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 160.36,
-      "list_price": null,
-      "reference_price": 160.36,
-      "discount": 71.9,
-      "first_seen": "2026-12-12T18:31:30Z",
-      "last_checked": "2026-12-19T21:40:52Z"
-    },
-    {
       "asin": "B08D98PKY7",
       "title": "Crysendo APL Air-Pods Pro Ear Tips Silicone Small Replacement Ear Tips for Air-Pods Pro & Air-Pods Pro 2 | Pain Reducing, Anti-Slip Eartips | Fits in The Charging Case (2 Sets, 4Pc) (White)",
       "image": "https://m.media-amazon.com/images/I/412Yz1kq-yL._AC_UL320_.jpg",
@@ -1337,7 +1353,7 @@
       "reference_price": 167.0,
       "discount": 71.5,
       "first_seen": "2026-12-15T06:40:48Z",
-      "last_checked": "2026-12-19T21:40:54Z"
+      "last_checked": "2026-12-21T07:11:05Z"
     },
     {
       "asin": "B0FPBCMS48",
