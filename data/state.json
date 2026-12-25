@@ -1,21 +1,11 @@
 {
   "cursor": {
-    "band": 10,
-    "page": 5
+    "band": 13,
+    "page": 7
   },
-  "queue": [
-    {
-      "asin": "B0FXXVX44W",
-      "title": "كابتشينو 1 ستانلس ستيل سعة 600 ملى لتر H&k Art",
-      "image": "https://m.media-amazon.com/images/I/51aZgZRGtEL._AC_UL320_.jpg",
-      "main_price": 2043.95,
-      "list_price": null,
-      "secondary_price": 472.12,
-      "prelim_discount": 76.9
-    }
-  ],
+  "queue": [],
   "notified": {},
   "sweeps_completed": 36,
-  "blocked_streak": 5,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-12-19T21:39:16Z"
 }
