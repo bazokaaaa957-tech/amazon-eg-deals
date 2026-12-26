@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-26T14:25:19Z",
-    "status": "blocked",
-    "block_reason": "unexpected search page layout",
-    "last_success_at": "2026-12-26T07:14:34Z",
+    "updated_at": "2026-12-26T19:06:47Z",
+    "status": "ok",
+    "block_reason": null,
+    "last_success_at": "2026-12-26T19:06:47Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -11,16 +11,16 @@
       "discount_basis": "highest"
     },
     "run": {
-      "pages": 0,
-      "products": 0,
-      "candidates": 0,
-      "verified": 0,
-      "new_deals": 0,
-      "expired": 0,
+      "pages": 20,
+      "products": 875,
+      "candidates": 8,
+      "verified": 8,
+      "new_deals": 2,
+      "expired": 2,
       "alerts": 0
     },
     "sweep": {
-      "band": 9,
+      "band": 12,
       "bands": 15,
       "completed": 37,
       "last_completed_at": "2026-12-25T20:49:57Z"
@@ -41,7 +41,7 @@
       "reference_price": 1490.0,
       "discount": 92.3,
       "first_seen": "2026-12-02T15:50:16Z",
-      "last_checked": "2026-12-26T01:05:13Z"
+      "last_checked": "2026-12-26T19:06:37Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -89,7 +89,7 @@
       "reference_price": 1382.0,
       "discount": 89.9,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-26T01:05:16Z"
+      "last_checked": "2026-12-26T19:06:41Z"
     },
     {
       "asin": "B09LD5Y2MW",
@@ -169,7 +169,7 @@
       "reference_price": 823.0,
       "discount": 86.2,
       "first_seen": "2026-12-26T01:05:18Z",
-      "last_checked": "2026-12-26T01:05:18Z"
+      "last_checked": "2026-12-26T19:06:44Z"
     },
     {
       "asin": "B0FJ2KFK88",
@@ -313,7 +313,7 @@
       "reference_price": 342.0,
       "discount": 83.9,
       "first_seen": "2026-11-25T19:59:42Z",
-      "last_checked": "2026-12-26T01:05:20Z"
+      "last_checked": "2026-12-26T19:06:47Z"
     },
     {
       "asin": "B08Y96XHX8",
@@ -329,7 +329,39 @@
       "reference_price": 150.0,
       "discount": 83.8,
       "first_seen": "2026-11-17T00:26:52Z",
-      "last_checked": "2026-12-25T20:53:29Z"
+      "last_checked": "2026-12-26T19:06:22Z"
+    },
+    {
+      "asin": "B0CZJ3T8FN",
+      "title": "Banana Protection Storage Box, Safe Plastic with Air Holes, Cute Durable Holder - 3 Pcs Random Colors",
+      "image": "https://m.media-amazon.com/images/I/51BruYF-SxL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CZJ3T8FN?aod=1",
+      "price": 36.75,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 154.1,
+      "list_price": 225.0,
+      "reference_price": 225.0,
+      "discount": 83.7,
+      "first_seen": "2026-11-20T04:36:04Z",
+      "last_checked": "2026-12-26T19:06:25Z"
+    },
+    {
+      "asin": "B0CZXZKFL3",
+      "title": "Prosperplast Rato Case M flowerpot 77 cm mocca",
+      "image": "https://m.media-amazon.com/images/I/31v9GaoDcVL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CZXZKFL3?aod=1",
+      "price": 417.02,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 2528.0,
+      "list_price": null,
+      "reference_price": 2528.0,
+      "discount": 83.5,
+      "first_seen": "2026-12-26T19:05:15Z",
+      "last_checked": "2026-12-26T19:05:15Z"
     },
     {
       "asin": "B0FVWKL973",
@@ -348,20 +380,20 @@
       "last_checked": "2026-12-26T01:07:00Z"
     },
     {
-      "asin": "B0CZJ3T8FN",
-      "title": "Banana Protection Storage Box, Safe Plastic with Air Holes, Cute Durable Holder - 3 Pcs Random Colors",
-      "image": "https://m.media-amazon.com/images/I/51BruYF-SxL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CZJ3T8FN?aod=1",
-      "price": 38.38,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
+      "asin": "B0FHDX5QKR",
+      "title": "LUCKY Portable Heating Set 55 Degree Thermostatic Electronic Cup Warmer Ceramic Cup Warmer for Tea Coffee Milk Heating -…",
+      "image": "https://m.media-amazon.com/images/I/51iFdh20fEL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FHDX5QKR?aod=1",
+      "price": 119.37,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
-      "new_price": 154.1,
-      "list_price": 225.0,
-      "reference_price": 225.0,
-      "discount": 82.9,
-      "first_seen": "2026-11-20T04:36:04Z",
-      "last_checked": "2026-12-25T20:53:37Z"
+      "new_price": 695.0,
+      "list_price": null,
+      "reference_price": 695.0,
+      "discount": 82.8,
+      "first_seen": "2026-12-16T05:17:40Z",
+      "last_checked": "2026-12-26T19:06:17Z"
     },
     {
       "asin": "B091BVQ91K",
@@ -394,22 +426,6 @@
       "discount": 81.7,
       "first_seen": "2026-12-01T10:16:13Z",
       "last_checked": "2026-12-26T01:05:26Z"
-    },
-    {
-      "asin": "B0FHDX5QKR",
-      "title": "LUCKY Portable Heating Set 55 Degree Thermostatic Electronic Cup Warmer Ceramic Cup Warmer for Tea Coffee Milk Heating -…",
-      "image": "https://m.media-amazon.com/images/I/51iFdh20fEL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FHDX5QKR?aod=1",
-      "price": 130.08,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 695.0,
-      "list_price": null,
-      "reference_price": 695.0,
-      "discount": 81.3,
-      "first_seen": "2026-12-16T05:17:40Z",
-      "last_checked": "2026-12-25T20:53:09Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -457,7 +473,7 @@
       "reference_price": 252.0,
       "discount": 80.9,
       "first_seen": "2026-11-17T04:34:44Z",
-      "last_checked": "2026-12-25T20:53:43Z"
+      "last_checked": "2026-12-26T19:06:28Z"
     },
     {
       "asin": "B09DKG7M9J",
@@ -489,7 +505,7 @@
       "reference_price": 93.0,
       "discount": 80.7,
       "first_seen": "2026-11-17T00:27:24Z",
-      "last_checked": "2026-12-25T20:53:46Z"
+      "last_checked": "2026-12-26T19:06:30Z"
     },
     {
       "asin": "B0DFH6VTXM",
@@ -553,7 +569,7 @@
       "reference_price": 1299.0,
       "discount": 80.0,
       "first_seen": "2026-12-11T14:53:01Z",
-      "last_checked": "2026-12-26T01:06:22Z"
+      "last_checked": "2026-12-26T19:05:18Z"
     },
     {
       "asin": "B0DJFVH12D",
@@ -585,7 +601,7 @@
       "reference_price": 1299.85,
       "discount": 79.1,
       "first_seen": "2026-12-23T20:36:26Z",
-      "last_checked": "2026-12-26T01:06:25Z"
+      "last_checked": "2026-12-26T19:05:20Z"
     },
     {
       "asin": "B0BFG3PZKX",
@@ -681,7 +697,7 @@
       "reference_price": 331.2,
       "discount": 78.1,
       "first_seen": "2026-11-17T04:35:14Z",
-      "last_checked": "2026-12-25T20:52:44Z"
+      "last_checked": "2026-12-26T19:06:14Z"
     },
     {
       "asin": "B0CFY3WH8B",
@@ -729,7 +745,7 @@
       "reference_price": 2043.95,
       "discount": 76.9,
       "first_seen": "2026-12-23T20:36:31Z",
-      "last_checked": "2026-12-26T01:07:12Z"
+      "last_checked": "2026-12-26T19:05:23Z"
     },
     {
       "asin": "B00IOPJOV4",
@@ -809,7 +825,7 @@
       "reference_price": 779.0,
       "discount": 75.9,
       "first_seen": "2026-11-17T14:24:53Z",
-      "last_checked": "2026-12-25T20:53:13Z"
+      "last_checked": "2026-12-26T19:06:19Z"
     },
     {
       "asin": "B0BD63TK8P",
@@ -1100,20 +1116,20 @@
       "last_checked": "2026-12-26T01:05:55Z"
     },
     {
-      "asin": "B07NDXGSZX",
-      "title": "Other 5 Gallon Bottled Drinking Water Hand Press Manual Pump Dispenser",
-      "image": "https://m.media-amazon.com/images/I/419u1taZSPL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B07NDXGSZX?aod=1",
-      "price": 39.78,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
+      "asin": "B0DJN4Q674",
+      "title": "Compatible with Samsung Galaxy Watch 5 44mm Case Clear Hard PC Shockproof Anti-Scratch Protective Cover",
+      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJN4Q674?aod=1",
+      "price": 40.04,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
-      "new_price": 150.25,
+      "new_price": 151.88,
       "list_price": null,
-      "reference_price": 150.25,
-      "discount": 73.5,
-      "first_seen": "2026-12-19T21:40:41Z",
-      "last_checked": "2026-12-25T20:53:49Z"
+      "reference_price": 151.88,
+      "discount": 73.6,
+      "first_seen": "2026-12-16T15:45:11Z",
+      "last_checked": "2026-12-26T19:05:53Z"
     },
     {
       "asin": "B0G4JX51DZ",
@@ -1129,7 +1145,7 @@
       "reference_price": 95.62,
       "discount": 73.4,
       "first_seen": "2026-12-07T12:02:09Z",
-      "last_checked": "2026-12-25T20:52:06Z"
+      "last_checked": "2026-12-26T19:05:37Z"
     },
     {
       "asin": "B0FYKQLYK2",
@@ -1161,7 +1177,7 @@
       "reference_price": 118.53,
       "discount": 73.3,
       "first_seen": "2026-12-25T20:52:09Z",
-      "last_checked": "2026-12-25T20:52:09Z"
+      "last_checked": "2026-12-26T19:05:40Z"
     },
     {
       "asin": "B0DRN3MX1W",
@@ -1177,7 +1193,7 @@
       "reference_price": 167.0,
       "discount": 72.9,
       "first_seen": "2026-12-15T06:40:48Z",
-      "last_checked": "2026-12-25T20:52:11Z"
+      "last_checked": "2026-12-26T19:05:42Z"
     },
     {
       "asin": "B0DJK1SLCR",
@@ -1209,7 +1225,7 @@
       "reference_price": 160.36,
       "discount": 72.5,
       "first_seen": "2026-12-12T18:31:30Z",
-      "last_checked": "2026-12-25T20:52:14Z"
+      "last_checked": "2026-12-26T19:05:45Z"
     },
     {
       "asin": "B0FPBCMS48",
@@ -1225,7 +1241,23 @@
       "reference_price": 193.69,
       "discount": 72.4,
       "first_seen": "2026-12-16T17:38:45Z",
-      "last_checked": "2026-12-25T20:52:17Z"
+      "last_checked": "2026-12-26T19:05:48Z"
+    },
+    {
+      "asin": "B0BXXL4D3F",
+      "title": "Natural Beech Wood Honey Spoon Set, 5 Pieces, Family Size, Practical Design",
+      "image": "https://m.media-amazon.com/images/I/51fvmYJyd1L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0BXXL4D3F?aod=1",
+      "price": 73.25,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 265.0,
+      "list_price": null,
+      "reference_price": 265.0,
+      "discount": 72.4,
+      "first_seen": "2026-12-25T20:52:29Z",
+      "last_checked": "2026-12-26T19:05:59Z"
     },
     {
       "asin": "B091SWLP3F",
@@ -1241,23 +1273,23 @@
       "reference_price": 154.99,
       "discount": 72.3,
       "first_seen": "2026-12-25T20:52:20Z",
-      "last_checked": "2026-12-25T20:52:20Z"
+      "last_checked": "2026-12-26T19:05:50Z"
     },
     {
-      "asin": "B0DJN4Q674",
-      "title": "Compatible with Samsung Galaxy Watch 5 44mm Case Clear Hard PC Shockproof Anti-Scratch Protective Cover",
-      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DJN4Q674?aod=1",
-      "price": 42.3,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
+      "asin": "B0G82QCXBD",
+      "title": "Next Store Parquet and Floor Mop, Stylish Design with Stainless Handle and Microfiber Mop, Multi-Purpose for Cleaning Parquet, Porcelain, Ceramics Easily and Efficiently (Pink)",
+      "image": "https://m.media-amazon.com/images/I/51bublXJ9-L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0G82QCXBD?aod=1",
+      "price": 52.27,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 151.88,
+      "new_price": 189.02,
       "list_price": null,
-      "reference_price": 151.88,
-      "discount": 72.1,
-      "first_seen": "2026-12-16T15:45:11Z",
-      "last_checked": "2026-12-25T20:52:23Z"
+      "reference_price": 189.02,
+      "discount": 72.3,
+      "first_seen": "2026-12-20T06:10:52Z",
+      "last_checked": "2026-12-26T19:06:02Z"
     },
     {
       "asin": "B0BCZ51CN4",
@@ -1273,39 +1305,7 @@
       "reference_price": 99.0,
       "discount": 72.0,
       "first_seen": "2026-12-25T20:52:26Z",
-      "last_checked": "2026-12-25T20:52:26Z"
-    },
-    {
-      "asin": "B0G82QCXBD",
-      "title": "Next Store Parquet and Floor Mop, Stylish Design with Stainless Handle and Microfiber Mop, Multi-Purpose for Cleaning Parquet, Porcelain, Ceramics Easily and Efficiently (Pink)",
-      "image": "https://m.media-amazon.com/images/I/51bublXJ9-L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0G82QCXBD?aod=1",
-      "price": 53.12,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 189.02,
-      "list_price": null,
-      "reference_price": 189.02,
-      "discount": 71.9,
-      "first_seen": "2026-12-20T06:10:52Z",
-      "last_checked": "2026-12-25T20:52:33Z"
-    },
-    {
-      "asin": "B0BXXL4D3F",
-      "title": "Natural Beech Wood Honey Spoon Set, 5 Pieces, Family Size, Practical Design",
-      "image": "https://m.media-amazon.com/images/I/51fvmYJyd1L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BXXL4D3F?aod=1",
-      "price": 74.58,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 265.0,
-      "list_price": null,
-      "reference_price": 265.0,
-      "discount": 71.9,
-      "first_seen": "2026-12-25T20:52:29Z",
-      "last_checked": "2026-12-25T20:52:29Z"
+      "last_checked": "2026-12-26T19:05:56Z"
     },
     {
       "asin": "B0GQBSX2WG",
@@ -1321,7 +1321,7 @@
       "reference_price": 1415.62,
       "discount": 71.7,
       "first_seen": "2026-12-23T20:36:43Z",
-      "last_checked": "2026-12-26T01:06:41Z"
+      "last_checked": "2026-12-26T19:05:26Z"
     },
     {
       "asin": "B07G8CRZ87",
@@ -1337,7 +1337,7 @@
       "reference_price": 110.0,
       "discount": 71.6,
       "first_seen": "2026-12-25T20:52:36Z",
-      "last_checked": "2026-12-25T20:52:36Z"
+      "last_checked": "2026-12-26T19:06:05Z"
     },
     {
       "asin": "B0CB4RHN27",
@@ -1369,7 +1369,7 @@
       "reference_price": 151.88,
       "discount": 71.3,
       "first_seen": "2026-11-17T00:27:48Z",
-      "last_checked": "2026-12-25T20:52:38Z"
+      "last_checked": "2026-12-26T19:06:08Z"
     },
     {
       "asin": "B07DN6C39Y",
@@ -1404,22 +1404,6 @@
       "last_checked": "2026-12-26T01:06:03Z"
     },
     {
-      "asin": "B08DXJ7N2G",
-      "title": "POCADOM Lace Doilies, 100 Pieces 7.5\" Round Decorative Placemats for Cake, Desert, Wedding, Tableware Decoration (Assorted Colors)",
-      "image": "https://m.media-amazon.com/images/I/71ygfJS-Q4L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B08DXJ7N2G?aod=1",
-      "price": 70.76,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 245.0,
-      "list_price": null,
-      "reference_price": 245.0,
-      "discount": 71.1,
-      "first_seen": "2026-12-20T06:10:49Z",
-      "last_checked": "2026-12-25T20:52:41Z"
-    },
-    {
       "asin": "B0H8TGKL6R",
       "title": "Next Store 4 Tier Shoe Cabinet with Dust Cover with 8 Hooks Hanging Stand",
       "image": "https://m.media-amazon.com/images/I/41gU4M8lc9L._AC_UL320_.jpg",
@@ -1433,7 +1417,7 @@
       "reference_price": 1649.9,
       "discount": 71.1,
       "first_seen": "2026-12-15T16:12:24Z",
-      "last_checked": "2026-12-26T01:06:38Z"
+      "last_checked": "2026-12-26T19:05:30Z"
     },
     {
       "asin": "B0CPJDVFV3",
@@ -1513,7 +1497,7 @@
       "reference_price": 1098.0,
       "discount": 70.4,
       "first_seen": "2026-12-11T14:52:58Z",
-      "last_checked": "2026-12-25T20:52:49Z"
+      "last_checked": "2026-12-26T19:05:32Z"
     },
     {
       "asin": "B0BTT9P35G",
@@ -1546,6 +1530,22 @@
       "discount": 70.2,
       "first_seen": "2026-12-26T07:13:23Z",
       "last_checked": "2026-12-26T07:13:23Z"
+    },
+    {
+      "asin": "B0FDBJDFSN",
+      "title": "HA Men's Leather Flat Slippers With Golden ornament -5014",
+      "image": "https://m.media-amazon.com/images/I/41BMl5ItnrL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FDBJDFSN?aod=1",
+      "price": 257.35,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 862.5,
+      "list_price": null,
+      "reference_price": 862.5,
+      "discount": 70.2,
+      "first_seen": "2026-12-26T19:05:35Z",
+      "last_checked": "2026-12-26T19:05:35Z"
     }
   ]
 }
