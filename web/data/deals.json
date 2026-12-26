@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-26T01:07:30Z",
+    "updated_at": "2026-12-26T07:14:34Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-12-26T01:07:30Z",
+    "last_success_at": "2026-12-26T07:14:34Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -13,14 +13,14 @@
     "run": {
       "pages": 20,
       "products": 870,
-      "candidates": 24,
-      "verified": 24,
-      "new_deals": 6,
-      "expired": 4,
+      "candidates": 9,
+      "verified": 9,
+      "new_deals": 3,
+      "expired": 1,
       "alerts": 0
     },
     "sweep": {
-      "band": 6,
+      "band": 9,
       "bands": 15,
       "completed": 37,
       "last_completed_at": "2026-12-25T20:49:57Z"
@@ -57,7 +57,7 @@
       "reference_price": 458.6,
       "discount": 90.6,
       "first_seen": "2026-11-17T04:34:07Z",
-      "last_checked": "2026-12-25T20:50:51Z"
+      "last_checked": "2026-12-26T07:13:32Z"
     },
     {
       "asin": "B0BLN5VD8W",
@@ -73,7 +73,7 @@
       "reference_price": 220.0,
       "discount": 90.6,
       "first_seen": "2026-11-19T15:35:03Z",
-      "last_checked": "2026-12-25T20:50:48Z"
+      "last_checked": "2026-12-26T07:13:28Z"
     },
     {
       "asin": "0241583160",
@@ -121,7 +121,23 @@
       "reference_price": 295.0,
       "discount": 88.1,
       "first_seen": "2026-12-19T21:39:49Z",
-      "last_checked": "2026-12-25T20:50:55Z"
+      "last_checked": "2026-12-26T07:13:35Z"
+    },
+    {
+      "asin": "B00BXZT6UG",
+      "title": "Bama Rondine Adjustable Balcony Box With Water Reservoir 60 Cm 30218 Red Brown, Made In Italy",
+      "image": "https://m.media-amazon.com/images/I/31kl2hQyqaL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B00BXZT6UG?aod=1",
+      "price": 179.01,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 1364.21,
+      "list_price": null,
+      "reference_price": 1364.21,
+      "discount": 86.9,
+      "first_seen": "2026-12-26T07:12:58Z",
+      "last_checked": "2026-12-26T07:12:58Z"
     },
     {
       "asin": "B08T7P3J1S",
@@ -137,7 +153,7 @@
       "reference_price": 1996.92,
       "discount": 86.2,
       "first_seen": "2026-12-23T20:36:20Z",
-      "last_checked": "2026-12-26T01:06:19Z"
+      "last_checked": "2026-12-26T07:13:01Z"
     },
     {
       "asin": "B09M71QK5B",
@@ -169,7 +185,7 @@
       "reference_price": 118.94,
       "discount": 86.0,
       "first_seen": "2026-11-17T00:26:58Z",
-      "last_checked": "2026-12-25T20:50:57Z"
+      "last_checked": "2026-12-26T07:13:38Z"
     },
     {
       "asin": "B00I3DKOKM",
@@ -188,22 +204,6 @@
       "last_checked": "2026-12-26T01:07:08Z"
     },
     {
-      "asin": "B0BDLXDKBQ",
-      "title": "Yrzper Compatible with Apple Watch Ultra 49mm Hard PC Case Cover Resistant Impact Shockproof Protective All-Around Edge Protective PC Hard Bumper Cover Face for Apple Watch Ultra 49mm (Star Color)",
-      "image": "https://m.media-amazon.com/images/I/71WfJQcwSuL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BDLXDKBQ?aod=1",
-      "price": 68.58,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 473.0,
-      "list_price": null,
-      "reference_price": 473.0,
-      "discount": 85.5,
-      "first_seen": "2026-12-20T06:09:22Z",
-      "last_checked": "2026-12-25T20:50:59Z"
-    },
-    {
       "asin": "B09HS5H4G4",
       "title": "Tensea for iPhone 13 Pro - iPhone 13 Pro Max Camera Lens Protector, 9H Tempered Glass Camera Cover Screen Protector Metal Individual Ring for iPhone 13Pro 6.1 inch iPhone 13 ProMax 6.7 inch 2021",
       "image": "https://m.media-amazon.com/images/I/71E-lnrx6dL._AC_UL320_.jpg",
@@ -217,7 +217,7 @@
       "reference_price": 259.0,
       "discount": 85.0,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-25T20:51:01Z"
+      "last_checked": "2026-12-26T07:13:43Z"
     },
     {
       "asin": "B09FZYP7DV",
@@ -233,7 +233,7 @@
       "reference_price": 295.89,
       "discount": 84.5,
       "first_seen": "2026-12-02T15:50:44Z",
-      "last_checked": "2026-12-25T20:51:05Z"
+      "last_checked": "2026-12-26T07:13:46Z"
     },
     {
       "asin": "B0GJMN88P9",
@@ -249,7 +249,7 @@
       "reference_price": 235.01,
       "discount": 84.4,
       "first_seen": "2026-11-20T04:36:21Z",
-      "last_checked": "2026-12-25T20:51:08Z"
+      "last_checked": "2026-12-26T07:13:50Z"
     },
     {
       "asin": "B07WRBDXZ8",
@@ -265,7 +265,7 @@
       "reference_price": 335.77,
       "discount": 84.0,
       "first_seen": "2026-11-27T04:06:35Z",
-      "last_checked": "2026-12-25T20:51:13Z"
+      "last_checked": "2026-12-26T07:13:55Z"
     },
     {
       "asin": "B0D818XL29",
@@ -281,7 +281,7 @@
       "reference_price": 265.0,
       "discount": 84.0,
       "first_seen": "2026-12-15T00:49:32Z",
-      "last_checked": "2026-12-25T20:51:10Z"
+      "last_checked": "2026-12-26T07:13:52Z"
     },
     {
       "asin": "B0DJFT654B",
@@ -297,7 +297,7 @@
       "reference_price": 168.75,
       "discount": 83.9,
       "first_seen": "2026-12-02T01:16:10Z",
-      "last_checked": "2026-12-25T20:51:16Z"
+      "last_checked": "2026-12-26T07:13:58Z"
     },
     {
       "asin": "B0965LVXJ7",
@@ -441,7 +441,7 @@
       "reference_price": 170.73,
       "discount": 81.0,
       "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-25T20:51:24Z"
+      "last_checked": "2026-12-26T07:14:01Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -473,7 +473,7 @@
       "reference_price": 680.0,
       "discount": 80.7,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-25T20:53:03Z"
+      "last_checked": "2026-12-26T07:13:04Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -537,7 +537,7 @@
       "reference_price": 41.0,
       "discount": 80.4,
       "first_seen": "2026-11-22T17:44:53Z",
-      "last_checked": "2026-12-25T20:51:28Z"
+      "last_checked": "2026-12-26T07:14:03Z"
     },
     {
       "asin": "B0D9GY5MP8",
@@ -601,7 +601,7 @@
       "reference_price": 128.0,
       "discount": 79.0,
       "first_seen": "2026-12-19T21:40:17Z",
-      "last_checked": "2026-12-25T20:51:33Z"
+      "last_checked": "2026-12-26T07:14:09Z"
     },
     {
       "asin": "B0D5MHJND8",
@@ -617,7 +617,7 @@
       "reference_price": 187.31,
       "discount": 78.8,
       "first_seen": "2026-11-20T04:36:58Z",
-      "last_checked": "2026-12-25T20:51:36Z"
+      "last_checked": "2026-12-26T07:14:11Z"
     },
     {
       "asin": "B0F8C3KKCM",
@@ -633,7 +633,7 @@
       "reference_price": 230.0,
       "discount": 78.7,
       "first_seen": "2026-12-06T10:32:30Z",
-      "last_checked": "2026-12-25T20:51:30Z"
+      "last_checked": "2026-12-26T07:14:06Z"
     },
     {
       "asin": "B0FY6XC69T",
@@ -732,6 +732,22 @@
       "last_checked": "2026-12-26T01:07:12Z"
     },
     {
+      "asin": "B00IOPJOV4",
+      "title": "Bama Storage Container - 24L, Multi-Color, Lightweight (Made in Italy)",
+      "image": "https://m.media-amazon.com/images/I/41jQv5Zn5fL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B00IOPJOV4?aod=1",
+      "price": 166.73,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 713.57,
+      "list_price": null,
+      "reference_price": 713.57,
+      "discount": 76.6,
+      "first_seen": "2026-12-26T07:13:07Z",
+      "last_checked": "2026-12-26T07:13:07Z"
+    },
+    {
       "asin": "B091KSFYK3",
       "title": "enjoy cooking time Cartoon Wall Sticker Personality Creative Restaurant Kitchen Cabinet Tile Glass Waterproof Sticker",
       "image": "https://m.media-amazon.com/images/I/51S5Co1ojbL._AC_UL320_.jpg",
@@ -745,7 +761,7 @@
       "reference_price": 193.08,
       "discount": 76.4,
       "first_seen": "2026-12-11T11:12:54Z",
-      "last_checked": "2026-12-25T20:51:39Z"
+      "last_checked": "2026-12-26T07:14:14Z"
     },
     {
       "asin": "B0DJFSR4CT",
@@ -761,7 +777,7 @@
       "reference_price": 158.71,
       "discount": 76.2,
       "first_seen": "2026-12-06T22:51:03Z",
-      "last_checked": "2026-12-25T20:51:43Z"
+      "last_checked": "2026-12-26T07:14:17Z"
     },
     {
       "asin": "B0CLBKPD3D",
@@ -778,22 +794,6 @@
       "discount": 76.2,
       "first_seen": "2026-12-11T11:12:25Z",
       "last_checked": "2026-12-26T01:05:41Z"
-    },
-    {
-      "asin": "B0DN7SR4C9",
-      "title": "Tile Mop Introducing the Ultimate 2-in-1 Cleaning System: the Self-Wringing Spin Mop features a versatile 360-degree rotating head, designed for cleaning floors, walls, bathrooms",
-      "image": "https://m.media-amazon.com/images/I/518tISrkbkL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DN7SR4C9?aod=1",
-      "price": 58.87,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 246.48,
-      "list_price": null,
-      "reference_price": 246.48,
-      "discount": 76.1,
-      "first_seen": "2026-12-25T20:51:46Z",
-      "last_checked": "2026-12-25T20:51:46Z"
     },
     {
       "asin": "B0D4BWDG51",
@@ -825,7 +825,7 @@
       "reference_price": 1029.0,
       "discount": 75.8,
       "first_seen": "2026-11-17T14:24:51Z",
-      "last_checked": "2026-12-26T01:06:31Z"
+      "last_checked": "2026-12-26T07:13:10Z"
     },
     {
       "asin": "B0B7GBJ2CZ",
@@ -841,7 +841,7 @@
       "reference_price": 275.78,
       "discount": 75.8,
       "first_seen": "2026-12-11T11:13:00Z",
-      "last_checked": "2026-12-25T20:51:49Z"
+      "last_checked": "2026-12-26T07:14:23Z"
     },
     {
       "asin": "B0C8TQXV4W",
@@ -873,7 +873,7 @@
       "reference_price": 150.0,
       "discount": 75.4,
       "first_seen": "2026-11-17T00:27:15Z",
-      "last_checked": "2026-12-25T20:51:53Z"
+      "last_checked": "2026-12-26T07:14:29Z"
     },
     {
       "asin": "B0BTTBMNJ7",
@@ -889,7 +889,7 @@
       "reference_price": 1112.64,
       "discount": 74.9,
       "first_seen": "2026-12-23T20:36:28Z",
-      "last_checked": "2026-12-26T01:06:28Z"
+      "last_checked": "2026-12-26T07:13:13Z"
     },
     {
       "asin": "B0BNM3DBN1",
@@ -905,7 +905,7 @@
       "reference_price": 57.85,
       "discount": 74.9,
       "first_seen": "2026-12-25T20:52:00Z",
-      "last_checked": "2026-12-25T20:52:00Z"
+      "last_checked": "2026-12-26T07:14:31Z"
     },
     {
       "asin": "B0FD7WV6KF",
@@ -938,6 +938,22 @@
       "discount": 74.4,
       "first_seen": "2026-12-11T12:59:30Z",
       "last_checked": "2026-12-26T01:05:47Z"
+    },
+    {
+      "asin": "B0DZ74X2L6",
+      "title": "Oppo Reno 13 Phone Case - Camel Leather Back Case - Heavy Duty Protection",
+      "image": "https://m.media-amazon.com/images/I/615vcNIdAeL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DZ74X2L6?aod=1",
+      "price": 44.82,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 175.0,
+      "list_price": null,
+      "reference_price": 175.0,
+      "discount": 74.4,
+      "first_seen": "2026-12-15T00:50:40Z",
+      "last_checked": "2026-12-26T07:14:25Z"
     },
     {
       "asin": "B091JFWFGN",
@@ -988,6 +1004,22 @@
       "last_checked": "2026-12-26T01:05:52Z"
     },
     {
+      "asin": "B0DN7SR4C9",
+      "title": "Tile Mop Introducing the Ultimate 2-in-1 Cleaning System: the Self-Wringing Spin Mop features a versatile 360-degree rotating head, designed for cleaning floors, walls, bathrooms",
+      "image": "https://m.media-amazon.com/images/I/518tISrkbkL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DN7SR4C9?aod=1",
+      "price": 58.87,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
+      "seller": "Amazon Resale",
+      "new_price": 226.76,
+      "list_price": null,
+      "reference_price": 226.76,
+      "discount": 74.0,
+      "first_seen": "2026-12-25T20:51:46Z",
+      "last_checked": "2026-12-26T07:14:20Z"
+    },
+    {
       "asin": "B00ECEVFFO",
       "title": "SanDisk Extreme PRO CF 160MB/s 64 GB VPG 65, UDMA 7",
       "image": "https://m.media-amazon.com/images/I/71gzKBG5mPL._AC_UL320_.jpg",
@@ -1017,7 +1049,7 @@
       "reference_price": 499.0,
       "discount": 73.9,
       "first_seen": "2026-12-15T06:40:42Z",
-      "last_checked": "2026-12-25T20:53:24Z"
+      "last_checked": "2026-12-26T07:13:17Z"
     },
     {
       "asin": "B0DRT8DNDZ",
@@ -1033,7 +1065,7 @@
       "reference_price": 191.95,
       "discount": 73.9,
       "first_seen": "2026-12-12T19:55:05Z",
-      "last_checked": "2026-12-25T20:52:03Z"
+      "last_checked": "2026-12-26T07:14:34Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1100,6 +1132,22 @@
       "last_checked": "2026-12-25T20:52:06Z"
     },
     {
+      "asin": "B0FYKQLYK2",
+      "title": "Crystal Glass Tumblers, Square Textured, Set of 6 Drinking Glasses .A2",
+      "image": "https://m.media-amazon.com/images/I/71+B49bw9CL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0FYKQLYK2?aod=1",
+      "price": 199.21,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 750.0,
+      "list_price": null,
+      "reference_price": 750.0,
+      "discount": 73.4,
+      "first_seen": "2026-12-15T09:03:37Z",
+      "last_checked": "2026-12-26T07:13:26Z"
+    },
+    {
       "asin": "B0DPVF59WL",
       "title": "Zubitech Samsung Galaxy S25 Plus Clear Magnetic Cover | Mag Safe Compatible | Clear Hard Back Case | Shockproof Silicone Frame Edge Bumper | Slim Transparent Case for Samsung Galaxy S25 Plus",
       "image": "https://m.media-amazon.com/images/I/61s-T7BRSBL._AC_UL320_.jpg",
@@ -1130,22 +1178,6 @@
       "discount": 72.9,
       "first_seen": "2026-12-15T06:40:48Z",
       "last_checked": "2026-12-25T20:52:11Z"
-    },
-    {
-      "asin": "B0DZ74X2L6",
-      "title": "Oppo Reno 13 Phone Case - Camel Leather Back Case - Heavy Duty Protection",
-      "image": "https://m.media-amazon.com/images/I/615vcNIdAeL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DZ74X2L6?aod=1",
-      "price": 47.72,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 175.0,
-      "list_price": null,
-      "reference_price": 175.0,
-      "discount": 72.7,
-      "first_seen": "2026-12-15T00:50:40Z",
-      "last_checked": "2026-12-25T20:51:51Z"
     },
     {
       "asin": "B0DJK1SLCR",
@@ -1226,22 +1258,6 @@
       "discount": 72.1,
       "first_seen": "2026-12-16T15:45:11Z",
       "last_checked": "2026-12-25T20:52:23Z"
-    },
-    {
-      "asin": "B0FYKQLYK2",
-      "title": "Crystal Glass Tumblers, Square Textured, Set of 6 Drinking Glasses .A2",
-      "image": "https://m.media-amazon.com/images/I/71+B49bw9CL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0FYKQLYK2?aod=1",
-      "price": 209.72,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 750.0,
-      "list_price": null,
-      "reference_price": 750.0,
-      "discount": 72.0,
-      "first_seen": "2026-12-15T09:03:37Z",
-      "last_checked": "2026-12-25T07:38:13Z"
     },
     {
       "asin": "B0BCZ51CN4",
@@ -1513,7 +1529,23 @@
       "reference_price": 835.0,
       "discount": 70.2,
       "first_seen": "2026-12-23T20:36:46Z",
-      "last_checked": "2026-12-26T01:06:44Z"
+      "last_checked": "2026-12-26T07:13:20Z"
+    },
+    {
+      "asin": "B0DLTJCBLZ",
+      "title": "V VOLT Leather Flip Case Hard PC Frame Cover Compatible with Samsung Galaxy Z Fold4, PU Leather Case Full Body Protection Front and Back (dark green)",
+      "image": "https://m.media-amazon.com/images/I/71kaD0U8SrL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DLTJCBLZ?aod=1",
+      "price": 206.77,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 693.0,
+      "list_price": null,
+      "reference_price": 693.0,
+      "discount": 70.2,
+      "first_seen": "2026-12-26T07:13:23Z",
+      "last_checked": "2026-12-26T07:13:23Z"
     }
   ]
 }
