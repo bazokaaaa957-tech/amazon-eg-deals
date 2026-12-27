@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-27T16:36:56Z",
+    "updated_at": "2026-12-27T21:00:52Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2026-12-27T16:36:56Z",
+    "last_success_at": "2026-12-27T21:00:52Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -12,15 +12,15 @@
     },
     "run": {
       "pages": 20,
-      "products": 870,
-      "candidates": 12,
-      "verified": 12,
-      "new_deals": 1,
-      "expired": 0,
+      "products": 884,
+      "candidates": 4,
+      "verified": 4,
+      "new_deals": 0,
+      "expired": 1,
       "alerts": 0
     },
     "sweep": {
-      "band": 10,
+      "band": 13,
       "bands": 15,
       "completed": 38,
       "last_completed_at": "2026-12-26T22:45:26Z"
@@ -41,7 +41,7 @@
       "reference_price": 1490.0,
       "discount": 92.3,
       "first_seen": "2026-12-02T15:50:16Z",
-      "last_checked": "2026-12-27T09:22:51Z"
+      "last_checked": "2026-12-27T21:00:26Z"
     },
     {
       "asin": "0241583160",
@@ -57,7 +57,7 @@
       "reference_price": 1382.0,
       "discount": 91.0,
       "first_seen": "2026-11-17T14:24:41Z",
-      "last_checked": "2026-12-27T09:22:54Z"
+      "last_checked": "2026-12-27T21:00:28Z"
     },
     {
       "asin": "B0D49G7BNR",
@@ -140,22 +140,6 @@
       "last_checked": "2026-12-27T16:35:17Z"
     },
     {
-      "asin": "B09M71QK5B",
-      "title": "Soft Closure Drawer Rail, Silent Buffer Rail, 3 Fold Full Extension, for Furniture Drawers",
-      "image": "https://m.media-amazon.com/images/I/51NCt3ea99L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B09M71QK5B?aod=1",
-      "price": 113.32,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 823.0,
-      "list_price": null,
-      "reference_price": 823.0,
-      "discount": 86.2,
-      "first_seen": "2026-12-26T01:05:18Z",
-      "last_checked": "2026-12-27T09:22:56Z"
-    },
-    {
       "asin": "B0FJ2KFK88",
       "title": "Next Store Number Birthday Candle – Elegant Design Birthday Cake Decorating Wax – Perfect for All Ages and Occasions (0)",
       "image": "https://m.media-amazon.com/images/I/51sbufYOQ9L._AC_UL320_.jpg",
@@ -185,7 +169,7 @@
       "reference_price": 3951.21,
       "discount": 85.8,
       "first_seen": "2026-12-19T18:17:23Z",
-      "last_checked": "2026-12-27T09:23:58Z"
+      "last_checked": "2026-12-27T20:59:31Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -201,7 +185,7 @@
       "reference_price": 259.0,
       "discount": 85.6,
       "first_seen": "2026-11-22T20:47:06Z",
-      "last_checked": "2026-12-27T02:31:39Z"
+      "last_checked": "2026-12-27T21:00:14Z"
     },
     {
       "asin": "B0D818XL29",
@@ -217,7 +201,7 @@
       "reference_price": 265.0,
       "discount": 84.7,
       "first_seen": "2026-12-15T00:49:32Z",
-      "last_checked": "2026-12-27T02:31:42Z"
+      "last_checked": "2026-12-27T21:00:18Z"
     },
     {
       "asin": "B09FZYP7DV",
@@ -345,7 +329,7 @@
       "reference_price": 2528.0,
       "discount": 83.5,
       "first_seen": "2026-12-26T19:05:15Z",
-      "last_checked": "2026-12-27T02:31:48Z"
+      "last_checked": "2026-12-27T20:59:34Z"
     },
     {
       "asin": "B0FVWKL973",
@@ -409,7 +393,7 @@
       "reference_price": 599.0,
       "discount": 81.8,
       "first_seen": "2026-11-17T14:24:56Z",
-      "last_checked": "2026-12-27T09:23:05Z"
+      "last_checked": "2026-12-27T21:00:40Z"
     },
     {
       "asin": "B0G262S77Z",
@@ -425,7 +409,7 @@
       "reference_price": 506.76,
       "discount": 81.8,
       "first_seen": "2026-11-17T05:34:44Z",
-      "last_checked": "2026-12-27T09:23:02Z"
+      "last_checked": "2026-12-27T21:00:38Z"
     },
     {
       "asin": "B091CRQQBY",
@@ -441,7 +425,7 @@
       "reference_price": 497.4,
       "discount": 81.7,
       "first_seen": "2026-12-01T10:16:13Z",
-      "last_checked": "2026-12-27T09:22:59Z"
+      "last_checked": "2026-12-27T21:00:35Z"
     },
     {
       "asin": "B0DFH6VTXM",
@@ -505,7 +489,7 @@
       "reference_price": 680.0,
       "discount": 80.7,
       "first_seen": "2026-11-17T14:24:47Z",
-      "last_checked": "2026-12-27T09:23:07Z"
+      "last_checked": "2026-12-27T21:00:44Z"
     },
     {
       "asin": "B0CF9DK8L3",
@@ -601,7 +585,7 @@
       "reference_price": 250.0,
       "discount": 79.3,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-27T02:31:00Z"
+      "last_checked": "2026-12-27T21:00:00Z"
     },
     {
       "asin": "B0C5JSL91K",
@@ -729,7 +713,7 @@
       "reference_price": 2043.95,
       "discount": 76.9,
       "first_seen": "2026-12-23T20:36:31Z",
-      "last_checked": "2026-12-27T02:31:55Z"
+      "last_checked": "2026-12-27T20:59:37Z"
     },
     {
       "asin": "B00IOPJOV4",
@@ -780,6 +764,22 @@
       "last_checked": "2026-12-27T16:36:24Z"
     },
     {
+      "asin": "B0C8TQXV4W",
+      "title": "UGREEN for iPhone 15 Pro Max 6.7 inch With Easy Install Kit",
+      "image": "https://m.media-amazon.com/images/I/710MOUKRYDL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0C8TQXV4W?aod=1",
+      "price": 112.03,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 140.0,
+      "list_price": 468.0,
+      "reference_price": 468.0,
+      "discount": 76.1,
+      "first_seen": "2026-12-07T13:23:39Z",
+      "last_checked": "2026-12-27T21:00:46Z"
+    },
+    {
       "asin": "B0D4BWDG51",
       "title": "BasketBall Size 5, Multi Color",
       "image": "https://m.media-amazon.com/images/I/819TffIOacL._AC_UL320_.jpg",
@@ -826,22 +826,6 @@
       "discount": 75.8,
       "first_seen": "2026-12-11T11:13:00Z",
       "last_checked": "2026-12-27T16:36:27Z"
-    },
-    {
-      "asin": "B0C8TQXV4W",
-      "title": "UGREEN for iPhone 15 Pro Max 6.7 inch With Easy Install Kit",
-      "image": "https://m.media-amazon.com/images/I/710MOUKRYDL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0C8TQXV4W?aod=1",
-      "price": 113.94,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 140.0,
-      "list_price": 468.0,
-      "reference_price": 468.0,
-      "discount": 75.7,
-      "first_seen": "2026-12-07T13:23:39Z",
-      "last_checked": "2026-12-27T09:23:10Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -905,7 +889,7 @@
       "reference_price": 132.2,
       "discount": 74.5,
       "first_seen": "2026-12-04T01:43:24Z",
-      "last_checked": "2026-12-27T02:31:03Z"
+      "last_checked": "2026-12-27T21:00:03Z"
     },
     {
       "asin": "B0CRBCH4MB",
@@ -921,7 +905,7 @@
       "reference_price": 570.0,
       "discount": 74.4,
       "first_seen": "2026-12-11T12:59:30Z",
-      "last_checked": "2026-12-27T09:23:13Z"
+      "last_checked": "2026-12-27T21:00:50Z"
     },
     {
       "asin": "B0DZ74X2L6",
@@ -953,7 +937,7 @@
       "reference_price": 385.99,
       "discount": 74.3,
       "first_seen": "2026-12-01T10:16:08Z",
-      "last_checked": "2026-12-27T09:23:15Z"
+      "last_checked": "2026-12-27T21:00:52Z"
     },
     {
       "asin": "B0FB9G7MX6",
@@ -1049,7 +1033,7 @@
       "reference_price": 499.0,
       "discount": 73.9,
       "first_seen": "2026-12-15T06:40:42Z",
-      "last_checked": "2026-12-27T02:31:26Z"
+      "last_checked": "2026-12-27T21:00:09Z"
     },
     {
       "asin": "B0DRT8DNDZ",
@@ -1129,7 +1113,7 @@
       "reference_price": 750.0,
       "discount": 73.4,
       "first_seen": "2026-12-15T09:03:37Z",
-      "last_checked": "2026-12-27T02:31:34Z"
+      "last_checked": "2026-12-27T21:00:12Z"
     },
     {
       "asin": "B0DPVF59WL",
@@ -1193,7 +1177,7 @@
       "reference_price": 202.5,
       "discount": 72.6,
       "first_seen": "2026-11-17T00:26:47Z",
-      "last_checked": "2026-12-27T02:31:05Z"
+      "last_checked": "2026-12-27T21:00:06Z"
     },
     {
       "asin": "B0D817ZFQM",
@@ -1241,7 +1225,7 @@
       "reference_price": 154.99,
       "discount": 72.3,
       "first_seen": "2026-12-25T20:52:20Z",
-      "last_checked": "2026-12-27T02:30:38Z"
+      "last_checked": "2026-12-27T20:59:43Z"
     },
     {
       "asin": "B0G82QCXBD",
@@ -1257,7 +1241,7 @@
       "reference_price": 189.02,
       "discount": 72.3,
       "first_seen": "2026-12-20T06:10:52Z",
-      "last_checked": "2026-12-27T02:30:46Z"
+      "last_checked": "2026-12-27T20:59:49Z"
     },
     {
       "asin": "B0C3GZWM46",
@@ -1273,7 +1257,7 @@
       "reference_price": 125.69,
       "discount": 72.3,
       "first_seen": "2026-12-26T01:06:12Z",
-      "last_checked": "2026-12-27T02:30:43Z"
+      "last_checked": "2026-12-27T20:59:46Z"
     },
     {
       "asin": "B0C6DTC5LN",
@@ -1289,7 +1273,7 @@
       "reference_price": 237.34,
       "discount": 72.1,
       "first_seen": "2026-12-27T02:30:49Z",
-      "last_checked": "2026-12-27T02:30:49Z"
+      "last_checked": "2026-12-27T20:59:52Z"
     },
     {
       "asin": "B0BCZ51CN4",
@@ -1321,7 +1305,7 @@
       "reference_price": 1415.62,
       "discount": 71.7,
       "first_seen": "2026-12-23T20:36:43Z",
-      "last_checked": "2026-12-27T02:31:57Z"
+      "last_checked": "2026-12-27T20:59:39Z"
     },
     {
       "asin": "B091D3FSZM",
@@ -1337,7 +1321,7 @@
       "reference_price": 117.99,
       "discount": 71.7,
       "first_seen": "2026-12-27T02:30:54Z",
-      "last_checked": "2026-12-27T02:30:54Z"
+      "last_checked": "2026-12-27T20:59:55Z"
     },
     {
       "asin": "B07G8CRZ87",
@@ -1353,7 +1337,7 @@
       "reference_price": 110.0,
       "discount": 71.6,
       "first_seen": "2026-12-25T20:52:36Z",
-      "last_checked": "2026-12-27T02:30:57Z"
+      "last_checked": "2026-12-27T20:59:57Z"
     },
     {
       "asin": "B0CB4RHN27",
@@ -1449,7 +1433,7 @@
       "reference_price": 1649.9,
       "discount": 71.1,
       "first_seen": "2026-12-15T16:12:24Z",
-      "last_checked": "2026-12-27T02:31:59Z"
+      "last_checked": "2026-12-27T21:00:20Z"
     },
     {
       "asin": "B0CPJDVFV3",
@@ -1529,7 +1513,7 @@
       "reference_price": 1098.0,
       "discount": 70.4,
       "first_seen": "2026-12-11T14:52:58Z",
-      "last_checked": "2026-12-27T02:32:02Z"
+      "last_checked": "2026-12-27T21:00:22Z"
     },
     {
       "asin": "B0BTT9P35G",
