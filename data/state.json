@@ -1,11 +1,75 @@
 {
   "cursor": {
-    "band": 1,
-    "page": 3
+    "band": 4,
+    "page": 2
   },
-  "queue": [],
+  "queue": [
+    {
+      "asin": "B0G82QCXBD",
+      "title": "Next Store Parquet and Floor Mop, Stylish Design with Stainless Handle and Microfiber Mop, Multi-Purpose for Cleaning Parquet, Porcelain, Ceramics Easily and Efficiently (Pink)",
+      "image": "https://m.media-amazon.com/images/I/51bublXJ9-L._AC_UL320_.jpg",
+      "main_price": 185.65,
+      "list_price": null,
+      "secondary_price": 52.27,
+      "prelim_discount": 71.8
+    },
+    {
+      "asin": "B0DJN4BN12",
+      "title": "Next Store Compatible with Samsung Galaxy Watch 7 40mm Case Hard PC Edge with Tempered Glass Cover Shockproof Anti-Scratch - Men and Women (Clear)",
+      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
+      "main_price": 151.88,
+      "list_price": null,
+      "secondary_price": 43.53,
+      "prelim_discount": 71.3
+    },
+    {
+      "asin": "B0DPVF59WL",
+      "title": "Zubitech Samsung Galaxy S25 Plus Clear Magnetic Cover | Mag Safe Compatible | Clear Hard Back Case | Shockproof Silicone Frame Edge Bumper | Slim Transparent Case for Samsung Galaxy S25 Plus",
+      "image": "https://m.media-amazon.com/images/I/61s-T7BRSBL._AC_UL320_.jpg",
+      "main_price": 106.68,
+      "list_price": null,
+      "secondary_price": 30.68,
+      "prelim_discount": 71.2
+    },
+    {
+      "asin": "B0F8W3YR1P",
+      "title": "Next Store Swim Goggles - (Multicoloured/Unisex/Adjustable Size) Anti Fog UV Swimming Goggles with Ear Plugs and Nose Clip",
+      "image": "https://m.media-amazon.com/images/I/71-xpGBamAL._AC_UL320_.jpg",
+      "main_price": 104.07,
+      "list_price": null,
+      "secondary_price": 30.12,
+      "prelim_discount": 71.1
+    },
+    {
+      "asin": "B09DG6Z3RW",
+      "title": "QING PU2021 Crystal Table Lamp - Romantic Led Crystal Diamond Table Lamps Touch Color Changing Light, Acrylic Rechargeable Modern Style Bedside Lamp for Bedroom, Living Room, Office, Bars, Wedding",
+      "image": "https://m.media-amazon.com/images/I/61FP8X8dnIL._AC_UL320_.jpg",
+      "main_price": 310.0,
+      "list_price": null,
+      "secondary_price": 89.92,
+      "prelim_discount": 71.0
+    },
+    {
+      "asin": "B0C6DTC5LN",
+      "title": "ULHYC Corner Shower Caddy, 2 Pack Adhesive Shower Organizer with 2 Hooks, Shower Shelf for Inside Shower, Stainless Steel Shower Rack for Bathroom Storage, Bathtub Organizer for Shower, No Drilling",
+      "image": "https://m.media-amazon.com/images/I/61jdLjA8-1L._AC_UL320_.jpg",
+      "main_price": 225.47,
+      "list_price": null,
+      "secondary_price": 65.71,
+      "prelim_discount": 70.9
+    },
+    {
+      "asin": "B07MMJGGY4",
+      "title": "CanvasBY Justice League Dc Comic Art Wall Art Canvas Print",
+      "image": "https://m.media-amazon.com/images/I/81U1j4GsKoL._AC_UL320_.jpg",
+      "main_price": 138.6,
+      "list_price": null,
+      "secondary_price": 40.91,
+      "prelim_discount": 70.5
+    }
+  ],
   "notified": {},
   "sweeps_completed": 39,
-  "blocked_streak": 9,
+  "blocked_streak": 0,
   "last_sweep_completed_at": "2026-12-28T07:58:58Z"
 }
