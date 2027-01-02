@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T19:47:16Z",
+    "updated_at": "2027-01-02T01:12:51Z",
     "status": "ok",
     "block_reason": null,
-    "last_success_at": "2027-01-01T19:47:16Z",
+    "last_success_at": "2027-01-02T01:12:51Z",
     "filters": {
       "max_price": 1000,
       "min_price": 0,
@@ -12,15 +12,15 @@
     },
     "run": {
       "pages": 20,
-      "products": 900,
-      "candidates": 9,
-      "verified": 9,
-      "new_deals": 2,
-      "expired": 3,
+      "products": 871,
+      "candidates": 5,
+      "verified": 5,
+      "new_deals": 3,
+      "expired": 5,
       "alerts": 0
     },
     "sweep": {
-      "band": 10,
+      "band": 14,
       "bands": 15,
       "completed": 39,
       "last_completed_at": "2026-12-28T07:58:58Z"
@@ -217,7 +217,7 @@
       "reference_price": 3951.21,
       "discount": 85.8,
       "first_seen": "2026-12-19T18:17:23Z",
-      "last_checked": "2026-12-31T07:57:52Z"
+      "last_checked": "2027-01-02T01:11:29Z"
     },
     {
       "asin": "B09HS5H4G4",
@@ -336,16 +336,16 @@
       "title": "Prosperplast Rato Case M flowerpot 77 cm mocca",
       "image": "https://m.media-amazon.com/images/I/31v9GaoDcVL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B0CZXZKFL3?aod=1",
-      "price": 411.95,
+      "price": 406.89,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
       "new_price": 2528.0,
       "list_price": null,
       "reference_price": 2528.0,
-      "discount": 83.7,
+      "discount": 83.9,
       "first_seen": "2026-12-26T19:05:15Z",
-      "last_checked": "2026-12-31T07:57:55Z"
+      "last_checked": "2027-01-02T01:11:32Z"
     },
     {
       "asin": "B0FVWKL973",
@@ -521,7 +521,7 @@
       "reference_price": 170.73,
       "discount": 81.0,
       "first_seen": "2026-11-27T04:07:31Z",
-      "last_checked": "2026-12-31T07:55:47Z"
+      "last_checked": "2027-01-02T01:11:43Z"
     },
     {
       "asin": "B0B9P24XQX",
@@ -556,22 +556,6 @@
       "last_checked": "2027-01-01T11:47:19Z"
     },
     {
-      "asin": "B08BF77ZDV",
-      "title": "iShyan Crocodile Teeth Toys Game for Kids, Crocodile Biting Finger Dentist Games with Sounds Funny Alligator Teeth Game Assorted color",
-      "image": "https://m.media-amazon.com/images/I/71PPVx3FpFL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B08BF77ZDV?aod=1",
-      "price": 64.3,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 322.44,
-      "list_price": null,
-      "reference_price": 322.44,
-      "discount": 80.1,
-      "first_seen": "2026-12-27T02:29:51Z",
-      "last_checked": "2026-12-31T07:55:49Z"
-    },
-    {
       "asin": "B0D9GY5MP8",
       "title": "Xo Style Comfortable Ballerina",
       "image": "https://m.media-amazon.com/images/I/51uj6E0ce-L._AC_UL320_.jpg",
@@ -601,7 +585,7 @@
       "reference_price": 187.31,
       "discount": 79.8,
       "first_seen": "2026-11-20T04:36:58Z",
-      "last_checked": "2026-12-31T07:55:52Z"
+      "last_checked": "2027-01-02T01:11:48Z"
     },
     {
       "asin": "B0DYDTK1FY",
@@ -649,7 +633,7 @@
       "reference_price": 250.0,
       "discount": 79.3,
       "first_seen": "2026-11-17T04:34:33Z",
-      "last_checked": "2026-12-31T07:55:55Z"
+      "last_checked": "2027-01-02T01:11:50Z"
     },
     {
       "asin": "B0DT4Y3XHQ",
@@ -684,20 +668,20 @@
       "last_checked": "2027-01-01T19:46:27Z"
     },
     {
-      "asin": "B0CYP8MNXV",
-      "title": "Powerful 7 * 1 Vegetable Slicer: Multi-Use Skin & Grater (6 Cutting Shapes), Round & Chipsy Slicer",
-      "image": "https://m.media-amazon.com/images/I/61hoMy3aiRL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CYP8MNXV?aod=1",
-      "price": 65.48,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
+      "asin": "B0B7GBJ2CZ",
+      "title": "Max Plast Plastic wastebasket",
+      "image": "https://m.media-amazon.com/images/I/41WA-SLCpqL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0B7GBJ2CZ?aod=1",
+      "price": 58.69,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 306.63,
-      "list_price": null,
-      "reference_price": 306.63,
-      "discount": 78.6,
-      "first_seen": "2026-12-31T07:56:00Z",
-      "last_checked": "2026-12-31T07:56:00Z"
+      "new_price": 199.0,
+      "list_price": 275.78,
+      "reference_price": 275.78,
+      "discount": 78.7,
+      "first_seen": "2026-12-11T11:13:00Z",
+      "last_checked": "2027-01-02T01:12:05Z"
     },
     {
       "asin": "B091CGHJ6W",
@@ -713,7 +697,7 @@
       "reference_price": 331.2,
       "discount": 78.1,
       "first_seen": "2026-11-17T04:35:14Z",
-      "last_checked": "2026-12-31T07:55:58Z"
+      "last_checked": "2027-01-02T01:11:53Z"
     },
     {
       "asin": "B0G4JX51DZ",
@@ -745,23 +729,23 @@
       "reference_price": 193.08,
       "discount": 77.3,
       "first_seen": "2026-12-11T11:12:54Z",
-      "last_checked": "2026-12-31T07:56:06Z"
+      "last_checked": "2027-01-02T01:12:02Z"
     },
     {
-      "asin": "B0B7GBJ2CZ",
-      "title": "Max Plast Plastic wastebasket",
-      "image": "https://m.media-amazon.com/images/I/41WA-SLCpqL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0B7GBJ2CZ?aod=1",
-      "price": 62.78,
+      "asin": "B08BF77ZDV",
+      "title": "iShyan Crocodile Teeth Toys Game for Kids, Crocodile Biting Finger Dentist Games with Sounds Funny Alligator Teeth Game Assorted color",
+      "image": "https://m.media-amazon.com/images/I/71PPVx3FpFL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B08BF77ZDV?aod=1",
+      "price": 64.3,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 199.0,
-      "list_price": 275.78,
-      "reference_price": 275.78,
-      "discount": 77.2,
-      "first_seen": "2026-12-11T11:13:00Z",
-      "last_checked": "2026-12-31T07:56:09Z"
+      "new_price": 278.83,
+      "list_price": null,
+      "reference_price": 278.83,
+      "discount": 76.9,
+      "first_seen": "2026-12-27T02:29:51Z",
+      "last_checked": "2027-01-02T01:11:45Z"
     },
     {
       "asin": "B0FXXVX44W",
@@ -841,7 +825,7 @@
       "reference_price": 175.0,
       "discount": 76.0,
       "first_seen": "2026-12-15T00:50:40Z",
-      "last_checked": "2026-12-31T07:56:04Z"
+      "last_checked": "2027-01-02T01:11:59Z"
     },
     {
       "asin": "B0D4BWDG51",
@@ -921,7 +905,7 @@
       "reference_price": 214.0,
       "discount": 75.5,
       "first_seen": "2026-12-31T07:56:13Z",
-      "last_checked": "2026-12-31T07:56:13Z"
+      "last_checked": "2027-01-02T01:12:08Z"
     },
     {
       "asin": "B091JHW2MJ",
@@ -937,7 +921,7 @@
       "reference_price": 150.0,
       "discount": 75.4,
       "first_seen": "2026-11-17T00:27:15Z",
-      "last_checked": "2026-12-31T07:56:15Z"
+      "last_checked": "2027-01-02T01:12:11Z"
     },
     {
       "asin": "B0FD7WV6KF",
@@ -953,23 +937,7 @@
       "reference_price": 132.2,
       "discount": 75.3,
       "first_seen": "2026-12-04T01:43:24Z",
-      "last_checked": "2026-12-31T07:56:18Z"
-    },
-    {
-      "asin": "B0BYW1KGLB",
-      "title": "Multi-shape ml 2000 sports water bottle with straw",
-      "image": "https://m.media-amazon.com/images/I/61rBvD-q7EL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0BYW1KGLB?aod=1",
-      "price": 84.88,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 344.0,
-      "list_price": null,
-      "reference_price": 344.0,
-      "discount": 75.3,
-      "first_seen": "2026-12-31T07:56:22Z",
-      "last_checked": "2026-12-31T07:56:22Z"
+      "last_checked": "2027-01-02T01:12:14Z"
     },
     {
       "asin": "B0CHTBRBHV",
@@ -988,20 +956,20 @@
       "last_checked": "2027-01-01T11:49:08Z"
     },
     {
-      "asin": "B0C4JZVC37",
-      "title": "Plastic Food Container Size 4 - Multi Color",
-      "image": "https://m.media-amazon.com/images/I/51B370NOnOL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0C4JZVC37?aod=1",
-      "price": 72.39,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
+      "asin": "B0DJN4Q674",
+      "title": "Compatible with Samsung Galaxy Watch 5 44mm Case Clear Hard PC Shockproof Anti-Scratch Protective Cover",
+      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJN4Q674?aod=1",
+      "price": 37.78,
+      "condition": "Used - Like New",
+      "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
-      "new_price": 290.0,
+      "new_price": 151.88,
       "list_price": null,
-      "reference_price": 290.0,
-      "discount": 75.0,
-      "first_seen": "2026-12-20T06:10:33Z",
-      "last_checked": "2026-12-31T07:56:25Z"
+      "reference_price": 151.88,
+      "discount": 75.1,
+      "first_seen": "2026-12-16T15:45:11Z",
+      "last_checked": "2027-01-02T01:12:31Z"
     },
     {
       "asin": "B0CRBCH4MB",
@@ -1033,7 +1001,39 @@
       "reference_price": 144.0,
       "discount": 74.4,
       "first_seen": "2026-12-31T07:56:29Z",
-      "last_checked": "2026-12-31T07:56:29Z"
+      "last_checked": "2027-01-02T01:12:23Z"
+    },
+    {
+      "asin": "B0DRN3MX1W",
+      "title": "V VOLT Compatible with Huawei Band 6 Silicone Strap with Cover",
+      "image": "https://m.media-amazon.com/images/I/61LY0D4ybcL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DRN3MX1W?aod=1",
+      "price": 42.71,
+      "condition": "Open Box - Like New",
+      "condition_ar": "علبة مفتوحة - كالجديد",
+      "seller": "Amazon Resale",
+      "new_price": 167.0,
+      "list_price": null,
+      "reference_price": 167.0,
+      "discount": 74.4,
+      "first_seen": "2026-12-15T06:40:48Z",
+      "last_checked": "2027-01-02T01:12:34Z"
+    },
+    {
+      "asin": "B0GRNXRRR3",
+      "title": "Cleaner Steam Handheld 1000W With Safety Lock And Multiple Nozzles High Pressure Steam For Deep Cleaning Stain Removal Compact Design With Full Accessory Kit",
+      "image": "https://m.media-amazon.com/images/I/41LJ2xnkNtL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0GRNXRRR3?aod=1",
+      "price": 507.56,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 1980.06,
+      "list_price": null,
+      "reference_price": 1980.06,
+      "discount": 74.4,
+      "first_seen": "2027-01-02T01:11:35Z",
+      "last_checked": "2027-01-02T01:11:35Z"
     },
     {
       "asin": "B091JFWFGN",
@@ -1050,22 +1050,6 @@
       "discount": 74.3,
       "first_seen": "2026-12-01T10:16:08Z",
       "last_checked": "2027-01-01T11:48:21Z"
-    },
-    {
-      "asin": "B0DRT8DNDZ",
-      "title": "Circle M Tissue Box Shell Shape Living Room Elegant Lightweight Home Storage Box for Coffee Table Creative Flexible Tissue Box",
-      "image": "https://m.media-amazon.com/images/I/61tN-RHyChL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DRT8DNDZ?aod=1",
-      "price": 49.29,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 191.95,
-      "list_price": null,
-      "reference_price": 191.95,
-      "discount": 74.3,
-      "first_seen": "2026-12-12T19:55:05Z",
-      "last_checked": "2026-12-31T07:56:31Z"
     },
     {
       "asin": "B0FPBCMS48",
@@ -1116,20 +1100,36 @@
       "last_checked": "2027-01-01T11:47:34Z"
     },
     {
+      "asin": "B0C3GZWM46",
+      "title": "NAYAHOSE Portable Mini Mop, Mini Lazy Hand Wash-Free Squeeze Cleaning Mop, Desk Cleaner Glass Sponge Mop, Household Cleaning Tools for Bathroom Kitchens Tableware Desktop Glass(+1pc Mop Head)",
+      "image": "https://m.media-amazon.com/images/I/71yxSXhddLL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0C3GZWM46?aod=1",
+      "price": 32.93,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 127.14,
+      "list_price": null,
+      "reference_price": 127.14,
+      "discount": 74.1,
+      "first_seen": "2026-12-26T01:06:12Z",
+      "last_checked": "2027-01-02T01:12:40Z"
+    },
+    {
       "asin": "B0D817ZFQM",
       "title": "Make Up Storage, Storage and Drawer Organizer, Multi-layer Drawer Storage Box Stationery Jewelry, Accessories Tool Desktop Organizer Container (Light Grey)",
       "image": "https://m.media-amazon.com/images/I/51owTyfHXKL._AC_UL320_.jpg",
       "url": "https://www.amazon.eg/dp/B0D817ZFQM?aod=1",
-      "price": 43.55,
+      "price": 43.76,
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
       "new_price": 166.07,
       "list_price": null,
       "reference_price": 166.07,
-      "discount": 73.8,
+      "discount": 73.6,
       "first_seen": "2026-12-12T18:31:30Z",
-      "last_checked": "2026-12-31T07:56:33Z"
+      "last_checked": "2027-01-02T01:12:29Z"
     },
     {
       "asin": "B08QN25VS4",
@@ -1148,22 +1148,6 @@
       "last_checked": "2027-01-01T19:46:30Z"
     },
     {
-      "asin": "B0DJN4Q674",
-      "title": "Compatible with Samsung Galaxy Watch 5 44mm Case Clear Hard PC Shockproof Anti-Scratch Protective Cover",
-      "image": "https://m.media-amazon.com/images/I/714KOmNgMeL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DJN4Q674?aod=1",
-      "price": 40.04,
-      "condition": "Used - Like New",
-      "condition_ar": "مستعمل - كالجديد",
-      "seller": "Amazon Resale",
-      "new_price": 151.88,
-      "list_price": null,
-      "reference_price": 151.88,
-      "discount": 73.6,
-      "first_seen": "2026-12-16T15:45:11Z",
-      "last_checked": "2026-12-31T07:56:36Z"
-    },
-    {
       "asin": "B0G82QCXBD",
       "title": "Next Store Parquet and Floor Mop, Stylish Design with Stainless Handle and Microfiber Mop, Multi-Purpose for Cleaning Parquet, Porcelain, Ceramics Easily and Efficiently (Pink)",
       "image": "https://m.media-amazon.com/images/I/51bublXJ9-L._AC_UL320_.jpg",
@@ -1180,36 +1164,20 @@
       "last_checked": "2027-01-01T11:47:43Z"
     },
     {
-      "asin": "B0DRN3MX1W",
-      "title": "V VOLT Compatible with Huawei Band 6 Silicone Strap with Cover",
-      "image": "https://m.media-amazon.com/images/I/61LY0D4ybcL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0DRN3MX1W?aod=1",
-      "price": 45.19,
-      "condition": "Open Box - Like New",
-      "condition_ar": "علبة مفتوحة - كالجديد",
+      "asin": "B0CB4RHN27",
+      "title": "Self Contemporary Floor Cleaning Ceramic Parquet Floor Space, Sliding Worn 360 Degree Rotating Home Space, Stainless Steel Handle, with 2 Microfiber Replacement",
+      "image": "https://m.media-amazon.com/images/I/51KB-Gb-RQL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CB4RHN27?aod=1",
+      "price": 51.19,
+      "condition": "Used - Good",
+      "condition_ar": "مستعمل - جيد",
       "seller": "Amazon Resale",
-      "new_price": 167.0,
+      "new_price": 190.0,
       "list_price": null,
-      "reference_price": 167.0,
-      "discount": 72.9,
-      "first_seen": "2026-12-15T06:40:48Z",
-      "last_checked": "2026-12-31T07:56:39Z"
-    },
-    {
-      "asin": "B07DN6C39Y",
-      "title": "Gudui Corner Guards (32 Pack) Clear Corner Protectors High Resistant Adhesive Gel Best Baby Proof Corner Guards Stop Child Head Injuries Tables, Furniture & Sharp Corners Baby Proofing (L-Shaped)",
-      "image": "https://m.media-amazon.com/images/I/71Bel+XUIfL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B07DN6C39Y?aod=1",
-      "price": 86.65,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 318.9,
-      "list_price": null,
-      "reference_price": 318.9,
-      "discount": 72.8,
-      "first_seen": "2026-12-26T01:06:01Z",
-      "last_checked": "2026-12-31T07:56:42Z"
+      "reference_price": 190.0,
+      "discount": 73.1,
+      "first_seen": "2026-12-20T06:10:55Z",
+      "last_checked": "2027-01-02T01:12:43Z"
     },
     {
       "asin": "B0C65LQHGM",
@@ -1244,22 +1212,6 @@
       "last_checked": "2026-12-31T07:57:43Z"
     },
     {
-      "asin": "B0C3GZWM46",
-      "title": "NAYAHOSE Portable Mini Mop, Mini Lazy Hand Wash-Free Squeeze Cleaning Mop, Desk Cleaner Glass Sponge Mop, Household Cleaning Tools for Bathroom Kitchens Tableware Desktop Glass(+1pc Mop Head)",
-      "image": "https://m.media-amazon.com/images/I/71yxSXhddLL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0C3GZWM46?aod=1",
-      "price": 34.83,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 127.14,
-      "list_price": null,
-      "reference_price": 127.14,
-      "discount": 72.6,
-      "first_seen": "2026-12-26T01:06:12Z",
-      "last_checked": "2026-12-31T07:56:46Z"
-    },
-    {
       "asin": "B0F4RLYTNR",
       "title": "QSHOP 1 Piece Premium Swim Ring for Swimming Water Relaxation Water Sports with Floating Power and Strong Support to Ensure Safety and Maximum Fun, Suitable for Kids and Adults (Random Color)",
       "image": "https://m.media-amazon.com/images/I/61Ko-+S8z4L._AC_UL320_.jpg",
@@ -1292,6 +1244,22 @@
       "last_checked": "2027-01-01T11:47:40Z"
     },
     {
+      "asin": "B0CFVF5789",
+      "title": "Disposable Aluminum Foil Pie/Tart Pan | 5 Inch Round Cake Pan for Baking Personal Mini Pies, Homemade Cakes & Quiche | Oven Safe Foil Tins Easily Stack & Store, Freeze & Reheat (50 pices)",
+      "image": "https://m.media-amazon.com/images/I/81ufG0ZAH0L._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0CFVF5789?aod=1",
+      "price": 59.28,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 214.54,
+      "list_price": null,
+      "reference_price": 214.54,
+      "discount": 72.4,
+      "first_seen": "2026-12-31T07:57:01Z",
+      "last_checked": "2027-01-02T01:12:51Z"
+    },
+    {
       "asin": "B0CPJDVFV3",
       "title": "Simba foam hollow frame shape 2 pcs white Model H145",
       "image": "https://m.media-amazon.com/images/I/614YDMLTCDL._AC_UL320_.jpg",
@@ -1306,22 +1274,6 @@
       "discount": 72.3,
       "first_seen": "2026-12-26T01:06:06Z",
       "last_checked": "2027-01-01T11:48:52Z"
-    },
-    {
-      "asin": "B0CB4RHN27",
-      "title": "Self Contemporary Floor Cleaning Ceramic Parquet Floor Space, Sliding Worn 360 Degree Rotating Home Space, Stainless Steel Handle, with 2 Microfiber Replacement",
-      "image": "https://m.media-amazon.com/images/I/51KB-Gb-RQL._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CB4RHN27?aod=1",
-      "price": 52.73,
-      "condition": "Used - Good",
-      "condition_ar": "مستعمل - جيد",
-      "seller": "Amazon Resale",
-      "new_price": 190.0,
-      "list_price": null,
-      "reference_price": 190.0,
-      "discount": 72.2,
-      "first_seen": "2026-12-20T06:10:55Z",
-      "last_checked": "2026-12-31T07:56:51Z"
     },
     {
       "asin": "B0FDBJDFSN",
@@ -1364,12 +1316,12 @@
       "condition": "Used - Like New",
       "condition_ar": "مستعمل - كالجديد",
       "seller": "Amazon Resale",
-      "new_price": 117.8,
+      "new_price": 117.96,
       "list_price": null,
-      "reference_price": 117.8,
-      "discount": 71.9,
+      "reference_price": 117.96,
+      "discount": 72.0,
       "first_seen": "2026-12-27T02:30:54Z",
-      "last_checked": "2026-12-31T07:56:56Z"
+      "last_checked": "2027-01-02T01:12:48Z"
     },
     {
       "asin": "B0CBKQJ56Z",
@@ -1380,28 +1332,12 @@
       "condition": "Used - Very Good",
       "condition_ar": "مستعمل - جيد جداً",
       "seller": "Amazon Resale",
-      "new_price": 118.0,
+      "new_price": 117.33,
       "list_price": null,
-      "reference_price": 118.0,
-      "discount": 71.9,
+      "reference_price": 117.33,
+      "discount": 71.7,
       "first_seen": "2026-12-31T07:56:53Z",
-      "last_checked": "2026-12-31T07:56:53Z"
-    },
-    {
-      "asin": "B0CFVF5789",
-      "title": "Disposable Aluminum Foil Pie/Tart Pan | 5 Inch Round Cake Pan for Baking Personal Mini Pies, Homemade Cakes & Quiche | Oven Safe Foil Tins Easily Stack & Store, Freeze & Reheat (50 pices)",
-      "image": "https://m.media-amazon.com/images/I/81ufG0ZAH0L._AC_UL320_.jpg",
-      "url": "https://www.amazon.eg/dp/B0CFVF5789?aod=1",
-      "price": 60.36,
-      "condition": "Used - Very Good",
-      "condition_ar": "مستعمل - جيد جداً",
-      "seller": "Amazon Resale",
-      "new_price": 213.77,
-      "list_price": null,
-      "reference_price": 213.77,
-      "discount": 71.8,
-      "first_seen": "2026-12-31T07:57:01Z",
-      "last_checked": "2026-12-31T07:57:01Z"
+      "last_checked": "2027-01-02T01:12:46Z"
     },
     {
       "asin": "B0994XM8JD",
@@ -1484,6 +1420,22 @@
       "last_checked": "2027-01-01T11:47:52Z"
     },
     {
+      "asin": "B0DJQPB92H",
+      "title": "TGS womens Snap Combat Boots Mid Calf Boot",
+      "image": "https://m.media-amazon.com/images/I/71w3DdUvZCL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B0DJQPB92H?aod=1",
+      "price": 581.86,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 2019.0,
+      "list_price": null,
+      "reference_price": 2019.0,
+      "discount": 71.2,
+      "first_seen": "2027-01-02T01:11:38Z",
+      "last_checked": "2027-01-02T01:11:38Z"
+    },
+    {
       "asin": "B0F8W3YR1P",
       "title": "Next Store Swim Goggles - (Multicoloured/Unisex/Adjustable Size) Anti Fog UV Swimming Goggles with Ear Plugs and Nose Clip",
       "image": "https://m.media-amazon.com/images/I/71-xpGBamAL._AC_UL320_.jpg",
@@ -1546,6 +1498,22 @@
       "discount": 70.4,
       "first_seen": "2027-01-01T19:46:02Z",
       "last_checked": "2027-01-01T19:46:02Z"
+    },
+    {
+      "asin": "B00V53TF70",
+      "title": "Bama Waste Bin - 21L, White, Modern Design (Made in Italy)",
+      "image": "https://m.media-amazon.com/images/I/51kYIfSUWUL._AC_UL320_.jpg",
+      "url": "https://www.amazon.eg/dp/B00V53TF70?aod=1",
+      "price": 434.65,
+      "condition": "Used - Very Good",
+      "condition_ar": "مستعمل - جيد جداً",
+      "seller": "Amazon Resale",
+      "new_price": 1469.0,
+      "list_price": null,
+      "reference_price": 1469.0,
+      "discount": 70.4,
+      "first_seen": "2027-01-02T01:11:40Z",
+      "last_checked": "2027-01-02T01:11:40Z"
     },
     {
       "asin": "B0BTT9P35G",
